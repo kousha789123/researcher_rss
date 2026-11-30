@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-11-29T13:42:14.806152+00:00</updated>
+  <updated>2026-11-30T13:42:37.840761+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -152,12 +152,12 @@
   </entry>
   <entry>
     <id>https://doi.org/10.1177/10591478261509729</id>
-    <title>EXPRESS: The Effect of State-Mandated Employment Certificates on Child Labor Violations in the United States</title>
+    <title>The effect of state-mandated employment certificates on child labor violations in the United States</title>
     <updated>2026-11-11T00:00:00+00:00</updated>
     <author>
       <name>Jiacong (Fred) Bao, Ashish Kabra</name>
     </author>
-    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;The number of minors involved in child labor violations in the United States more than tripled from 2017 to 2025. Compounding this issue, several state legislatures have recently weakened child labor protection laws. A key component of these laws is whether employers are required to obtain an employment certificate when hiring minors under 18 years of age, which typically requires a parent’s signature and is issued by a school. Proponents of loosening child labor regulations argue that there is a lack of evidence demonstrating the effectiveness of these laws in reducing child labor violations.In this study, we examine the effect of state-mandated employment certificates on reducing child labor violations. We find that the requirement leads to an average of 13.3% fewer violation cases (not statistically significant), 31.8% fewer minors involved in child labor violations, and 34.9% lower civil penalties per minor, indicating reduced severity of violations that do occur. The negative effects on the number of cases and minors persist after addressing endogeneity concerns, as assessed using two novel instrumental variables. Furthermore, we find a positive relationship between the number of unaccompanied migrant children released to a state and the incidence and severity of child labor violations, suggesting that this demographic is particularly vulnerable to labor exploitation.We identify two key mechanisms driving the effectiveness of employment certificates. First, they act as a legal deterrent for employers, as the documented acknowledgment of regulations makes it more difficult to claim ignorance. This is reflected in the higher rate of violations categorized as “willful” in certificate-mandate states. Second, they enhance stakeholder awareness and monitoring. Compliance improves for requirements explicitly documented in the certificates but not for those less visible. Moreover, among common certificate features, parental consent shows the strongest protective effect, suggesting the importance of active oversight and awareness.To our knowledge, this study is the first to provide quantitative evidence for the efficacy of mandating employment certificates in reducing child labor violations. It highlights the critical role of state policies in protecting minor workers and aims to enrich the discourse on child labor regulation and policy implementation.</content>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;The number of minors involved in child labor violations in the United States more than tripled from 2017 to 2025. Compounding this issue, several state legislatures have recently weakened child labor protection laws. A key component of these laws is whether employers are required to obtain an employment certificate when hiring minors under 18 years of age, which typically requires a parent’s signature and is issued by a school. Proponents of loosening child labor regulations argue that there is a lack of evidence demonstrating the effectiveness of these laws in reducing child labor violations. In this study, we examine the effect of state-mandated employment certificates on reducing child labor violations. We find that the requirement leads to an average of 13.3% fewer violation cases (not statistically significant), 31.8% fewer minors involved in child labor violations, and 34.9% lower civil penalties per minor, indicating reduced severity of violations that do occur. The negative effects on the number of cases and minors persist after addressing endogeneity concerns, as assessed using two novel instrumental variables. Furthermore, we find a positive relationship between the number of unaccompanied migrant children released to a state and the incidence and severity of child labor violations, suggesting that this demographic is particularly vulnerable to labor exploitation. We identify two key mechanisms driving the effectiveness of employment certificates. First, they act as a legal deterrent for employers, as the documented acknowledgment of regulations makes it more difficult to claim ignorance. This is reflected in the higher rate of violations categorized as “willful” in certificate-mandate states. Second, they enhance stakeholder awareness and monitoring. Compliance improves for requirements explicitly documented in the certificates but not for those less visible. Moreover, among common certificate features, parental consent shows the strongest protective effect, suggesting the importance of active oversight and awareness. To our knowledge, this study is the first to provide quantitative evidence for the efficacy of mandating employment certificates in reducing child labor violations. It highlights the critical role of state policies in protecting minor workers and aims to enrich the discourse on child labor regulation and policy implementation.</content>
     <link href="https://doi.org/10.1177/10591478261509729"/>
     <category term="Production and Operations Management"/>
     <published>2026-11-11T00:00:00+00:00</published>
@@ -1234,12 +1234,12 @@
   </entry>
   <entry>
     <id>https://doi.org/10.1177/10591478261511731</id>
-    <title>EXPRESS: Estimating censored demand in family planning supply chains: forecast accuracy, inventory implications, and public health outcomes</title>
+    <title>Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes</title>
     <updated>2026-11-20T00:00:00+00:00</updated>
     <author>
-      <name>Harsha Chamara Hewage, Bahman Rostami-Tabar, Aris Syntetos, Federico Liberatore, Glenn R. Milano</name>
+      <name>Harsha Chamara Hewage, Bahman Rostami-Tabar, Aris Syntetos, Federico Liberatore, Glenn R Milano</name>
     </author>
-    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Lost sales due to stockouts and service interruptions create a major challenge for demand forecasting in family planning supply chains. When demand is censored, forecasts become biased, reinforcing cycles of understocking and unmet need. Existing models often ignore this distortion or treat all censoring mechanisms uniformly, limiting their decision relevance in operational settings. We propose the Truncated Conformal Kalman Filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman Filter with conformal prediction. Unlike existing approaches, TCKF explicitly distinguishes between partial censoring (stockouts) and full censoring (interruptions or no-stock-received periods), enabling context-sensitive state updates. It also adapts to prolonged uncertainty through dynamic process-noise inflation and generates distribution-free prediction intervals, avoiding restrictive assumptions about error distributions. We evaluate performance using both synthetic and real-world data from the family planning program in Côte d’Ivoire, and we assess the impact on public health outcomes. Across both settings, TCKF consistently outperforms benchmark methods in forecast accuracy, considering both point and probabilistic forecasts, as well as in downstream inventory performance. Moreover, our results show how improvements in forecast accuracy can translate into better product availability and enhanced public health outcomes. This work bridges a critical gap between forecasting and inventory control and offers a scalable solution for supply chains facing censored demand.</content>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Lost sales due to stockouts and service interruptions create a major challenge for demand forecasting in family planning supply chains. When demand is censored, forecasts become biased, reinforcing cycles of understocking and unmet need. Existing models often ignore this distortion or treat all censoring mechanisms uniformly, limiting their decision relevance in operational settings. We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction. Unlike existing approaches, TCKF explicitly distinguishes between partial censoring (stockouts) and full censoring (interruptions or no-stock-received periods), enabling context-sensitive state updates. It also adapts to prolonged uncertainty through dynamic process-noise inflation and generates distribution-free prediction intervals, avoiding restrictive assumptions about error distributions. We evaluate performance using both synthetic and real-world data from the family planning program in Côte d’Ivoire, and we assess the impact on public health outcomes. Across both settings, TCKF consistently outperforms benchmark methods in forecast accuracy, considering both point and probabilistic forecasts, as well as in downstream inventory performance. Moreover, our results show how improvements in forecast accuracy can translate into better product availability and enhanced public health outcomes. This work bridges a critical gap between forecasting and inventory control and offers a scalable solution for supply chains facing censored demand.</content>
     <link href="https://doi.org/10.1177/10591478261511731"/>
     <category term="Production and Operations Management"/>
     <published>2026-11-20T00:00:00+00:00</published>
@@ -2211,78 +2211,54 @@
     <published>2026-11-28T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1002/sej.70069</id>
-    <title>Generative
+    <id>https://doi.org/10.1002/jcpy.70049</id>
+    <title>Uncertainty and trust dynamics in consumer–
                     &lt;scp&gt;AI&lt;/scp&gt;
-                    and the architecture of knowledge work: Expertise bypass, exchange governability, and shifting bottlenecks</title>
-    <updated>2026-11-09T00:00:00+00:00</updated>
+                    agent interactions</title>
+    <updated>2026-11-29T00:00:00+00:00</updated>
     <author>
-      <name>Michael G. Jacobides, Mingyu Dalbert Ma, Amartya Das, Matt Langione, Sesh Iyer</name>
+      <name>Erik Hermann, Stefano Puntoni, David A. Schweidel</name>
     </author>
-    <content>&lt;b&gt;Strategic Entrepreneurship Journal&lt;/b&gt; &lt;br&gt;Research on GenAI and work has largely focused on tasks. We ask when task‐level effects alter knowledge‐work industry architecture: the allocation of activities across firm boundaries. Using a three‐stage abductive design—an executive roundtable, a panel of 626 firm websites (2017–2025), and 33 interviews plus two further roundtables with C‐level executives and corporate directors—we document divergent repositioning: professional services firms foreground relational value, while interface‐oriented technology firms emphasize scalable interfaces. We find that activity reallocation is shaped by two independently varying dimensions: expertise bypass and exchange governability. Their intersection yields four configurations: contestable reallocation, persistent bundles with selective insourcing, federated expert provision, and integrated expert provision. We extend industry architecture theory by explaining change when production and exchange conditions shift separately.Managerial SummaryGenAI is not simply making knowledge work more efficient—it may be changing which organizations perform which work. We document that professional services firms are emphasizing relationship‐driven, judgment‐intensive work, while interface‐oriented technology firms are extending scalable delivery. Our framework explains why task exposure alone does not determine where work moves. We distinguish between expertise bypass—whether GenAI can produce an output without the expertise previously required—and exchange governability—whether that activity can be specified, verified, priced, and warranted across firm boundaries. Where both are present, work becomes contestable and may be reallocated. Where they diverge, highly exposed activities may remain bundled, while less exposed, human‐intensive work may move through federated specialist models. These conditions shape which organizational forms become viable.</content>
-    <link href="https://doi.org/10.1002/sej.70069"/>
-    <category term="Strategic Entrepreneurship Journal"/>
-    <published>2026-11-09T00:00:00+00:00</published>
+    <content>&lt;b&gt;Journal of Consumer Psychology&lt;/b&gt; &lt;br&gt;Artificial intelligence (AI) systems are increasingly developing into systems that can autonomously act on behalf of consumers—AI agents—and delegating tasks to AI agents induces different forms of uncertainty for consumers. Based on the AI alignment literature, we conceptualize uncertainty in consumer–AI agent interactions as arising from three forms of alignment uncertainty: (i)preference alignment uncertainty(Do AI agents understand what consumers really want?), (ii)decision‐process alignment uncertainty(Do AI agents' reasoning and actions reflect consumers' preferences?), and (iii)outcome alignment uncertainty(Will AI agents' actions ultimately serve consumers' long‐term goals and interests?). We then examine three overarching task and decision contexts (i.e.,exploratory,deliberative (simple high‐stakes), andcomplex high‐stakes task and decision contexts), for which a particular form of uncertainty is most pronounced, and illustrate how uncertainty can be reduced and calibrated trust can be formed by enabling consumers tounderstand,control, andcustomizeAI agents. This systematic overview is accompanied by a comprehensive future research agenda.</content>
+    <link href="https://doi.org/10.1002/jcpy.70049"/>
+    <category term="Journal of Consumer Psychology"/>
+    <published>2026-11-29T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1111/joms.70187</id>
-    <title>Issue‐Centric Orchestration of Climate Transition: The Case of Transition Risk Governance</title>
-    <updated>2026-11-09T00:00:00+00:00</updated>
+    <id>https://doi.org/10.1177/10422587261508798</id>
+    <title>When Family Weighs In: Family Feedback and Entrepreneurial Opportunity Evaluation</title>
+    <updated>2026-11-29T00:00:00+00:00</updated>
     <author>
-      <name>Niina Hakala, Fatma Jemaa</name>
+      <name>Izuchukwu Mbaraonye, Andrew A. Hanna, Varkey Titus</name>
     </author>
-    <content>&lt;b&gt;Journal of Management Studies&lt;/b&gt; &lt;br&gt;A decade ago, climate transition fell outside the mandates of financial regulators, central banks, accounting standard‐setting bodies, and financial‐market actors. Today, it is central to financial‐market governance aimed at steering business conduct toward a low‐carbon economy. Drawing on a longitudinal study of climate transition as a financial governance concern from 2010 to 2021, we show how governance authority over emerging sustainability concerns is assembled when no actor has an established mandate to address those concerns. Informed by Latour's concept of matter of concern, our analysis reveals how climate transition became constituted as transition risk, was stabilized through the private industry‐led Task Force on Climate‐related Financial Disclosures, and was translated across interconnected governance sites. We develop a three‐phase process model of issue‐centric orchestration – issue emergence, stabilization, and translation – unpacking how governance authority is progressively assembled through the trajectory of transition risk. The study contributes to public–private governance research by showing how private governance initiatives can reshape and extend, rather than displace or reduce, public authority. It further advances orchestration research by showing how interdependent governance arrangements form around shared concerns across governance domains and jurisdictions.</content>
-    <link href="https://doi.org/10.1111/joms.70187"/>
-    <category term="Journal of Management Studies"/>
-    <published>2026-11-09T00:00:00+00:00</published>
+    <content>&lt;b&gt;Entrepreneurship Theory and Practice&lt;/b&gt; &lt;br&gt;Families are among the most influential audiences for entrepreneurs considering new opportunities. However, the impact of family feedback on entrepreneurs’ opportunity evaluations remains poorly understood. Drawing on family systems theory, we conceptualize family feedback as a regulatory mechanism that shapes how entrepreneurs evaluate opportunities and theorize that its effects are asymmetric, with negative feedback exerting a disproportionately stronger influence than positive feedback. We also propose that this influence varies based on entrepreneurs’ family system characteristics: their status as a key decision-maker, in-group orientation, and sibship size. We test our predictions using two conjoint studies and find consistent support for our hypotheses.</content>
+    <link href="https://doi.org/10.1177/10422587261508798"/>
+    <category term="Entrepreneurship Theory and Practice"/>
+    <published>2026-11-29T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1057/s41267-026-00913-3</id>
-    <title>When AI thinks about culture: comparing language-based and empirical measures of individualism–collectivism</title>
-    <updated>2026-11-09T00:00:00+00:00</updated>
+    <id>https://doi.org/10.1177/10591478261513978</id>
+    <title>EXPRESS: The Evolution of Empirical Scholarship in Operations Management</title>
+    <updated>2026-11-30T00:00:00+00:00</updated>
     <author>
-      <name>Plamen Akaliyski, Wolfgang Messner</name>
+      <name>Shubham Gupta, Samayita Guha</name>
     </author>
-    <content>&lt;b&gt;Journal of International Business Studies&lt;/b&gt; &lt;br&gt;Large language models (LLMs) are increasingly used to generate cultural insights, yet little is known about their cultural expertise and the extent to which their outputs replicate or correct for cultural stereotypes. This study compares country-level estimates of individualism–collectivism (I-C) derived from five different LLMs with a recently validated I-C index based on nationally representative surveys. The LLM-based estimates correlate highly with the survey-based index (up tor= 0.874) but also exhibit systematic deviation from the benchmark: Western societies are consistently overestimated on individualism, while Confucian East Asian societies are underestimated. Statistically, the type of benchmark-relative deviations suggests group-specific baseline distortions rather than random noise, with smaller and older models showing weaker alignment. Moreover, the deviations are systematically aligned with Hofstede’s original I-C rankings, suggesting that LLM-generated cultural representations may reflect information from legacy cultural frameworks alongside contemporary empirical patterns. These findings demonstrate both the potential and the risks of using LLMs as cultural interpreters. In consequential settings, LLM-generated cultural insights should be used responsibly—with calibration, human oversight, and awareness of potential biases. Used uncritically, they risk reinforcing outdated narratives that misdirect academic research and managerial decisions.</content>
-    <link href="https://doi.org/10.1057/s41267-026-00913-3"/>
-    <category term="Journal of International Business Studies"/>
-    <published>2026-11-09T00:00:00+00:00</published>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Operations management has undergone a substantial empirical turn over the past three decades, yet relatively few reviews have examined the evolution of empirical scholarship across the field’s leading outlets. We address this gap by analyzing 5,560 articles published inProduction and Operations Management(POM), theJournal of Operations Management(JOM), andManufacturing &amp; Service Operations Management(MSOM) over their comparable publication histories through 2025. Using a consistent classification framework supported by large language models and human validation, we classify papers by research design and, for empirical studies, by broad research theme. The analysis reveals three important patterns. First, the journals have developed distinct methodological profiles. JOM is the most empirically intensive outlet, with approximately 76% of its articles classified as empirical, whereas MSOM remains predominantly modeling and analytical. POM exhibits the most diverse research design profile, combining a large analytical portfolio with substantial empirical research. Second, empirical research has expanded sharply across the field. Annual empirical output across the three journals rose from 37 papers in 1999 to a peak of 207 in 2022, and POM has experienced particularly rapid growth since the 2010s. POM now has the largest cumulative empirical output and accounts for approximately one-half of the empirical papers published across the three journals in recent years. Third, the journals exhibit distinct thematic portfolios. Supply chain management remains a central empirical domain, while manufacturing strategy is particularly prominent in JOM and services, healthcare, and platform operations are important empirical streams in MSOM. POM displays the broadest thematic portfolio and has the largest cumulative empirical presence in several emerging areas, including healthcare, platform and marketplace operations, sustainability, and supply chain finance and risk. These findings provide a comparative account of how empirical operations management research has evolved across journals and offer implications for researchers, editors, and practitioners seeking to understand the field’s changing empirical landscape.</content>
+    <link href="https://doi.org/10.1177/10591478261513978"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1017/s0022109026103500</id>
-    <title>Countercyclical Risk Aversion: Evidence from 10 Million Auto Insurance Transactions in China</title>
-    <updated>2026-11-09T00:00:00+00:00</updated>
+    <id>https://doi.org/10.1111/jofi.70102</id>
+    <title>The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel</title>
+    <updated>2026-11-30T00:00:00+00:00</updated>
     <author>
-      <name>Huafeng (Jason) Chen, Yinglu Deng, Pengfei Li, Hulai Zhang, Hao Zhou</name>
+      <name>SHANE BYRNE, KENNETH DEVINE, MICHAEL KING, YVONNE MCCARTHY, CHRISTOPHER PALMER</name>
     </author>
-    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;Whether risk aversion is time-varying and countercyclical is central to modern asset pricing, yet evidence remains limited and is based mainly on experimental, survey, or aggregate stock market data. We provide individual-level evidence from 10 million Chinese auto insurance contracts from 2011 to 2017, estimating policyholders’ risk aversion from deductible choices. We find that risk aversion is time-varying and countercyclical. The estimates are negatively related to lottery and stock trading, positively related to insurance sales and bond trading, and vary with psychological factors, including seasonal mood, “zodiac year,” and calendar events.</content>
-    <link href="https://doi.org/10.1017/s0022109026103500"/>
-    <category term="Journal of Financial and Quantitative Analysis"/>
-    <published>2026-11-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1017/s0022109026103226</id>
-    <title>U.S. Banks’ Exposures to Climate Transition Risks</title>
-    <updated>2026-11-09T00:00:00+00:00</updated>
-    <author>
-      <name>Hyeyoon Jung, Joao A. C. Santos, Lee Seltzer</name>
-    </author>
-    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;We propose a new approach to estimate banks’ credit exposures to transition risks that combines sectoral effects of climate policies from general equilibrium (GE) models with historical information on loans’ default risks. At worst, estimated exposures reach 14% of bank loan portfolio values. Accounting for historic loan payoff structures reduces exposures to 0.5%–2%. Exposures can increase by 3–5 percentage points due to aggregate economic shocks. Analyses surrounding climate transition events suggest our estimates can serve as an upper bound on banks’ transition risk exposures. Highlighting our measure’s novelty, emissions explain at most 60% of variation in banks’ exposures.</content>
-    <link href="https://doi.org/10.1017/s0022109026103226"/>
-    <category term="Journal of Financial and Quantitative Analysis"/>
-    <published>2026-11-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1111/jofi.70096</id>
-    <title>Presidential Address: Human Finance: Incorporating Insights from the Life Sciences</title>
-    <updated>2026-11-09T00:00:00+00:00</updated>
-    <author>
-      <name>ULRIKE MALMENDIER</name>
-    </author>
-    <content>&lt;b&gt;The Journal of Finance&lt;/b&gt; &lt;br&gt;Many of the key determinants of human behavior identified in the life sciences, such as stress response, impulse control, and mood regulation, remain absent from standard economic and finance models. This paper illustrates how such insights can enhance economic models in the context of inflation expectations. Combining a retrospective survey that elicits personal inflation histories with an experimental intervention that induces the reexperiencing of historic inflation, I show that physiological, emotional, and cognitive stress markers predict heightened inflation expectations and sharper memory recall, while also shaping personal economic narratives. These findings suggest novel policy tools to counter the persistent scars of economic distress and crisis experiences, for example, by designing experiences to provide predictability and control.</content>
-    <link href="https://doi.org/10.1111/jofi.70096"/>
+    <content>&lt;b&gt;The Journal of Finance&lt;/b&gt; &lt;br&gt;We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%, from 8.9% to 15.7%, in contrast to small effects of disclosure design alone. Extending a model of inattentive financial decision‐making with experimental treatment effects, we estimate reminders increase borrower attentiveness by over 60%. Our results illustrate that direct communication can stimulate borrower consumption even when policy rates are constrained by a lower bound or set in a monetary union.</content>
+    <link href="https://doi.org/10.1111/jofi.70102"/>
     <category term="The Journal of Finance"/>
-    <published>2026-11-09T00:00:00+00:00</published>
+    <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.25300/misq/2026/18683</id>
