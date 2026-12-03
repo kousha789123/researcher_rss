@@ -2,106 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-02T13:43:08.969253+00:00</updated>
+  <updated>2026-12-03T13:42:36.000912+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
-  <entry>
-    <id>https://doi.org/10.1093/rfs/hhag097</id>
-    <title>The Horizon of Investors’ Information and Corporate Investment</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Olivier Dessaint, Thierry Foucault, Laurent Frésard</name>
-    </author>
-    <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;The quality of investors’ information across different horizons has real effects. When managers care about the effect of investment on their stock price, a decline in the informativeness of investors’ signals about long-term cash flows leads firms with long-term projects to cut investment more than firms with short-term projects. Using a novel, hand-collected measure of project horizons, we confirm this hypothesis: relative to firms with short-term projects, the investment of firms with long-term projects decreases by 3.7% following a 1-standard-deviation drop in the quality of investors’ long-term information. This effect becomes larger when managers prioritize current stock prices.</content>
-    <link href="https://doi.org/10.1093/rfs/hhag097"/>
-    <category term="The Review of Financial Studies"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/orsc.2024.18867</id>
-    <title>Colleagues That Work Together Move Together: How Co-Moving Among Newcomers Affects Individual and Team Performance</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Emma Y. Zhao, Catherine T. Shea, Siyuan Li</name>
-    </author>
-    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;As teams and team membership become more dynamic, colleagues from the same prior team increasingly transition together to a new team as a cohort: a phenomenon known as co-moving. Drawing on theories of shared team experience and team receptivity, we develop a multilevel, multitheory, and multiperiod model to examine how co-moving affects individual and team performance. We theorize that co-movers carry forward proximal shared team experience that they can leverage immediately to support their own performance relative to solo movers, who must build new working relationships. However, we also theorize that co-movers’ proximal shared team experience hinders team performance, although these detrimental effects attenuate over time. We test our theory using archival data from the National Basketball Association, supplemented by qualitative interviews with individuals involved in professional basketball. Our findings reveal that co-movers exhibit better individual performance than solo movers on their new teams and in our robustness checks we find that greater shared tenure on the prior team further enhances this advantage. At the team level, teams with co-movers perform worse than teams with solo movers, and we find partial support that this disadvantage attenuates over time. Additional analyses show that co-movers’ individual performance advantage persists over time in the new team. The findings from our interviews illuminate how these processes unfold both on and off the court. Our research contributes to the literature on shared team experience and newcomer integration by highlighting a multilevel tradeoff: Although co-moving benefits individuals, it can initially undermine collective performance.</content>
-    <link href="https://doi.org/10.1287/orsc.2024.18867"/>
-    <category term="Organization Science"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2024.1034</id>
-    <title>A General Framework for Importance Sampling with Markov Random Walks</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Cheng-Der Fuh, Yanwei Jia, Steven Kou</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Although stochastic models driven by latent Markov processes are widely used, the classical importance sampling methods based on the exponential tilting for these models suffer from difficulties in computing associated eigenvalues and eigenfunctions and the plausibility of the indirect asymptotic large deviation regime for the variance of the estimator. We propose an importance sampling framework that twists the observable and latent processes separately using a link function that directly minimizes the estimator’s variance. An optimal link function is chosen within the locally asymptotically normal family. We show the logarithmic efficiency of the estimator. As applications, we estimate an overflow probability under a pandemic model and the CoVaR, a measurement of the co-dependent financial systemic risk; both are beyond the scope of traditional importance sampling methods due to nonlinear features.</content>
-    <link href="https://doi.org/10.1287/opre.2024.1034"/>
-    <category term="Operations Research"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2025.1935</id>
-    <title>Alternating Methods for Large-Scale AC Optimal Power Flow with Unit Commitment</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Matthew Brun, Thomas Lee, Dirk Lauinger, Xin Chen, Xu Andy Sun</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Security-constrained unit commitment with alternating current optimal power flow (SCUC-ACOPF) is a central problem in power grid operations that optimizes commitment and dispatch of generators under a physically accurate power transmission model while encouraging robustness against component failures. SCUC-ACOPF requires solving large-scale problems that involve multiple time periods and networks with thousands of buses within strict time limits. In this work, we study a detailed SCUC-ACOPF model with a rich set of features of modern power grids, including price-sensitive load, reserve products, transformer controls, and energy-limited devices. We propose a decomposition scheme and a penalty alternating direction method to find high-quality solutions to this model. Our methodology leverages spatial and temporal decomposition, separating the problem into a set of mixed-integer linear programs for each bus and a set of continuous nonlinear programs for each time period. To improve the performance of the algorithm, we introduce a variety of heuristics, including restrictions of temporal linking constraints, a second-order cone relaxation, and a contingency screening algorithm. We quantify the quality of feasible solutions through a dual bound from a second-order cone program. To evaluate our algorithm, we use large-scale test cases from Challenge 3 of the U.S. Department of Energy s Grid Optimization Competition that resemble real power grid data under a variety of operating conditions and decision horizons. The experiments yield feasible solutions with an average optimality gap of 1.33%, demonstrating that this approach generates near-optimal solutions within stringent time limits.</content>
-    <link href="https://doi.org/10.1287/opre.2025.1935"/>
-    <category term="Operations Research"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2025.00955</id>
-    <title>Effortful vs. Opportunistic Consumption of Discretionary Time: How Time-Reporting Decisions Influence Extra-Role Effort</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Sophie Maussen</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Employees often work under incomplete contracts, performing both contracted in-role tasks and valuable but noncontracted extra-role activities. Once employees have completed in-role tasks, discretionary time remains, which they may allocate to extra-role activities or consume opportunistically. This study examines how managers’ time-reporting decisions, as a less intrusive form of control, affect subordinates’ effort-allocation decisions. I propose two opposing predictions. First, managers’ control implementations may signal distrust, resulting in more opportunism and thus less extra-role effort. Second, I identify value signaling as a novel theoretical mechanism through which time-reporting decisions may increase extra-role effort. The main experiment manipulated two factors: the type of time report (aggregated versus disaggregated) and its implementation source (managerial choice versus random assignment) to isolate signaling effects from monitoring effects. Results reveal that when managers choose not to implement disaggregated time reporting—that is, reports that make discretionary time salient—subordinates significantly reduce their extra-role effort. Structural equation modeling shows that value signaling outweighs distrust signaling in driving employees’ effort-allocation decisions. In contrast, when the time-reporting format is randomly assigned, effort remains unchanged, underscoring the signaling role of managerial choice. An additional online experiment shows directionally consistent results with the main experiment. These findings reveal a hidden cost of not controlling and contribute to the literature on incomplete contracts, slack resources, and input-based controls in modern work contexts.This paper was accepted by Ranjani Krishnan, accounting.Funding: This work was supported by the Bijzonder Onderzoeksfonds UGent [Grant BOF/STA/202009/047].Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.00955 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2025.00955"/>
-    <category term="Management Science"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2023.01626</id>
-    <title>Redeploying the Jockeys: The Intermediary Role of Venture Capital in Entrepreneurial Labor Markets</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Zhongchen Hu</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;This paper explores how venture capitalists (VCs) add value by examining their role as labor market intermediaries. Using novel data, I show that VCs create internal labor markets (ILMs) to facilitate entrepreneurial mobility across their portfolio firms. Survey evidence suggests that VCs leverage private information about founders’ abilities to strategically match talent to portfolio firms, creating value for the recipient companies. Consistent with this mechanism of asymmetric learning, I find that (a) former VC partners continue to influence founder mobility, (b) ILM intensity positively predicts VC fund returns, and (c) the ILM effect is stronger when information asymmetry is greater.This paper was accepted by Lin William Cong, finance.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.01626 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2023.01626"/>
-    <category term="Management Science"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2025.01128</id>
-    <title>Deregulation, Market Structure, and the Evolution of U.S. Banking</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>Emilio Bisetti, Stephen A. Karolyi, Stefan Lewellen</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;We construct novel network-based measures of U.S. state-level bank deregulation intensity that allow us to separately identify the effects of deregulation on competition and investment opportunities. In contrast to existing studies, we find that increased competition leads to higher deposit funding costs and a reduction in banks’ net interest margins and profitability. In response, banks shift their business models and persistently increase their risk taking. Our findings resolve conflicting evidence in the literature and support theories in which reductions in bank charter values lead to higher bank risk taking.This paper was accepted by Camelia Kuhnen, finance.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01128 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2025.01128"/>
-    <category term="Management Science"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1177/01492063261494471</id>
-    <title>Multimarket Contact and Long-Term Oriented Language in Competition</title>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <author>
-      <name>He Gao, Tieying Yu, Hyun-Soo Woo, Albert A. Cannella</name>
-    </author>
-    <content>&lt;b&gt;Journal of Management&lt;/b&gt; &lt;br&gt;Corporate disclosure has long served as a strategic tool for managing the perceptions of audiences that shape a firm’s access to resources. Prior research has largely focused on why firms use disclosure to engage capital-market constituents such as investors and analysts, leaving open the question of when and why firms disclose for competitive purposes. Focusing on the temporal orientation of competitive strategy communication, we examine how multimarket contact (MMC) shapes firms’ use of long-term oriented language (LTL). We argue that greater MMC raises the risk of cross-market retaliation, strengthening firms’ incentives to signal a restrained competitive posture through LTL, particularly when competitive capacity is visibly constrained by poor financial performance or analyst downgrade revisions. Using a sample of 36 U.S. manufacturing firms across six industries from 2015 to 2024, we find evidence generally consistent with our predictions.</content>
-    <link href="https://doi.org/10.1177/01492063261494471"/>
-    <category term="Journal of Management"/>
-    <published>2026-11-12T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://doi.org/10.1093/rfs/hhag009</id>
     <title>Climate Risk Disclosure and Risk Sharing in Financial Markets</title>
@@ -2561,6 +2465,54 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1002/smj.70146</id>
+    <title>The image makers: Demand‐led standardization for ecosystem alignment and innovation</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Najoung Lim, Ram Ranganathan, Rajshree Agarwal</name>
+    </author>
+    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;Ecosystem alignment—coordination of interdependent actors and technologies into a coherent system—is critical to industry emergence and growth. Research largely explains alignment as supply‐led, with influential firms possessing both incentives and capabilities to coordinate. We examine how alignment originates downstream when users have strong incentive to coordinate but suppliers control essential implementation capabilities. Using historical data on the DICOM medical imaging standard, we develop a demand‐led process model. Users collectivize unmet needs, institutionalize influence through hybrid governance, and support diffusion, while vendors contribute technical expertise and implementation capabilities. This process transforms fragmented value chains into an integrated ecosystem and enables new complementor categories. Our study shows how demand‐led standardization integrates distributed knowledge and capabilities to enable ecosystem alignment, innovation, and industry evolution.Managerial SummaryEcosystem coordination need not begin with a dominant technology firm. Sophisticated users and their organizations can initiate alignment around shared needs that suppliers have weak incentives to address. Users must organize collectively, gain formal influence in shared governance, and work with suppliers to translate application needs into implementable standards. Regulators can encourage participation without directing technical design. Scaling the ecosystem requires education, implementation support, and purchasing requirements that make conformance commercially consequential. In the DICOM medical imaging case, professional societies supported adoption and continued extension of the standard, while hospitals reinforced vendor conformance through procurement. Our findings show how organized demand, combined with suppliers' technical and implementation capabilities, can enable ecosystem alignment, innovation, and emergence of new complementary businesses.</content>
+    <link href="https://doi.org/10.1002/smj.70146"/>
+    <category term="Strategic Management Journal"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/10591478261515494</id>
+    <title>EXPRESS: Pure Exploration for Multiproduct Pricing with Approximate Demand Models</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Solon Sun, Cong Shi</name>
+    </author>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;We study multiproduct pricing with unknown demand, general interactions among products, and resource-feasibility requirements. Each candidate decision is a price vector whose expected revenue and resource use are both induced by the same high-dimensional demand system. We adopt a fixed-confidence pure-exploration objective: identify a near-optimal feasible price with a prescribed confidence level while using as few demand observations as possible. We develop a round-based elimination algorithm that combines adaptive low-dimensional demand representations, experimental design, and feasibility-aware confidence bounds. The method allocates experiments across surviving prices, controls approximation and statistical errors jointly, and uses certified-feasible candidates as comparators in revenue elimination. Under a positive safety margin and regularity conditions on design and rounding, the algorithm returns a feasible price whose expected revenue is within the prescribed revenue tolerance of the best feasible candidate. When design complexity grows at most linearly in the embedding dimension, the leading sample-complexity dependence is linear in the terminal effective dimension and inverse-quadratic in the smaller of the revenue tolerance and safety margin, up to logarithmic terms. A problem-specific lower bound on an admissible subclass shows that this inverse-quadratic dependence and the linear effective-dimension factor are jointly unavoidable, up to logarithmic terms. We also extend the method to joint deployment service levels under a known tail envelope and to safe experimentation under a prior safety certificate. Numerical experiments examine sample efficiency, component contributions, comparisons with adapted constrained and regret-minimization methods, safety, computational scaling, and a semi-synthetic calibration using public retail data.</content>
+    <link href="https://doi.org/10.1177/10591478261515494"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/10591478261515530</id>
+    <title>EXPRESS: A Network Approach to Scope 3 Emissions</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Nicolás Romero Díaz, Maximiliano Udenio, Wim Van Hyfte, David Veredas</name>
+    </author>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;We develop a network-based methodology to benchmark and estimate firms' indirect greenhouse gas emissions across upstream and downstream value chain tiers. The model in principle requires monetary transaction data alongside suppliers' and clients' Scope 1 and 2 emissions. We find, however, that discarding transaction values leaves the distribution of estimates essentially unchanged, while expanding network coverage shifts it by an order of magnitude: estimates are governed by how much of the supply chain is observed rather than by how its links are weighted. This makes the approach scalable, but conditions it on a substantial supply network mapping. Applying the method to global supply chain data from FactSet combined with Trucost emissions data, we find that downstream activities account for about 61% of total value chain emissions, a decomposition not recoverable from reported figures, which cover upstream emissions only. Within the network we observe, our upstream estimates exceed reported figures in 60.6% of firm-year observations between 2010 and 2021, despite covering a narrower emissions boundary. We validate the model using a subsample of firms with SBTi-verified Scope 3 targets as a proxy for higher-quality reporting; across multiple matched samples these firms exhibit significantly lower absolute discrepancies between reported and estimated emissions, suggesting that data quality is a primary driver of estimation error rather than systematic bias in our methodology. Our approach is best understood as a transparent and reproducible benchmarking and diagnostic tool, one that can flag possible reporting discrepancies, prioritize audit and data-collection efforts, and provide a starting estimate for firms beginning Scope 3 measurement.</content>
+    <link href="https://doi.org/10.1177/10591478261515530"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/10591478261515527</id>
+    <title>EXPRESS: The Rise of Cross-Asset Supply Chain Linkages: Do Stock Investors Care about Global Commodity Risk?</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Chenchen Li, Liangfei Qiu, Jiaqi Jiang</name>
+    </author>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;This paper explores the reactions of heterogeneous stock investors to the global commodity market within cross-asset supply chain linkages, highlighting the role of operations management in shaping these dynamics. Leveraging large language models (LLMs) to extract firm-level commodity relevance from corporate financial disclosures, we construct dynamic firm–commodity linkages based on input–output relationships between China’s publicly listed firms and commodities. Our empirical analysis reveals that institutional and retail investors in commodity-linked firms exhibit significantly different responses to global commodity risk along supply chains, offering an equity-investment perspective on commodity risk management. This divergence leads to a positive lead-lag relationship between commodity returns and subsequent stock returns, which is closely associated with institutional investors’ trading activity. Crucially, this linkage varies across operational characteristics, including corporate supply chain positions, commodity exposures, and hedging disclosures, especially for institutional investors. These operational factors underscore the interplay between supply chain structure and financial decision-making. Extensions and robustness checks across complementary econometric estimation, direct investor-type identification, commodity-level heterogeneity, random assignment of commodity returns, different subperiods, and multiple market conditions further enrich and validate our findings. By integrating global commodity risk contagion into the analysis, this study advances our understanding of stock investors’ heterogeneous behavior and asset price formation. It also contributes to the operations-finance interface by demonstrating how firm–commodity input–output relationships and operational characteristics shape cross-asset interactions and trading behavior.</content>
+    <link href="https://doi.org/10.1177/10591478261515527"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1287/opre.2024.1192</id>
     <title>Optimization Under Rare Events: Scaling Laws for Linear Chance-Constrained Programs</title>
     <updated>2026-12-02T00:00:00+00:00</updated>
@@ -2582,6 +2534,42 @@
     <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;The classical ski-rental problem admits a textbook 2-competitive deterministic algorithm, and a simple randomized algorithm that ise/(e-1)-competitive in expectation. The randomized algorithm, while optimal in expectation, has a large variance in its performance: it has more than a 37% chance of the competitive ratio exceeding 2, and the chance of the competitive ratio exceeding n is Θ(1/n)!We ask what happens to the optimal solution if we insist that the tail risk, i.e., the chance of the competitive ratio exceeding a specific value, is bounded by some constant δ. We find that this additional modification significantly changes the structure of the optimal solution. The probability of purchasing skis on a given day becomes non-monotone, discontinuous, and arbitrarily large (for sufficiently small tail risk δ and large purchase cost n).</content>
     <link href="https://doi.org/10.1287/opre.2024.1240"/>
     <category term="Operations Research"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2023.04262</id>
+    <title>Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Nur Sunar, Bradley R. Staats</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios.This paper was accepted by Jeannette Song, operations management.Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2023.04262"/>
+    <category term="Management Science"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.07404</id>
+    <title>Invitation to Search or Purchase? Optimal Multiattribute Advertising</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Yunfei (Jesse) Yao</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions.This paper was accepted by Dmitri Kuksov, marketing.Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.07404"/>
+    <category term="Management Science"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1111/joms.70198</id>
+    <title>Digital Transformation of the Human Resource Function: A Systematic Literature Review and Research Agenda</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Stefan Jooss, Thomas Garavan, Emma Parry</name>
+    </author>
+    <content>&lt;b&gt;Journal of Management Studies&lt;/b&gt; &lt;br&gt;Digital technologies, such as artificial intelligence (AI), are increasingly transforming the human resource (HR) function. However, the HR technology literature has predominantly conceptualized digital transformation as technology adoption and its consequences, overlooking the capability‐building mechanisms through which it unfolds. In this systematic literature review (n = 175), we develop a conceptual framework that moves beyond linear accounts of digital transformation at the HR function level. First, we clarify the digital transformation construct through a continuum of (1) digitization of HR information, (2) digitalization of HR processes, and (3) full digital transformation of the HR operating model. We show that the literature predominantly addresses digitalization; documentation of full digital transformation is limited mainly to organizations designed digitally from the outset, offering little insight into how incumbent HR functions transform. Second, we theorize the underlying mechanisms by distinguishing between dynamic capabilitiesforandfromdigital transformation, and between digitally derived and enabling microfoundations. We argue that digital transformation does not reduce the need for dynamic capabilities but shifts their foundations towards the combination of digital and non‐digital microfoundations. These distinctions offer a template for studying digital transformation in other organizational functions and inform a future research agenda.</content>
+    <link href="https://doi.org/10.1111/joms.70198"/>
+    <category term="Journal of Management Studies"/>
     <published>2026-12-02T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2607,5 +2595,113 @@
     <link href="https://doi.org/10.1177/10422587261500353"/>
     <category term="Entrepreneurship Theory and Practice"/>
     <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/10591478261516195</id>
+    <title>EXPRESS: How Operational Updates Shape Emotional and Behavioral Responses during Disasters</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Sebastián Villa, Patricia L. Moravec, Eunae Yoo, Lu (Lucy) Yan, Alfonso J. Pedraza-Martinez</name>
+    </author>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Effective communication during disaster response is critical to saving lives. To keep the public informed during disasters, relief organizations are required to release frequent operational updates that communicate the magnitude of the events they are responding to and the scale of the resources they are deploying, such as crew size. Despite widespread use of social media by relief organizations to share operational updates, little is known about how these updates affect public emotions and compliance with official directives, such as those related to evacuations. Using a multi-method approach that combines an empirical analysis of wildfire response data and online experiments, we investigate how operational updates affect fear, an emotion typically experienced during disasters, and how fear influences behavioral intentions. Our findings reveal that releasing operational updates on social media and being transparent about human resources deployed are positively associated with public expressions of fear. This increase in fear then drives people's intention to heed official directives both in lower-urgency instances (e.g., an evacuation warning) and in higher-urgency instances (e.g., an evacuation order). Finally, we show that including information about crew experience, which speaks to responders' capacity to manage the disaster effectively, significantly reduces fear with no detectable change in behavioral compliance. These results provide an actionable, almost zero-cost strategy for relief organizations to enhance public trust and engagement during disaster responses. We advance the disaster management literature by highlighting the behavioral impacts of public emotions and contribute to operational transparency literature by identifying effective communication strategies during emergencies.</content>
+    <link href="https://doi.org/10.1177/10591478261516195"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/10591478261516203</id>
+    <title>EXPRESS: Operations Management Models for Alleviating Farmer Poverty: Economic and Technological Interventions</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Christopher S. Tang, Prashant Chintapalli, Corinna E. Wong</name>
+    </author>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;In 2015, United Nations member countries committed to achieving 17 Sustainable Development Goals (SDGs) for people, planet, prosperity, peace, and partnership by 2030. However, progress has been slow, reflecting the inherent complexity of these goals and the challenges of designing and implementing effective policies to achieve them. By identifying synergies between various key SDGs and farmer welfare, this paper examines recent Operations Management (OM) models that support governmental and organizational efforts in designing effective economic and technological interventions aimed at mitigating poverty among smallholder farmers. Specifically, we exploreeconomic interventionssuch as price and cost subsidies and minimum support prices, along withtechnological interventions, including market price information dissemination via mobile phones, online knowledge-sharing platforms, precision agriculture, and digital microloans. Furthermore, we highlight several research opportunities in this domain.</content>
+    <link href="https://doi.org/10.1177/10591478261516203"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00222437261516482</id>
+    <title>EXPRESS: More than Matchmakers: How Do Influencer Management Systems Affect Content?</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Qi Yu, Ernst C. Osinga</name>
+    </author>
+    <content>&lt;b&gt;Journal of Marketing Research&lt;/b&gt; &lt;br&gt;Influencer management systems (IMSs) have become essential tools for advertisers to reduce search frictions when identifying and selecting influencers, yet little is known about how these systems shape the content influencers produce. We construct a novel dataset of influencer content from top gaming channels on YouTube and examine a natural experiment created by the introduction of an IMS on a major digital game distribution platform. Our identification strategy exploits influencers’ varying levels of exposure to the IMS. We find that the IMS leads to a significant increase in content volume and a marginally significant increase in production effort. The increase in content volume is assortative: larger influencers expand their coverage of larger games, whereas smaller influencers expand their coverage of smaller games. However, these efficiency gains are accompanied by a reduction in content diversity, both within and across influencers. We further document that aggregate audience engagement, measured by the total number of comments, increases, and that influencers shift their non-IMS-managed content toward niche genres. We discuss the implications for platforms, influencers, and advertisers.</content>
+    <link href="https://doi.org/10.1177/00222437261516482"/>
+    <category term="Journal of Marketing Research"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00222429261515645</id>
+    <title>EXPRESS: Ratings-Informed Probit for Predicting Cannibalization</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Jeffrey P. Dotson, Elea McDonnell Feit, Mark A. Beltramo</name>
+    </author>
+    <content>&lt;b&gt;Journal of Marketing&lt;/b&gt; &lt;br&gt;When firms develop new products, they must assess not only demand, but also whether a new offering will cannibalize existing products in the portfolio. Choice-based conjoint analysis is widely used for new product forecasting, but some attributes, such as product styling or brand concept, are too complex to decompose into a small set of standard conjoint attributes. This paper proposes a ratings-informed probit model for incorporating such complex attributes into conjoint analysis. The approach supplements conjoint choice tasks with concept appeal ratings and uses the correlations in those ratings to inform the covariance structure of a heterogeneous multinomial probit model. The method is theoretically motivated, scalable to large concept sets, and can be implemented even when ratings and choice data are collected from different respondent samples. Across three empirical applications, the model substantially improves source-of-share and substitution predictions relative to benchmark models. The approach provides managers with a practical tool for screening product concepts and anticipating cannibalization within the product line.</content>
+    <link href="https://doi.org/10.1177/00222429261515645"/>
+    <category term="Journal of Marketing"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00222429261515693</id>
+    <title>EXPRESS: I Liked It Before It Was Cool: When and Why Consumers Signal Early Adoption of Popular Products</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Cory Haltman, Grant E. Donnelly, Rebecca Walker Reczek</name>
+    </author>
+    <content>&lt;b&gt;Journal of Marketing&lt;/b&gt; &lt;br&gt;Nine studies demonstrate that, once a product gains popularity, its early adopters become especially motivated to spread word of mouth (WOM) about it when doing so allows them to communicate their adoption timing to others. We find that this phenomenon, which we term “early adoption signaling,” is driven by an expectation that this form of WOM will allow early adopters to differentiate themselves from later adopters, thereby signaling both coolness and expertise. However, early adopters are partially miscalibrated: Although signaling early adoption does increase perceptions of the communicator’s expertise, it does not increase perceptions of the communicator’s coolness. Despite this partial miscalibration, we find that word of mouth that includes a mention of early adoption is effective at increasing subsequent product interest from others, which is driven by enhanced perceptions of the communicator’s expertise. In addition to documenting that early adoption signaling occurs naturally in unconstrained WOM (with both secondary data analyses and controlled experimental designs), we identify a strategy that firms can use to encourage this persuasive form of WOM, by communicating consumers’ early adopter status directly to them in marketer-driven messages.</content>
+    <link href="https://doi.org/10.1177/00222429261515693"/>
+    <category term="Journal of Marketing"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00222429261515700</id>
+    <title>EXPRESS: Keep It Real! Influencer Authenticity and Consumer Engagement</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Angela Yi GAO, Flora F. Gu, Fine F. Leung</name>
+    </author>
+    <content>&lt;b&gt;Journal of Marketing&lt;/b&gt; &lt;br&gt;Influencer authenticity is a fundamental principle that governs the effectiveness of influencer marketing. However, its empirical impact on campaign outcomes and the underlying mechanisms driving this effect remain largely underexplored in academic research. This study examines the effect of influencer authenticity on consumer engagement with sponsored posts, investigates the mechanism at play, and identifies boundary conditions that influence the strength of this relationship. Utilizing a multi-method approach comprising two field studies and two controlled experiments across multiple platforms, including Little Red Book, Instagram, and Douyin, the authors reveal a positive effect of influencer authenticity on consumer engagement with sponsored posts. This positive impact is primarily driven by a reduction in consumers’ persuasion knowledge. Furthermore, by considering one source-based cue and two message-based cues, we demonstrate that an influencer’s follower size can enhance the effect of their authenticity on consumer engagement, while a commercial goal and an other-focused tone in the sponsored post can diminish it. These findings contribute to the existing literature on influencer marketing and authenticity, offering novel insights for marketers regarding influencer selection and content strategy.</content>
+    <link href="https://doi.org/10.1177/00222429261515700"/>
+    <category term="Journal of Marketing"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00222429261516408</id>
+    <title>EXPRESS: Effects of Provider Age and Attractiveness on Commercial Outcomes in Consumer-to-Consumer Markets</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Lu Fang, Anirban Mukhopadhyay, Sang Kyu Park</name>
+    </author>
+    <content>&lt;b&gt;Journal of Marketing&lt;/b&gt; &lt;br&gt;Older adults constitute a market segment that is growing in both demographic size and economic influence. However, they are often portrayed negatively in both media coverage and existing research, which focus on the undesirable characteristics and outcomes of aging. Such adverse portrayals contrast sharply with the positive contributions actually made by older adults in the consumer-to-consumer (C2C) economy. To understand this apparent discrepancy, this research investigates inferences about older people in C2C contexts, and their effect on commercial outcomes. Building on research on motivational changes over the lifespan and social inference-making about others’ motivations, the authors posit that observers infer older (vs. younger) adults as having greater intrinsic motivation, contingent on the individual not being unattractive. The authors then leverage computer vision techniques to analyze a large-scale dataset of fundraisers and outcomes on a popular crowdfunding website, and find that older (vs. younger) project initiators, of average or higher attractiveness, are indeed more successful at fundraising. Two controlled studies then demonstrate the role of intrinsic motivation inferences in driving positive commercial outcomes. These findings contribute to a more nuanced understanding of age-related inferences and offer actionable insights for older adults participating in C2C markets, platform designers, and marketers.</content>
+    <link href="https://doi.org/10.1177/00222429261516408"/>
+    <category term="Journal of Marketing"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1111/jofi.70105</id>
+    <title>Making Money</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>GARY B. GORTON, CHASE P. ROSS, SHARON Y. ROSS</name>
+    </author>
+    <content>&lt;b&gt;The Journal of Finance&lt;/b&gt; &lt;br&gt;It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.</content>
+    <link href="https://doi.org/10.1111/jofi.70105"/>
+    <category term="The Journal of Finance"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1111/jofi.70104</id>
+    <title>Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>MARTIN OEHMKE, MARCUS M. OPP</name>
+    </author>
+    <content>&lt;b&gt;The Journal of Finance&lt;/b&gt; &lt;br&gt;We study bank capital requirements as a tool to address climate‐related financial risks and carbon externalities. An increase in capital requirements for high‐emitting firms can reduce lending to clean firms. Such crowding out can occur even under optimal prudential policy when high‐emitting firms become riskier due to increased transition risk. Using capital requirements to reduce carbon externalities may require sacrificing financial stability or prove altogether ineffective. However, capital requirements can play an indirect role by making environmental policy credible. Our model can be applied in any setting in which a capital regulator considers both credit risk and credit allocation.</content>
+    <link href="https://doi.org/10.1111/jofi.70104"/>
+    <category term="The Journal of Finance"/>
+    <published>2026-12-03T00:00:00+00:00</published>
   </entry>
 </feed>
