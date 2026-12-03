@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>NBER feed</id>
   <title>Academic Publications</title>
-  <updated>2026-12-02T13:43:49.008593+00:00</updated>
+  <updated>2026-12-03T13:43:17.591625+00:00</updated>
   <link href="https://raw.githubusercontent.com/kouroshshafi/researcher_rss/refs/heads/main/feed_content_nber" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from NBER working papers</subtitle>
+  <entry>
+    <id>https://www.nber.org/papers/w35998</id>
+    <title>Sorting by Participation: A Field Experiment in a Stem-cell Registry</title>
+    <updated>2026-11-01T00:00:00+00:00</updated>
+    <author>
+      <name>Michael Haylock, Patrick Kampkötter, Mario Macis, Susanne Seitz, Robert Slonim &amp; Daniel Wiesen</name>
+    </author>
+    <content>&lt;b&gt; NBER Working Papers&lt;/b&gt; &lt;br&gt;Unavailability of stem-cell donors at the confirmatory typing (CT) stage, an operational milestone in the stem-cell donation process, reduces the effective supply of life-saving transplants for blood cancer patients worldwide. Although potential donors register voluntarily, requests may come much later, when circumstances and commitment might have changed. Keeping registered donors engaged and identifying who will follow through are, therefore, central to how effectively registries serve patients. In a field experiment with a leading stem-cell registry, we randomize the framing of routine invitations to an engagement initiative. Relative to a business-as-usual letter, our experimental letters present the registry’s requests more saliently, and two of them add identity framings inviting donors to join a “quickly available” or a “highly committed” donor team. We find that the salience and identity framings significantly reduce initiative participation compared to the business-as-usual rate, yet intention-to-treat analyses show no detectable effect on average CT availability. Participation, however, sorts donors by reliability: participants are unavailable in 13% of cases, versus 29% of non-participants. From a managerial perspective, opting in works as a reliability flag. Prioritizing participants in our experimental arms implies a relative increase of up to 7.7% more one-year survivors compared to not using this flag. Gains from flagging are likely to be larger for registries with lower availability.</content>
+    <link href="https://www.nber.org/papers/w35998"/>
+    <category term="NBER"/>
+    <published>2026-11-01T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.nber.org/papers/w35986</id>
     <title>Debiasing Law Enforcement Officers: Evidence from an Expressive Arts Intervention in India</title>
@@ -223,18 +235,6 @@
     <published>2026-11-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.nber.org/papers/w36001</id>
-    <title>Vigilance, Risk Vulnerability, and the Precautionary Augment</title>
-    <updated>2026-11-01T00:00:00+00:00</updated>
-    <author>
-      <name>Miles S. Kimball &amp; Vincent A. Mastantuno</name>
-    </author>
-    <content>&lt;b&gt; NBER Working Papers&lt;/b&gt; &lt;br&gt;Risk raises the expected marginal utility of a prudent agent. We define this proportional change as the precautionary augment, which measures risk-induced changes in the marginal value of saving, the Lucas Tree risk-free rate, and asset prices in a derivative-saturated market where market-state securities provide incomplete coverage against idiosyncratic risk. One agent is more vigilant than another if their precautionary augment is larger for all unfair risks. We derive and compare conditions for greater vigilance, showing how to implement the Diffidence Theorem geometrically. Because risk vulnerability is equivalent to decreasing vigilance, classic results about risk vulnerability emerge as corollaries.</content>
-    <link href="https://www.nber.org/papers/w36001"/>
-    <category term="NBER"/>
-    <published>2026-11-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.nber.org/papers/w35987</id>
     <title>TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale</title>
     <updated>2026-11-01T00:00:00+00:00</updated>
@@ -243,6 +243,18 @@
     </author>
     <content>&lt;b&gt; NBER Working Papers&lt;/b&gt; &lt;br&gt;Understanding how AI is reshaping work requires an accurate account of the tasks workers perform. Workers are often the first to see how their jobs are changing, as new responsibilities and tools often appear in everyday work before these changes reach formal descriptions. Interviews with workers can help capture these emerging changes in job tasks. Yet existing methods support standardized ratings across workers, while open-ended conversations with workers remain costly to collect and synthesize at scale. We introduce the Stanford Task Network (TaskNet), an occupational taxonomy grounded directly in workers’ accounts of their everyday work. To construct TaskNet, we develop a mixed-initiative system that induces task inventories directly from workers. The system conducts interviews, standardizes reports into individual task lists, and aggregates these lists into occupational task inventories. Applied to six occupations spanning a range of education requirements and AI exposure, our system interviews 132 workers and produces 202 task statements from 2726 reports, all of which were accepted by O*NET Center analysts, compared to roughly 65%of workers’ write-in task suggestions collected through the current O*NET data collection process, a major alternative source for emerging tasks. Every statement is validated by 318 incumbents in 7923 ratings of relevance and importance. Relative to the task data from the O*NET 31.0 database for the sampled occupations, TaskNet covers 75% of the 118 published O*NET tasks and adds 79 tasks with no O*NET counterpart and 58 that refine existing statements. It covers 89% of tasks reported by held-out workers, compared with 79% for O*NET, and a larger share of the activities described in employer job postings (72.5% vs. 70.2%). Downstream, TaskNet changes AI exposure estimates in both directions, raising them for Software Developers and Lawyers, two occupations where AI’s effects are widely debated. Because such estimates guide workforce policy and training, more complete and up-to-date task lists can help direct these efforts toward the workers most likely to be affected. TaskNet provides a foundation for keeping occupational information current and grounded in workers’ experiences as AI reshapes work.</content>
     <link href="https://www.nber.org/papers/w35987"/>
+    <category term="NBER"/>
+    <published>2026-11-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.nber.org/papers/w36035</id>
+    <title>Will AI Growth Reach the Developing World?</title>
+    <updated>2026-11-01T00:00:00+00:00</updated>
+    <author>
+      <name>Daniel Björkegren, David Lagakos &amp; Mitchell VanVuren</name>
+    </author>
+    <content>&lt;b&gt; NBER Working Papers&lt;/b&gt; &lt;br&gt;This paper explores how economic growth driven by AI will impact the developing world. Our analysis is based on a growth model of a developed and developing economy where AI services are traded on the world market, and may substitute for or complement different labor inputs in production. Preferences allow for the possibility that demand for services provided by AI has an upper bound. The model predicts that developing countries may not benefit as much from AI-driven growth. First, they may lack complementary skills needed to fully utilize AI domestically. Second, they may be priced out of world markets due to their relatively lower productivity. We use our model to simulate how growth and welfare are affected by making workers more complementary to AI, subsidizing compute, speeding technology diffusion, and providing cash transfers. Numerical simulations of the model suggest that the potential for developing countries to be left behind – or having some workers lose in absolute terms – is substantial enough that researchers should study the impacts of AI on developing countries in real time.</content>
+    <link href="https://www.nber.org/papers/w36035"/>
     <category term="NBER"/>
     <published>2026-11-01T00:00:00+00:00</published>
   </entry>
@@ -375,18 +387,6 @@
     </author>
     <content>&lt;b&gt; NBER Working Papers&lt;/b&gt; &lt;br&gt;We analyze a historical episode to generate evidence on how federal eminent domain authority affected construction of energy transportation infrastructure. The 1947 amendment to the Natural Gas Act gave federally approved interstate natural gas pipelines the power to acquire rights of way by eminent domain when negotiations with landowners failed. We compare construction of interstate gas pipelines with construction of oil pipelines and of within-state gas pipelines, neither of which was directly affected by the reform, using newly digitized historical government records and trade press listings. After 1947, annual additions to interstate gas pipeline mileage rose nearly sixfold while oil pipeline growth held steady, and the gain in interstate mileage was nearly five times the gain for within-state pipelines. Both comparisons suggest that the amendment substantially increased interstate gas pipeline construction. We discuss what this historical evidence implies for current congressional proposals to provide federal eminent domain authority for interstate electricity transmission.</content>
     <link href="https://www.nber.org/papers/w36027"/>
-    <category term="NBER"/>
-    <published>2026-11-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.nber.org/papers/w36035</id>
-    <title>Will AI Growth Reach the Developing World?</title>
-    <updated>2026-11-01T00:00:00+00:00</updated>
-    <author>
-      <name>Daniel Björkegren, David Lagakos &amp; Mitchell VanVuren</name>
-    </author>
-    <content>&lt;b&gt; NBER Working Papers&lt;/b&gt; &lt;br&gt;This paper explores how economic growth driven by AI will impact the developing world. Our analysis is based on a growth model of a developed and developing economy where AI services are traded on the world market, and may substitute for or complement different labor inputs in production. Preferences allow for the possibility that demand for services provided by AI has an upper bound. The model predicts that developing countries may not benefit as much from AI-driven growth. First, they may lack complementary skills needed to fully utilize AI domestically. Second, they may be priced out of world markets due to their relatively lower productivity. We use our model to simulate how growth and welfare are affected by making workers more complementary to AI, subsidizing compute, speeding technology diffusion, and providing cash transfers. Numerical simulations of the model suggest that the potential for developing countries to be left behind – or having some workers lose in absolute terms – is substantial enough that researchers should study the impacts of AI on developing countries in real time.</content>
-    <link href="https://www.nber.org/papers/w36035"/>
     <category term="NBER"/>
     <published>2026-11-01T00:00:00+00:00</published>
   </entry>
