@@ -2,166 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-07T04:17:31.633877+00:00</updated>
+  <updated>2026-12-07T14:08:39.598249+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
-  <entry>
-    <id>https://doi.org/10.1002/sej.70063</id>
-    <title>Government‐funded experimentation: How startups use R&amp;amp;D contracts to resolve uncertainty</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Larisa Cioaca</name>
-    </author>
-    <content>&lt;b&gt;Strategic Entrepreneurship Journal&lt;/b&gt; &lt;br&gt;Startups use experimentation to reduce technological and market uncertainty, but experimentation is costly and unevenly funded. This paper examines how government‐funded experimentation relates to subsequent performance among high‐tech startups that receive federal awards. Using data on $32 billion in US government R&amp;D contracts awarded to high‐tech startups between 2001 and 2018, I distinguish between technology experimentation, measured by the value of R&amp;D contracts, and market experimentation, measured by the number of agencies awarding the R&amp;D contracts. Market experimentation is positively associated with subsequent employment, sales, and acquisition, while technology experimentation shows weaker associations with these outcomes. The findings are consistent with startups using information from multiple government buyers to learn about market opportunities and improve subsequent performance.Managerial SummaryHigh‐tech startups need to test both whether their technology works and where demand exists, but venture capital often leaves this experimentation unfunded. Using data on $32 billion in US government R&amp;D contracts awarded to high‐tech startups from 2001 to 2018, this paper shows that startups funded by more government agencies subsequently have higher employment and sales and are more likely to be acquired. Larger R&amp;D contract amounts have less consistent relationships with these outcomes. For managers, the findings suggest considering what different government customers can help the firm learn. For policymakers, they suggest that the diversity of a startup's public customer base is a vital margin to consider alongside the overall size of its R&amp;D awards.</content>
-    <link href="https://doi.org/10.1002/sej.70063"/>
-    <category term="Strategic Entrepreneurship Journal"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/orsc.2023.17369</id>
-    <title>When Data Scientists Meet Domain Experts: Artificial Intelligence, Epistemic Conflict, and Knowledge Transformation</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Mayur Joshi, Ning Su, Mark Zbaracki</name>
-    </author>
-    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Predictive artificial intelligence (AI) models developed by data scientists promise to transform organizational knowledge, yet in practice, the predictions remain inscrutable to domain experts. Existing explanations situate the problems in the opacity of the AI tools, failed adoption, or jurisdictional conflict but offer limited insight into how to make the knowledge accessible. Here, we show how the problem emerges from the competing epistemic stances of data scientists and domain experts, which create conflict over how to produce and evaluate knowledge. We then ask how data scientists and domain experts address that conflict so that their work with AI satisfies each group’s standards for producing and evaluating knowledge. Drawing on an 18-month inductive study of three large Indian banks, we show that the data scientists produce new knowledge, but domain experts hold the power to decide whether it is deployed. Our findings distinguish between epistemic and jurisdictional conflict. We show that data scientists first try to address the epistemic conflict directly through assimilative practices that follow one epistemic stance or the other. When these practices fail to transform knowledge, data scientists learn to address the conflict indirectly through four bridging practices. These practices help the domain experts transform knowledge by embedding the data scientists’ predictions in the boundary objects and practices that the domain experts already use. Our findings reveal how power based on expertise rather than jurisdictional control can make possible the coproduction of knowledge.Funding: This research was supported in part by funding from the Social Sciences and Humanities Research Council [Grant 430-2024-01156] to M. Joshi.</content>
-    <link href="https://doi.org/10.1287/orsc.2023.17369"/>
-    <category term="Organization Science"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2022.0205</id>
-    <title>Exploration Optimization for Dynamic Assortment Personalization under Linear Preferences</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Fernando G. Bernstein, Sajad Modaresi, Denis Saure</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;We study dynamic assortment personalization, where an online retailer adaptively selects assortments based on customer attributes to learn preferences and maximize revenue. We assume that product utilities depend linearly on customer attributes through an unknown coefficient matrix, leading to an exploration–exploitation trade-off. We identify price-driven and linearity-driven exploration efficiencies, showing that not all products need to be offered to all customer profiles to recover optimal assortments. We establish an instance-dependent regret lower bound characterized by a linear program, which we call the Regret Lower Bound (RLB) problem. Because the RLB has a complex structure and depends non-trivially on unknown parameters, we introduce an alternative formulation, called the Exploration-Optimization problem, that yields an interpretable exploration structure and can be formulated as a tractable mixed-integer linear program. We develop learning policies that select efficient exploration sets by solving either problem and establish a regret upper bound for the Exploration-Optimization policy. Using data from a large Chilean retailer, we demonstrate that our policies substantially outperform Thompson sampling in terms of both regret and computational efficiency, while remaining scalable in practice.</content>
-    <link href="https://doi.org/10.1287/opre.2022.0205"/>
-    <category term="Operations Research"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.07919</id>
-    <title>Advertising by Recruiting Influencers</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Maya Jalloul, Vasiliki Kostami</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;The rise of social media platforms has enabled customers to rely on influencers and peer reviews to guide their purchasing decisions. As products increasingly focus on experiences, firms are leveraging influencer marketing as a crucial tool. This paper addresses key challenges of influencer marketing by considering different types of influencers and partnership schemes alongside the impact of social learning. We introduce a two-period model wherein, in the initial period, the firm unveils a new product experience of unknown quality alongside an influencer marketing campaign. The campaign relies on two types of influencers that differ in popularity and engagement levels and two partnerships: sponsored advertising and public relations. Customers base their purchasing decisions on their original (heterogeneous) beliefs, influencer-driven information, and reviews from early adopters in the second period. When customers are equally likely to follow any given influencer, the firm should choose a single influencer type and partnership. Consumer reviews complement influencer marketing when products are initially undervalued, increasing the returns to influencer investment. Moreover, within a societal structure characterized by distinct classes, in which followers and influencers often belong to the same class, a mix of influencer types and partnership schemes may become optimal. Our study provides guidance on selecting influencer types, partnership schemes, and social media platforms based on engagement, popularity, audience composition, and platform characteristics.This paper was accepted by Jeanette Song, operations management.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07919 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.07919"/>
-    <category term="Management Science"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.05427</id>
-    <title>Whiplash: Congestion Dissipation in a Disrupted Circulatory Shipping System</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Ming Hu, Chaoyu Zhang</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;The (post)pandemic period was marked by numerous port disruptions, leading to delays and rising costs for shippers. We build a fluid model in transient states to investigate how a disruption at one port can affect the disrupted port and its counterpart in another country in a circulatory container shipping system, where a stream of fleets moves goods back and forth between the two ports. Port disruption leads to two types of congestion: the inbound backlogs, which occur when ships are unable to enter the port, and the outbound backlogs, which arise when goods are unable to be loaded onto ships for transport to other ports. We analytically characterize the system’s recovery time, measured from the onset of the port closure until normal operations are restored, and the dynamics of inbound and outbound backlogs during recovery. We identify a whiplash effect in which outbound backlogs alternate between ports, creating oscillatory congestion patterns because of the disruption-induced uneven spatial distribution of ships. Our analysis reveals that simply increasing ship capacity may not expedite system recovery, highlighting the importance of coordination between port authorities and shipping companies when jointly planning capacity expansions. Furthermore, we examine several extensions of the model. We use the two-port system as a building block to analyze bipartite and cyclic network structures, and we also consider scenarios in which a port experiences multiple disruptions. In all cases, the whiplash effect persists, thereby demonstrating the robustness of our findings. Finally, we use the prediction from our theoretical model as a feature and apply machine learning techniques to predict the time that vessels spend in Shanghai Port after a typhoon disruption and show that using the predictor derived from our theoretical model, alongside all relevant vessel and voyage attributes as raw features, significantly reduces prediction errors by roughly 10%–30% on average compared with not using it.This paper was accepted by Elena Katok, operations management.Funding: This work was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05427 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.05427"/>
-    <category term="Management Science"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.07660</id>
-    <title>Biodiversity Risk in the Corporate Bond Market</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Sevgi Soylemezgil, Cihan Uzmanoglu</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;We show that a biodiversity risk premium has emerged in the U.S. corporate bond market following the United Nations Biodiversity Conference (COP15) in October 2021. COP15 placed biodiversity on the global regulatory agenda and raised transition risks for exposed firms. After COP15, a one standard deviation increase in a firm’s biodiversity footprint is associated with a 7% increase in its secondary market yield spreads, whereas this relation is insignificant before COP15. The biodiversity effect is also present in primary bond markets, most pronounced for medium-term bonds and distinct from climate-related mechanisms. Furthermore, a higher biodiversity footprint is associated with a lower likelihood of issuing medium-term bonds after COP15, consistent with firms managing their biodiversity-related risks. Evidence from firms’ biodiversity dependencies suggests that physical biodiversity risks are also priced in the bond market.This paper was accepted by Bo Becker, finance.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07660 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.07660"/>
-    <category term="Management Science"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.08443</id>
-    <title>Do Fund Managers’ Commitments to Responsible Investing Affect Private Information Acquisition, Information Environment, and Corporate Sustainability?</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Sumit Agarwal, Johan Sulaeman, Yue Zhang, Zhe Zong</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;We investigate the effects of mutual funds’ commitments to responsible investing on their information acquisition activities and the corresponding externalities for other stakeholders. After committing to responsible investing (via United Nations Principles for Responsible Investment (UNPRI)), fund managers increase private information acquisition activities, that is, corporate site visits, particularly focusing on environmental and social issues. These visits generate negligible private investment value for the visiting funds. However, the information environment at the stock level improves following these visits with lower consensus analyst forecast errors. In addition to the information production role of these visits, they also generate positive externalities for other stakeholders through incremental improvements in the sustainability practices of the firms receiving sustainability-focused site visits from UNPRI fund managers. Collectively, the paper highlights the private costs and social benefits of responsible investing.This paper was accepted by Will Cong, finance.Funding: S. Agarwal and J. Sulaeman acknowledge research support from Sustainable and Green Finance Institute [Grant WBS A-0006413-00-00]. Y. Zhang acknowledges financial support from the National Natural Science Foundation of China [Grant 72402239] and China Scholarship Council. This work was supported by the Ministry of Education, Singapore [Social Science and Humanities Research Thematic Grant SSRC2024-SSHRTG-022]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not reflect the views of the Social Science Research Council (Singapore) and the Ministry of Education (Singapore).Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08443 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.08443"/>
-    <category term="Management Science"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1177/00222437261511019</id>
-    <title>EXPRESS: Slim Shading in Ad Auctions: Adjustment of Bidding Strategies to First-Price Rules</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Robert Zeithammer, Miguel Alcobendas</name>
-    </author>
-    <content>&lt;b&gt;Journal of Marketing Research&lt;/b&gt; &lt;br&gt;We study how bidders adjusted to a switch from second-price to first-price auction rules on a large online advertising exchange. Under first-price rules, bidders should strategically reduce (“shade”) their bids. To assess whether observed bid reductions were sufficient given the competition each bidder faced, we develop a nonparametric estimator of a lower bound on the valuation underlying each bid. The estimator relies on localized measures of competition and does not require assumptions of bidder symmetry, valuation independence, or equilibrium bidding. Applying the method to more than 40 million auctions involving eight major demand-side platforms, we find pervasive insufficient bid shading after the switch. The implied lower bounds on valuations remain substantially above pre-switch levels for at least three months after the transition, indicating that none of the bidders we study shaded sufficiently. This finding is robust to alternative definitions of local competition, richer conditioning information, and variations in the assumptions underlying the estimator. The results suggest that adjustment to major auction-design changes can be surprisingly slow even among sophisticated algorithmic bidders, with implications for marketplace design and the interpretation of short-run “A/B test” experiments.</content>
-    <link href="https://doi.org/10.1177/00222437261511019"/>
-    <category term="Journal of Marketing Research"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1177/00222429261510754</id>
-    <title>EXPRESS: How Gig Sellers Do the Hustle</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Eileen Fischer, Sandy D. Jap</name>
-    </author>
-    <content>&lt;b&gt;Journal of Marketing&lt;/b&gt; &lt;br&gt;We conceptualize and develop theoretical insights related to a neglected category of market actors: gig sellers. Gig sellers are independent agents who sell products on behalf of a specific brand with marketing support. They face semi-entrepreneurial opportunities, meaning that while they are entirely responsible for managing the customer sales funnel, they do not develop new products or services like conventional entrepreneurs. They are compensated solely by sales commissions and do not receive salaries or benefits like organizational salesreps. Drawing on a large set of qualitative data from effective agents, we inductively and abductively draw inspiration both from literature and our analyses to unpack how these agents seize the opportunity to accomplish what is important to them. We find prominent reliance on effectual versus predictive practices is crucial to satisfactory achievement of outcomes. We expand our understanding of the range of outcomes that gig selling may result in, whether it be to remain in gig sales (enacting long-term loyalty, switching teams, or enriching) or enter alternative opportunity corridors (pursuing entrepreneurship, seeking employment). Our theoretical insights contrast with findings regarding salespeople in institutional settings and other categories of independent agents. Practical implications for agents and organizations are developed.</content>
-    <link href="https://doi.org/10.1177/00222429261510754"/>
-    <category term="Journal of Marketing"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1111/joms.70178</id>
-    <title>The Impacts of Host Culture Heterogeneity on Learning from Success Versus Failure in Foreign Direct Investments</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Yuping Zeng, Sangcheol Song, Soonkyoo Choe</name>
-    </author>
-    <content>&lt;b&gt;Journal of Management Studies&lt;/b&gt; &lt;br&gt;This study examines the differentiated influences of host culture heterogeneity on the learning outcomes of multinational enterprises' (MNEs) success and failure experiences in foreign direct investments (FDI). We posit that host culture heterogeneity among prior successful FDIs reduces the beneficial effect of an MNE's success experience on a subsequent FDI, particularly when the cultural differences between the subsequent FDI and the MNE's prior successes are significant. In contrast, host culture heterogeneity among prior failed FDIs enhances the learning benefits of failure experience, and this effect is more pronounced when the subsequent FDI is culturally distant from the prior failures. Using FDI data of South Korean MNEs between 1990 and 2016, we find support for our hypotheses, demonstrating that host culture heterogeneity has divergent impacts on the learning outcomes of MNEs' success versus failure FDI experiences. This study enhances our understanding of the conditions under which host culture heterogeneity may weaken or strengthen the learning benefits of an MNE's FDI experience.</content>
-    <link href="https://doi.org/10.1111/joms.70178"/>
-    <category term="Journal of Management Studies"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1111/1475-679x.70097</id>
-    <title>Partisan Banks and Creditor Coordination Within Loan Syndicates</title>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <author>
-      <name>Robert M. Bushman, Sang Woo Sohn, Jianxin (Donny) Zhao</name>
-    </author>
-    <content>&lt;b&gt;Journal of Accounting Research&lt;/b&gt; &lt;br&gt;We investigate how firm‐level partisanship influences interactions between banks in the syndicated loan market. Because politically divergent banks hold conflicting perceptions of economic conditions, ideological distance between banks impedes consensus and elevates expected coordination costs. We find that greater political distance between a lead arranger and a participant reduces the participant's likelihood of joining a syndicate and lowers its retained loan share relative to the lead. The relation between political distance and loan share differences intensifies during periods of high national political polarization. Moreover, greater political diversity within a syndicate is associated with less restrictive loan covenants and higher interest spreads, reflecting a trade‐off where lenders sacrifice contingent control to avoid costly renegotiation gridlock. Validating our disagreement mechanism, we show that following presidential elections, banks politically misaligned with the incoming administration issue significantly more pessimistic macroeconomic forecasts than aligned banks.</content>
-    <link href="https://doi.org/10.1111/1475-679x.70097"/>
-    <category term="Journal of Accounting Research"/>
-    <published>2026-11-16T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1002/smj.70144</id>
-    <title>Should birds of a feather flock together: How public criticism shapes pressures for sustainability conformity and differentiation</title>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <author>
-      <name>Nareuporn (Bell) Piyasinchai, Matthew Grimes</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;While firms face pressure to engage in Environmental, Social, and Governance (ESG) practices, it is unclear how they should specifically engage given the breadth of sustainability‐related concerns. Drawing on optimal distinctiveness and social evaluations research, we argue that public criticism directed toward an industry creates oscillating pressures for firms to conform with or deviate from industry ESG norms. Using data on 8176 global companies from 2013 to 2022, we find that although ESG conformity benefits investor evaluations, once industry peers' public criticism accumulates beyond a threshold, ESG differentiation is rewarded, particularly when firms increase material ESG practices and reduce immaterial ones. Our study reveals how public criticism dynamically reshapes the evaluative processes by which investors determine firm legitimacy, bridging optimal distinctiveness and social evaluations literatures.Managerial SummaryOur research indicates that firms often adopt similar ESG practices as their industry peers, which usually enhances investor evaluations. However, this conformity can backfire and become a liability when industry peers face significant criticism. In such scenarios, firms that adopt distinctive ESG practices compared to the industry tend to receive greater rewards, especially when differentiation involves increasing material ESG practices and reducing immaterial ones. Therefore, while adopting ESG norms can be beneficial, managers should be vigilant of public opinion and ready to deviate from those norms when necessary.</content>
-    <link href="https://doi.org/10.1002/smj.70144"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-11-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1002/smj.70143</id>
-    <title>Silent female representation and tech entrepreneurial project evaluation: The role of evaluators' genders</title>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <author>
-      <name>Yan “Anthea” Zhang, Lun Li, Jizhen Li, Xiwei Yi</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;We examine how the nature of female representation in tech entrepreneurial projects may be related to the evaluations of the projects. We argue thatsilent female representation—i.e., women are present but do not speak in representing projects—may reinforce the stereotyped view of women, resulting in lower project evaluations relative to male‐only projects, whereas active female representation may not lead to evaluation penalty. We further predict that the negative association between silent female representation and project evaluation is stronger when the evaluators are women than when they are men. Conducted in a unique setting wherein female and male evaluators on panels, independently and confidentially, rated funding applications represented by various mixes of male and female entrepreneurs, our study provides evidence that is consistent with these predictions.Managerial SummaryIt is widely recognized that female entrepreneurs face greater challenges than their male counterparts when seeking external financial resources in the tech sector. This funding disparity may start from evaluation disparity. We find that projects with silent female representation—i.e., women are present but do not speak—receive lower evaluations than male‐only projects, whereas projects with active female representation receive evaluations comparable to male‐only projects. We also find that female evaluators are more likely than male evaluators to penalize projects with silent female representation. Our research offers valuable insights into strategies for fostering gender equality in traditionally male‐dominated fields.</content>
-    <link href="https://doi.org/10.1002/smj.70143"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-11-17T00:00:00+00:00</published>
-  </entry>
   <entry>
     <id>https://doi.org/10.1002/sej.70066</id>
     <title>The entrepreneur as ecosystem architect: Economic foundations for strategic entrepreneurship in the age of
@@ -296,30 +140,6 @@
     <published>2026-11-17T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/isre.2025.2332</id>
-    <title>Does Private Equity Hurt or Improve Healthcare Value? New Evidence and Mechanisms</title>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <author>
-      <name>Minghong Yuan, Wen Wen, Indranil Bardhan</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Given the significant investments by private equity (PE) firms in healthcare, it is increasingly important for stakeholders, including policymakers, care providers, and patients, to understand how PE ownership affects healthcare value, defined as the quality of care delivered relative to clinical resources used. Using longitudinal data on U.S. hospitals from 2008 to 2020, we find that PE ownership reduces healthcare value. Reductions in clinical staffing following PE acquisition partly explain this pattern: lower staffing reduces operating costs but also weakens hospitals’ capacity to maintain care quality. However, hospitals with stronger health information sharing capabilities experience substantially smaller declines in healthcare value, as these capabilities support cost reduction while mitigating care quality deterioration. Our findings offer actionable insights for healthcare stakeholders including identifying the underlying mechanisms that explain the impact of health information sharing on care value. Policymakers should evaluate PE acquisitions using a comprehensive, value-based framework which measures both care quality and costs. Hospital administrators should prioritize IT investments that strengthen information sharing across providers, whereas policymakers should promote common health data interoperability standards. Together, these efforts can help PE-owned hospitals preserve care quality under financial pressure and better align PE firms’ financial objectives with the goals of value-based care.</content>
-    <link href="https://doi.org/10.1287/isre.2025.2332"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1002/smj.70142</id>
-    <title>Temporal tradeoffs and contracting dynamics in buyer–supplier agreements</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Jeffrey J. Reuer, Toby X. Li</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;We examine temporal tradeoffs and contracting dynamics in buyer–supplier agreements by investigating how suppliers' contractual terms change when contracting with initial clients versus new clients in the future. We use information economics and research on certifications in interorganizational relationships to delve into the mechanisms leading to potential improvements in suppliers' contractual terms. We situate the empirical analysis in the context of onshore oil and gas drilling projects to examine the liabilities for project‐related risks that startup drillers assume when contracting with client producers. Evidence indicates that when drillers initially work for prominent client producers, the drillers assume more risks in these first contracts, but fewer risks in subsequent agreements with other client producers. We argue and show that the degree to which a specific driller obtains better terms in future deals owing to its initial client's prominence will be attenuated when subsequent clients have more information on the value of the driller's resources and capabilities. Specifically, the resulting reduction in risks borne by the driller will be smaller when the driller was founded by a serial entrepreneur and when the subsequent client is vertically integrated into drilling operations.Managerial SummaryThis study examines the contracting dynamics that startups experience as suppliers in buyer–supplier agreements. Startups often bear more risk in initial deals to build credibility, especially when contracting with prominent clients, and such affiliations can then lead to improved terms for startups in subsequent contracts with other clients. However, this follow‐on benefit of working with a prominent client depends upon whether subsequent clients have more information on the startup's resources and capabilities. In particular, the risk‐reduction effect of working with an initial client that is prominent will be smaller for those startups founded by serial entrepreneurs. It will also be smaller when the subsequent client is vertically integrated into the value chain activities carried out by the startup. Using data from startups in the oil and gas drilling industry, we illustrate the dynamics and tradeoffs that startup drillers encounter when contracting with established client producers.</content>
-    <link href="https://doi.org/10.1002/smj.70142"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1093/restud/rdag125</id>
     <title>From Design to Disclosure</title>
     <updated>2026-11-18T00:00:00+00:00</updated>
@@ -353,78 +173,6 @@
     <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Our goal is to offer proof of concept for the idea that behavioral networks emerging with and beyond assigned treatment networks in experiments can provide a valuable window on agency. We call these often unobserved behavioral structures phantom networks. Most evidence of agency is entangled with audience—what people recall, how others attribute, or who is seen to act. We strip that away to observe agency directly in the ties participants build within and beyond what they are assigned. Their deviation from assignment is not error but structure in action, a behavioral trace of agency. We offer three exhibits of that “behavioral deviation” revealing agency in gendered brokerage, rival brokerage, and structural reproduction. Across the three exhibits, behavioral deviation shows how a team works (sometimes in surprising ways), not how well the team works. Teams perform as expected in theory, but the behavior responsible for their performance is made more apparent by watching behavioral deviation. We close with a summary proof of concept and discussion of next steps for particularly promising future work.Funding: This work was made possible by financial support from the University of Chicago Booth School of Business for data-processing software and financial support from MIT Sloan for transitioning our earlier experiment to the more flexible Empirica platform and funding the experiment trials on which we report here.</content>
     <link href="https://doi.org/10.1287/orsc.2024.19305"/>
     <category term="Organization Science"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2024.1510</id>
-    <title>Online Review Generation in the Digital Age: A Meta-Analytic Study of Online Review Behavior</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Hong Hong, DaPeng Xu, Xiaoquan (Michael) Zhang</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;A large body of literature on online review generation has investigated various antecedents to online review characteristics. However, the mixed and even contradictory findings in this domain have hampered a clear understanding of consumers’ online review behavior for both researchers and practitioners, thereby complicating actionable strategies. To address this issue, we conduct a comprehensive meta-analysis of 154 independent samples from 152 empirical papers, synthesizing the relationships between 28 antecedent factors and 12 review features, which we categorize into rating-based (evaluative) and non-rating (expressive) dimensions. Our results indicate that rating attributes are dominantly driven by stable reviewer tendencies and market-level reputation cues, whereas non-rating features—such as text length and image inclusion—are primarily influenced by reviewer social embeddedness and platform engagement. Crucially, we identify that inconsistencies in prior literature can be explained by critical boundary conditions, including platform type (business-hosted vs. third-party), goods type (service vs. tangible), and cultural background (Asia vs. North America). By distinguishing between evaluative and expressive review components, our study reconciles mixed findings and uncovers underlying mechanisms such as expectation-based evaluation and self-presentation. The findings provide a robust theoretical foundation for empirical model specification and offer actionable insights for retailers and platforms to optimize reputation management and system design. Ultimately, our work offers a holistic framework for understanding online review behavior and proposes a rich agenda for future research in the digital marketplace.</content>
-    <link href="https://doi.org/10.1287/isre.2024.1510"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2022.0466</id>
-    <title>Decision Considerations Influencing Information Systems Modularity: A Multimethod Study of LEGO</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Stefan Henningsson, Ben Eaton, Lorenz Törmer, Suprateek Sarker</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;. The maturing of concepts such as microservices and open application programming interfaces (APIs) has radically increased the practicality of fine-grained modularization in Information Systems (IS) architecture. These are critical technical advancements, given the central role of modularity in the ability of IS to transform and meet future organizational needs efficiently. Nevertheless, reports from practice suggest that, when presented with new opportunities for modularization, organizations face multifaceted decision criteria and do not necessarily embrace new approaches as may be expected. While emergent IS literature observes that organizations’ decisions on modularity in IS may involve competing concerns, understanding of the considerations involved and how they influence such decisions remains limited. To examine these considerations, we intensively study the experience of LEGO, a global toy company. Specifically, we sequentially apply multiple methods consisting of an exploratory inductive analysis of LEGO’s approach to IS modularity decisions over 36 months, which then informs a crisp-set qualitative comparative analysis (QCA) of 31 episodes of LEGO’s situated decision-making on IS modularity. Through the analysis, we find the rationale for a purposeful choice between two forms of modularity that differ in granularity of decomposition, rather than a linear pursuit of maximizing decomposability in IS architecture. We bring to the fore a perspective of IS modularity as situated decisions reconciling competing demands in pursuit of the right type of modularity, in the right place to achieve the right effect. Our findings add nuance to modularity in the context of IS architecture and explain the complex causality of IS modularity decisions.</content>
-    <link href="https://doi.org/10.1287/isre.2022.0466"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2024.0917</id>
-    <title>Campaigns That Click: Unleashing the Power of Push Notifications on Mobile Apps</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Zhuping Liu, Bicheng Yang, Subodha Kumar</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Push notifications can do more than promote a single merchant: They can redirect attention across an entire mobile marketplace. Drawing on more than 200 campaigns, 60 million user-campaign observations, and two controlled experiments, this study shows that notifications substantially increase same-day engagement with advertised merchants while also generating meaningful spillovers to other merchants within and across categories. Effectiveness varies by merchant, user, message design, and delivery timing. Notifications tend to work especially well for less prominent merchants, newer users, Android users, deeper discounts, urgency cues, and carefully timed delivery. However, repeated exposure produces diminishing returns and can eventually reduce engagement as annoyance and attentional overload increase. For platform managers, the findings support managing notifications as a portfolio rather than evaluating campaigns in isolation: targeting, message design, timing, cross-merchant benefits, and cumulative frequency should be optimized jointly. Platforms should also incorporate spillover value into campaign pricing, performance reporting, and merchant communication. For policymakers and platform-governance leaders, the results underscore the importance of meaningful consent, frequency controls, and transparent notification practices that protect user attention while preserving the economic benefits of timely, relevant mobile communication.</content>
-    <link href="https://doi.org/10.1287/isre.2024.0917"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2023.0461</id>
-    <title>“Generate” the Future of Work Through AI: Empirical Evidence from Online Labor Markets</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Jin Liu, Xingchen (Cedric) Xu, Xi Nan, Yongjun Li, Yong Tan</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Generative AI is reshaping online labor markets in ways that go beyond simple job displacement. Using evidence from a leading freelance platform around the release of ChatGPT, this study shows that demand falls sharply in markets whose tasks closely match large language model capabilities. Labor supply also declines, but less than demand, leaving remaining freelancers to compete more intensely for fewer jobs. The study also identifies an important adaptive response: Some freelancers shift toward programming-intensive work as generative AI lowers the human-capital barrier to coding. These transitions are not evenly distributed. Higher-skilled freelancers are more likely to make the shift and to preserve or improve their earning efficiency, whereas less-skilled workers face greater risk of being left behind. The findings suggest that platforms and policymakers should treat AI not only as an automation shock but also as a force that redirects labor supply. Effective responses include real-time information about changing demand, targeted reskilling support, and training that builds workers’ capacity to learn and use new AI tools strategically.</content>
-    <link href="https://doi.org/10.1287/isre.2023.0461"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2024.1104</id>
-    <title>Technology-Mediated Services in Healthcare: Evaluating Telehealth Delivery Models for Underserved Populations</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Kyuyeon (Jenny) Rhee, Xiao Liu, Tan (Suparerk) Lekwijit, Pei-yu Chen</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Telehealth is often promoted as a way to expand healthcare access, particularly for underserved populations, yet its benefits are far from uniform. Our research shows that how telehealth is delivered matters. Using data from U.S. Community Health Centers, we examine two common delivery models for mental healthcare: specialist-facilitated telehealth, in which health centers connect patients with external specialists, and remote telehealth, in which patients receive care virtually from their own locations. We find that specialist-facilitated telehealth expands access, increasing the number of mental health patients served and visits, with particularly strong benefits in areas where specialists are scarce and clinical need is high. Remote telehealth, by contrast, does not increase access on average but improves adherence to standardized depression screening and follow-up protocols. Its benefits also depend on local conditions; limited device access can constrain utilization gains, whereas transportation barriers increase the value of remote care. For healthcare organizations and policymakers, these findings suggest that the benefits of telehealth depend on how and where it is implemented. Different delivery models address different barriers. Effective telehealth strategies should, therefore, match the design of care delivery to the specific constraints facing the communities that they serve.</content>
-    <link href="https://doi.org/10.1287/isre.2024.1104"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2024.1282</id>
-    <title>Navigating the Sea of Reviews: Unveiling the Effects of Introducing AI-Generated Summaries in E-Commerce</title>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <author>
-      <name>Qili Wang, Yi Su, Liangfei Qiu, Runyu Chen</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;AI-generated review summaries are reshaping how consumers access product information, but their influence also extends to consumers who write reviews. Examining Amazon’s rollout of AI-generated review summaries, we find that these summaries encourage more review contributions and richer content. Consumers discuss product attributes absent from the summaries and elaborate on topics already covered. A controlled experiment suggests that summaries strengthen consumers’ belief that their contributions, together with others’, help future buyers make informed decisions. The increase in review contributions is stronger for products with many existing reviews or mixed ratings. Platform managers could prioritize summaries for products with mixed ratings, for which additional reviews can provide a more complete picture for future buyers. To build on richer review content, platforms could use writing prompts that highlight product attributes underrepresented in AI summaries. However, additional analyses suggest that AI summaries disproportionately benefit products that already sell well, potentially reinforcing sales concentration. Platforms could increase exposure for niche or new products, whereas policymakers could encourage fairness standards and periodic assessments of how AI-generated summaries affect product visibility and sales concentration. These findings highlight the potential of AI summaries to encourage consumer contributions, drawing attention to the risk of increased sales concentration.</content>
-    <link href="https://doi.org/10.1287/isre.2024.1282"/>
-    <category term="Information Systems Research"/>
     <published>2026-11-18T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -716,30 +464,6 @@
     <published>2026-11-20T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/isre.2024.1230</id>
-    <title>Impact of Data Privacy Regulations on Recommender Systems Performance</title>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <author>
-      <name>Liben Chen, Meizi Zhou, Yicheng Song, Gediminas Adomavicius</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Data protection regulations like GDPR and CCPA let consumers delete personal data or opt out of collection, but companies struggle to understand how these practices affect their recommendation systems. This matters because recommendations drive substantial revenue; according to industry reports, Netflix’s system saves more than $1 billion annually, and personalized suggestions generate 35% of Amazon purchases. We analyzed how different data privacy practices impact recommendation accuracy using large-scale simulations with real-world data. A critical finding: Context matters enormously. For services where user preferences are more stable (e.g., streaming platforms), opting out barely affects recommendation quality while deleting data cuts performance dramatically. However, for platforms where preferences and needs can change frequently (e.g., e-commerce), deleting old data can actually improve recommendations while opting out severely harms them. For policymakers, this means one-size-fits-all regulations may be counterproductive. For companies, we demonstrate that data privacy practices can be redesigned: users can protect their most revealing data while maintaining close-to-optimal recommendation quality. This challenges the tradeoff between privacy and personalization, showing both could be achievable through smarter design. Companies should offer context-appropriate privacy options; regulators should recognize different platforms need different approaches.</content>
-    <link href="https://doi.org/10.1287/isre.2024.1230"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-20T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2025.1970</id>
-    <title>Mobile Location-Based Recommendation Systems and Local Businesses: Evidence from the Restaurant Industry</title>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <author>
-      <name>Jin Soo Han, Gunwoong Lee, Keongtae Kim</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;When looking for a place to eat, how much do recommendations on your smartphone influence your choice? Can they help restaurants tucked away on side streets thrive in an age of algorithmic recommendations? We studied the launch of a location-based recommendation feature on South Korea’s largest search platform, tracking 16,720 restaurants over eight months.We find that visibility matters, but its benefits are uneven. Restaurants tucked away on side streets, far from subway stops, attracted the most additional attention when recommended by the algorithm. Yet this advantage did not translate into greater intentions to visit. Making a restaurant easier to discover did not necessarily overcome the inconvenience of reaching it.Digital information helped bridge this online-to-offline friction. Hard-to-reach restaurants with stronger online reputations and richer information, including customer reviews, photos, and menus, were better able to turn attention into visit intentions.For small businesses, visibility creates opportunities, but credible information helps turn attention into potential customers. For platforms and policymakers, location-based recommendations can bring overlooked businesses into view, but realizing their potential requires making reliable information readily available to consumers.</content>
-    <link href="https://doi.org/10.1287/isre.2025.1970"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-20T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1177/10422587261500357</id>
     <title>War and Entrepreneurship: A Synthetic Control Study of the Russia-Ukraine Conflict</title>
     <updated>2026-11-20T00:00:00+00:00</updated>
@@ -750,18 +474,6 @@
     <link href="https://doi.org/10.1177/10422587261500357"/>
     <category term="Entrepreneurship Theory and Practice"/>
     <published>2026-11-20T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1007/s11142-026-10001-4</id>
-    <title>Disclosing work-from-home flexibility to compete for talent? Evidence from job postings</title>
-    <updated>2026-11-21T00:00:00+00:00</updated>
-    <author>
-      <name>Charles Ham, Rebecca N. Hann, Wenfeng Wang, Jingwen Yang</name>
-    </author>
-    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;Job postings serve as one of the primary means to communicate with prospective employees, enabling employers to highlight the benefits of the position and attract qualified applicants. As work-from-home flexibility has become increasingly prevalent, this study examines whether employers strategically disclose work-from-home flexibility in their job postings and how this disclosure is associated with hiring outcomes. Using a comprehensive sample of job postings from US employers between 2017 and 2024, we find that employers are more likely to disclose work-from-home flexibility when facing greater labor market competition and that disclosing this flexibility is associated with a higher job vacancy filling rate, especially when work-from-home information is disclosed in a more salient manner. However, we document a positive association between work-from-home disclosures and subsequent employee turnover, suggesting potential costs associated with these disclosures. These findings add to the growing literature on firms’ strategic disclosure targeted towards labor markets.</content>
-    <link href="https://doi.org/10.1007/s11142-026-10001-4"/>
-    <category term="Review of Accounting Studies"/>
-    <published>2026-11-21T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.1177/01492063261501111</id>
@@ -1172,18 +884,6 @@
     <published>2026-11-24T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/isre.2024.1314</id>
-    <title>Understanding the Prompting Effects of Chain-of-Thought on Human Collaboration with Generative AI</title>
-    <updated>2026-11-24T00:00:00+00:00</updated>
-    <author>
-      <name>Xusen Cheng, Lu Gao, Qiguang Yang, Xin (Robert) Luo</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;It is well established that Chain-of-Thought (CoT) reasoning improves model performance in Generative Artificial Intelligence (GenAI). Far less understood is whether presenting CoT reasoning in AI-enabled interfaces enhances users’ perceived trust in GenAI’s competence in performing tasks. Drawing on the Heuristic-Systematic Model, we develop a theoretical framework in which CoT presence and quality trigger either heuristic perceptions of transparency or systematic perceptions of diagnosticity and germane cognitive load, with distinct mechanisms across task-difficulty conditions. Across a series of online experiments, we identify two key findings. First, high-quality CoT consistently enhances perceived trust in GenAI’s ability to generate correct outputs, regardless of task difficulty. Notably, under high-difficulty conditions, users’ trust in GenAI is primarily driven by the greater germane cognitive load perceived from high-quality CoT, whereas under low-difficulty conditions, trust is primarily driven by perceived transparency or diagnosticity. Second, low-quality CoT reduces users’ competence trust in GenAI that generates incorrect outputs only under low-difficulty conditions and only when users engage in careful processing, operating through perceived diagnosticity. Yet, under high-difficulty conditions, low-quality CoT amplifies trust via perceived transparency. By disentangling the cognitive pathways through which CoT shapes competence trust in GenAI and by identifying task difficulty as a critical boundary condition, these findings deepen our understanding of transparent reasoning in AI interfaces and offer valuable insights for deploying CoT in GenAI systems.</content>
-    <link href="https://doi.org/10.1287/isre.2024.1314"/>
-    <category term="Information Systems Research"/>
-    <published>2026-11-24T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1002/hrm.70112</id>
     <title>Confident and Well‐Connected: The Interplay of Line Managers'
                     &lt;scp&gt;HR&lt;/scp&gt;
@@ -1320,20 +1020,6 @@
     <published>2026-11-25T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1002/smj.70140</id>
-    <title>Hiring talent in technologically advanced countries: The paradox of springboarding for firms from weak intellectual property rights (
-                    &lt;scp&gt;IPR&lt;/scp&gt;
-                    ) regimes</title>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <author>
-      <name>Victor Cui, Qian Xiang, Jiatao Li, Jianqi Zhang</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;Anecdotes suggest that multinational enterprises (MNEs) from weak intellectual property rights (IPR) regimes often leapfrog to technological leadership by recruiting talent in advanced host countries. Yet whether—and how—such a strategy works remains unclear. Using data on 486 MNEs from 29 countries operating in the United States and interviews with skilled inventors, we uncover a paradox in the springboard‐via‐hiring logic: externally, weak home‐country IPR reputation deters skilled inventors from joining, limiting recruitment; internally, even when talent is hired, home‐country‐imprinted IPR routines constrain post‐hire learning, yielding incremental improvements. These effects are mitigated by firm‐specific exposure to host‐country patent infringement litigation. Our research suggests that springboard‐via‐hiring is institution‐based, contingent on both home‐ and host‐country IPR regimes. These findings offer implications for technology policy and MNEs' strategy amid geopolitical tension.Managerial SummaryCan multinational enterprises (MNEs) from weak intellectual property rights (IPR) regimes leapfrog by hiring technical talent in advanced economies? Evidence on 486 MNEs from 29 countries operating in the US high‐technology sector suggests: weaker home‐country IPR reputations make it harder to attract skilled inventors; even after hiring, home‐imprinted IPR routines can constrain recruits' knowledge transfer, often steering outcomes toward incremental improvements. These home‐country constraints are, however, mitigated by firm‐specific exposure to US patent infringement litigation. The springboard‐via‐hiring strategy is thus institution‐based, contingent on both home‐ and host‐country IPR regimes. We accordingly offer advice on technology policy and global R&amp;D strategies for host‐country governments and MNEs amid geopolitical tension.</content>
-    <link href="https://doi.org/10.1002/smj.70140"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-11-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1093/restud/rdag130</id>
     <title>Juking the Stats: Policing, Misreporting, and Policy Evaluation</title>
     <updated>2026-11-26T00:00:00+00:00</updated>
@@ -1343,18 +1029,6 @@
     <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We analyze a game-theoretic model of crime and crime reporting to study the quality of crime statistics. An offender potentially engages in illicit behavior; an enforcer chooses effort and how to report outcomes. Because of signaling concerns, the enforcer may misreport. We show that multiple equilibria can exist and characterize when crime is under- or overreported. Increasing the enforcer’s costs of data manipulation can backfire, increasing misreporting in crime statistics. When calculating treatment effects of parameter changes, the effect on reported statistics will not equal the effect on true statistics, and the true effect can be under- or overestimated.</content>
     <link href="https://doi.org/10.1093/restud/rdag130"/>
     <category term="Review of Economic Studies"/>
-    <published>2026-11-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1007/s11142-026-10003-2</id>
-    <title>XBRL adoption and SEC monitoring</title>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <author>
-      <name>Minjae Koo, Yinqi Zhang, Meiling Zhao, Yuping Zhao</name>
-    </author>
-    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We examine how disclosure processing costs influence SEC monitoring of firm disclosures by leveraging the mandatory adoption of XBRL—a digital reporting language designed to reduce these costs. Post adoption, both the frequency and quality of SEC comment letters for 10-K filings increase. Additional tests suggest that XBRL enhances SEC monitoring through three channels. First, automated data extraction improves review efficiency, as reflected in more timely comment letters and greater XBRL benefits when the SEC faces tighter resource constraints or uses XBRL analytical tools. Second, standardized reporting strengthens the SEC’s benchmarking ability: firms using more standardized tags and tags more comparable to those of industry peers benefit more. Third, XBRL facilitates SEC scrutiny of complex reporting issues, yielding more frequent and higher-quality comments on noncore earnings accounts and for firms with more footnote tags or complex filings. Overall, our evidence suggests that reduced disclosure processing costs enhance the SEC’s regulatory monitoring.</content>
-    <link href="https://doi.org/10.1007/s11142-026-10003-2"/>
-    <category term="Review of Accounting Studies"/>
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2644,18 +2318,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1002/smj.70146</id>
-    <title>The image makers: Demand‐led standardization for ecosystem alignment and innovation</title>
-    <updated>2026-12-02T00:00:00+00:00</updated>
-    <author>
-      <name>Najoung Lim, Ram Ranganathan, Rajshree Agarwal</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;Ecosystem alignment—coordination of interdependent actors and technologies into a coherent system—is critical to industry emergence and growth. Research largely explains alignment as supply‐led, with influential firms possessing both incentives and capabilities to coordinate. We examine how alignment originates downstream when users have strong incentive to coordinate but suppliers control essential implementation capabilities. Using historical data on the DICOM medical imaging standard, we develop a demand‐led process model. Users collectivize unmet needs, institutionalize influence through hybrid governance, and support diffusion, while vendors contribute technical expertise and implementation capabilities. This process transforms fragmented value chains into an integrated ecosystem and enables new complementor categories. Our study shows how demand‐led standardization integrates distributed knowledge and capabilities to enable ecosystem alignment, innovation, and industry evolution.Managerial SummaryEcosystem coordination need not begin with a dominant technology firm. Sophisticated users and their organizations can initiate alignment around shared needs that suppliers have weak incentives to address. Users must organize collectively, gain formal influence in shared governance, and work with suppliers to translate application needs into implementable standards. Regulators can encourage participation without directing technical design. Scaling the ecosystem requires education, implementation support, and purchasing requirements that make conformance commercially consequential. In the DICOM medical imaging case, professional societies supported adoption and continued extension of the standard, while hospitals reinforced vendor conformance through procurement. Our findings show how organized demand, combined with suppliers' technical and implementation capabilities, can enable ecosystem alignment, innovation, and emergence of new complementary businesses.</content>
-    <link href="https://doi.org/10.1002/smj.70146"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-12-02T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1177/10591478261515494</id>
     <title>EXPRESS: Pure Exploration for Multiproduct Pricing with Approximate Demand Models</title>
     <updated>2026-12-02T00:00:00+00:00</updated>
@@ -2774,18 +2436,6 @@
     <link href="https://doi.org/10.1177/10422587261500353"/>
     <category term="Entrepreneurship Theory and Practice"/>
     <published>2026-12-02T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1002/smj.70145</id>
-    <title>If you build it, they will come: How clinical trial platforms shape African science</title>
-    <updated>2026-12-03T00:00:00+00:00</updated>
-    <author>
-      <name>Caroline Fry, Michael Blomfield</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;This paper investigates how collaborative research platforms connect African scientists with the knowledge, skills, and resources needed to address grand challenges in global health and shape their career trajectories. We analyze career histories to examine who participates in these platforms and how engagement shapes research careers. We find that participation accelerates scientists' clinical research, with junior scientists most impacted. We examine several channels through which participation may generate benefits and highlight knowledge and skills accumulation as a key mechanism, alongside increased networks and visibility. Our findings suggest that mission‐oriented global research platforms can build scientific capacity in low‐ and middle‐income countries. Designing participation opportunities that facilitate knowledge, skills, networks, and visibility may accelerate local scientists' capacity to address global health challenges and strengthen research careers.Managerial SummaryMany efforts to solve major global health challenges, such as developing new drugs and vaccines for diseases like HIV/AIDS, tuberculosis, and malaria, seek to connect the globally‐distributed scientists who have the requisite knowledge, skills and resources to make progress. We examine how collaborative platforms that facilitate these connections can accelerate progress in global health by catalyzing changes in individual scientists’ research trajectories. We analyze the career histories of African scientists participating in a platform that sought to accelerate clinical trials of new treatments for high burden diseases. We show how platform participation shifts the direction of scientists’ research towards more clinically relevant studies, especially among more junior scientists. Our findings provide important insights into the design of collaborative platforms in global science.</content>
-    <link href="https://doi.org/10.1002/smj.70145"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-12-03T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.1093/rfs/hhag103</id>
@@ -2970,18 +2620,6 @@
     <published>2026-12-04T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1007/s11142-026-09995-8</id>
-    <title>Crowd-sourced investment research and corporate innovation strategy</title>
-    <updated>2026-12-04T00:00:00+00:00</updated>
-    <author>
-      <name>Jeroen Koenraadt, Tim Martens, Christoph J. Sextroh</name>
-    </author>
-    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We study the role of crowd-sourced investment research as a source of information for corporate strategic decisions, such as investments into innovation. Using a sample of research reports published by individual contributors on Seeking Alpha and exogenous variation in shared coverage, we find that firms are more likely to invest in technologies similar to firms covered by the same contributor. We show that the effect is not due to contributors anticipating technological convergence but instead is more pronounced for contributors providing more differentiated, specific, and technology-focused content. Our findings suggest that contributor-generated research on specialized online investment websites not only provides incremental information for capital markets but also enhances firms’ information environment as an additional source of information that guides corporate strategic decisions.</content>
-    <link href="https://doi.org/10.1007/s11142-026-09995-8"/>
-    <category term="Review of Accounting Studies"/>
-    <published>2026-12-04T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1111/jofi.70107</id>
     <title>Higher‐Moment Risk</title>
     <updated>2026-12-04T00:00:00+00:00</updated>
@@ -3030,15 +2668,15 @@
     <published>2026-12-06T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1007/s11142-026-09997-6</id>
-    <title>Determinants and career consequences of early audit partner rotations</title>
+    <id>https://doi.org/10.1093/jcr/ucag044</id>
+    <title>Stewards of Sacrifice: Transforming the Meanings of Bad Death</title>
     <updated>2026-12-07T00:00:00+00:00</updated>
     <author>
-      <name>Brandon Gipper, Luzi Hail, Christian Leuz</name>
+      <name>Rebecca Scott, Tonya Williams Bradford</name>
     </author>
-    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We analyze 3,973 within-audit firm partner rotations for Big Six issuer clients from 2008 to 2014, when partner identities were private. We find that partner rotations occurring early—before the maximum five-year term ends—are associated with major audit quality issues, which later often manifest in restatements or PCAOB inspection findings. This link to audit quality is not present for early rotations explained by common life events like retirements. Incoming partners have a record of high quality, are more senior, and have more time for the new assignment. Early rotations have career consequences for exiting partners, resulting in the assignment to fewer, less risky clients, management of fewer audit hours, and lower partner ratings. Our results indicate remediation actions after audit quality issues involving early partner rotations, replacement with arguably better partners, and professional consequences for exiting partners, consistent with early rotations playing an important role for audit quality control.</content>
-    <link href="https://doi.org/10.1007/s11142-026-09997-6"/>
-    <category term="Review of Accounting Studies"/>
+    <content>&lt;b&gt;Journal of Consumer Research&lt;/b&gt; &lt;br&gt;Death at the end of a full life differs profoundly from a life cut short. This is reflected in how loved ones deal with unexpected tragedies. Consumer researchers examine commemorative rituals, consumption associated with loss and how families make sense of death. Yet this scholarship has focused on expected death, leaving underexplored how the circumstances of death shape the meanings families assign to it. Unexpected death bears the hallmark of a "bad death": tragic, uncontrolled, and laden with lost possibilities. Through an ethnographic study of bereaved family members of deceased organ donation in the UK, this research theorizes how families navigate transformation from bad death toward good death. We identify stewardship and sacrifice as interrelated processes through which families assume responsibility for the deceased’s bodily remains and transform the meanings of untimely loss. Deceased organ donation does not eliminate grief but alters the meanings of death. In doing so, it enables families to extend the deceased's lifespan, expand the impact of their truncated life, and attribute continuity to the deceased through the restored lives of recipients. These findings extend consumer research on death, stewardship, and sacrifice, and identify implications for healthcare practice and donor family support.</content>
+    <link href="https://doi.org/10.1093/jcr/ucag044"/>
+    <category term="Journal of Consumer Research"/>
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
 </feed>
