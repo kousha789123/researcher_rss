@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-15T13:48:08.280217+00:00</updated>
+  <updated>2026-12-15T17:07:54.196006+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -40,18 +40,6 @@
     <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;This paper studies a two-stage model of experimentation, where the researcher first samples representative experimental participants from an eligible pool, then assigns each sampled unit to treatment or control, using matched k-tuples randomization at both stages. To implement such designs, we develop a fast algorithm for matching units into k-tuples for any k ≥ 2 and any dimension of covariates. By surveying 200 recent experimental working papers, we estimate that our algorithm newly enables multivariate fine stratification with provable match quality guarantees in about 48% of recent papers. We show that finely stratified sampling and assignment both nonparametrically reduce the variance of treatment effect estimation, with the gains from stratified sampling increasing in the size of the eligible pool and how well covariates predict treatment effect heterogeneity. We develop new inference methods that fully exploit the efficiency gains from both design stages, allowing researchers to report smaller standard errors if they designed a representative experiment. An application to nine published experiments quantifies the efficiency gains.</content>
     <link href="https://doi.org/10.1093/restud/rdag131"/>
     <category term="Review of Economic Studies"/>
-    <published>2026-11-25T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1093/qje/qjag061</id>
-    <title>International Power</title>
-    <updated>2026-11-25T00:00:00+00:00</updated>
-    <author>
-      <name>Ernest Liu, David Y Yang</name>
-    </author>
-    <content>&lt;b&gt;The Quarterly Journal of Economics&lt;/b&gt; &lt;br&gt;An interconnected world increases economic efficiency while giving certain countries leverage over others. We aim to describe and understand international power stemming from trade. Using an illustrative model of trade with possibilities of bilateral disputes and ex-post hold-ups, we highlight that bilateral asymmetry in import dependence can be a source of power towards one another. We construct the model-implied measure of international power — asymmetric bilateral import dependence, weighted inversely by sectoral trade elasticities — across country pairs over the past 20 years. Combining this measure with comprehensive data on bilateral engagement events and a high-frequency measure of bilateral geopolitical relationships, we examine the consequences and strategic causes of international power. We present two main empirical results. First, increases in international power between countries — which raise the credibility of threats of trade disruptions — induce more bilateral engagement and negotiations. Second, evidence suggests that worsened geopolitical relationships — in anticipation of future disputes — prompt countries to build up greater international power through adjusting trade activities.</content>
-    <link href="https://doi.org/10.1093/qje/qjag061"/>
-    <category term="The Quarterly Journal of Economics"/>
     <published>2026-11-25T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -141,42 +129,6 @@
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1093/restud/rdag130</id>
-    <title>Juking the Stats: Policing, Misreporting, and Policy Evaluation</title>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <author>
-      <name>Michael Gibilisco, Carlo M Horz</name>
-    </author>
-    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We analyze a game-theoretic model of crime and crime reporting to study the quality of crime statistics. An offender potentially engages in illicit behavior; an enforcer chooses effort and how to report outcomes. Because of signaling concerns, the enforcer may misreport. We show that multiple equilibria can exist and characterize when crime is under- or overreported. Increasing the enforcer’s costs of data manipulation can backfire, increasing misreporting in crime statistics. When calculating treatment effects of parameter changes, the effect on reported statistics will not equal the effect on true statistics, and the true effect can be under- or overestimated.</content>
-    <link href="https://doi.org/10.1093/restud/rdag130"/>
-    <category term="Review of Economic Studies"/>
-    <published>2026-11-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1007/s11142-026-10003-2</id>
-    <title>XBRL adoption and SEC monitoring</title>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <author>
-      <name>Minjae Koo, Yinqi Zhang, Meiling Zhao, Yuping Zhao</name>
-    </author>
-    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We examine how disclosure processing costs influence SEC monitoring of firm disclosures by leveraging the mandatory adoption of XBRL—a digital reporting language designed to reduce these costs. Post adoption, both the frequency and quality of SEC comment letters for 10-K filings increase. Additional tests suggest that XBRL enhances SEC monitoring through three channels. First, automated data extraction improves review efficiency, as reflected in more timely comment letters and greater XBRL benefits when the SEC faces tighter resource constraints or uses XBRL analytical tools. Second, standardized reporting strengthens the SEC’s benchmarking ability: firms using more standardized tags and tags more comparable to those of industry peers benefit more. Third, XBRL facilitates SEC scrutiny of complex reporting issues, yielding more frequent and higher-quality comments on noncore earnings accounts and for firms with more footnote tags or complex filings. Overall, our evidence suggests that reduced disclosure processing costs enhance the SEC’s regulatory monitoring.</content>
-    <link href="https://doi.org/10.1007/s11142-026-10003-2"/>
-    <category term="Review of Accounting Studies"/>
-    <published>2026-11-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1093/qje/qjag056</id>
-    <title>Firms’ Perceived Cost of Capital</title>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <author>
-      <name>Niels Joachim Gormsen, Kilian Huber</name>
-    </author>
-    <content>&lt;b&gt;The Quarterly Journal of Economics&lt;/b&gt; &lt;br&gt;We analyze firms’ perceptions of their cost of capital using hand-collected data. The perceived cost of capital is associated with the allocation of capital across firms. In a model with inefficient financial markets, firms can maximize their current market value by setting their perceived cost of capital equal to the expected returns on their debt and equity. In the data, little variation in firms’ perceived cost of capital can be justified by variation in expected returns, suggesting that firms do not follow this market-value maximization benchmark. Alternatively, firms may aim to maximize their “fair value” corrected for financial market inefficiencies. In the data, a fair-value benchmark (based on the CAPM) can justify half the variation in the perceived cost of capital. However, most of the variation can be justified by the beliefs of financial analysts about expected returns. Using a quantitative model, we find that the observed distortions in the perceived cost of capital can substantially impact capital allocation and thereby reduce aggregate productivity.</content>
-    <link href="https://doi.org/10.1093/qje/qjag056"/>
-    <category term="The Quarterly Journal of Economics"/>
-    <published>2026-11-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/orsc.2024.18580</id>
     <title>Embedded in Two Worlds: How Incumbents’ Brokerage Affects Adaptation When Old and New Supply Networks Coexist</title>
     <updated>2026-11-26T00:00:00+00:00</updated>
@@ -201,39 +153,27 @@
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/opre.2023.0008</id>
-    <title>Throttling Equilibria in Auction Markets</title>
+    <id>https://doi.org/10.1007/s11142-026-10003-2</id>
+    <title>XBRL adoption and SEC monitoring</title>
     <updated>2026-11-26T00:00:00+00:00</updated>
     <author>
-      <name>Xi Chen, Christian Kroer, Rachitesh Kumar</name>
+      <name>Minjae Koo, Yinqi Zhang, Meiling Zhao, Yuping Zhao</name>
     </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Throttling is a popular method of budget management for online ad auctions in which the platform modulates the participation probability of an advertiser in order to smoothly spend her budget across many auctions. In this work, we investigate the setting in which all of the advertisers simultaneously employ throttling to manage their budgets, and we do so for both first-price and second-price auctions. We analyze the structural and computational properties of the resulting equilibria. For first-price auctions, we show that a unique equilibrium always exists, is well-behaved and can be computed efficiently via tatonnement-style decentralized dynamics. In contrast, for second-price auctions, we prove that even though an equilibrium always exists, the problem of finding even an approximate equilibrium is PPAD-complete, there can be multiple equilibria, and it is NP-hard to find the revenue maximizing one. We also compare the equilibrium outcomes of throttling to those of multiplicative pacing, which is the other most popular and well-studied method of budget management. Finally, we characterize the Price of Anarchy of these equilibria for liquid welfare by showing that it is at most 2 for both first-price and second-price auctions, and demonstrating that our bound is tight.</content>
-    <link href="https://doi.org/10.1287/opre.2023.0008"/>
-    <category term="Operations Research"/>
+    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We examine how disclosure processing costs influence SEC monitoring of firm disclosures by leveraging the mandatory adoption of XBRL—a digital reporting language designed to reduce these costs. Post adoption, both the frequency and quality of SEC comment letters for 10-K filings increase. Additional tests suggest that XBRL enhances SEC monitoring through three channels. First, automated data extraction improves review efficiency, as reflected in more timely comment letters and greater XBRL benefits when the SEC faces tighter resource constraints or uses XBRL analytical tools. Second, standardized reporting strengthens the SEC’s benchmarking ability: firms using more standardized tags and tags more comparable to those of industry peers benefit more. Third, XBRL facilitates SEC scrutiny of complex reporting issues, yielding more frequent and higher-quality comments on noncore earnings accounts and for firms with more footnote tags or complex filings. Overall, our evidence suggests that reduced disclosure processing costs enhance the SEC’s regulatory monitoring.</content>
+    <link href="https://doi.org/10.1007/s11142-026-10003-2"/>
+    <category term="Review of Accounting Studies"/>
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/opre.2025.1654</id>
-    <title>Joint Assortment Planning and Inventory Control Under General Choice Models</title>
+    <id>https://doi.org/10.1093/restud/rdag130</id>
+    <title>Juking the Stats: Policing, Misreporting, and Policy Evaluation</title>
     <updated>2026-11-26T00:00:00+00:00</updated>
     <author>
-      <name>Qiaochu Fu, Woonghee Tim Huh, Yanzhi Li, Tongwen Wu</name>
+      <name>Michael Gibilisco, Carlo M Horz</name>
     </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Constant-Factor Algorithms for Dynamic Assortment and Inventory PlanningRetailers must decide which products to stock and how much inventory to carry when customers may substitute to other products after their preferred items sell out. In “Joint Assortment Planning and Inventory Control Under General Choice Models,” Fu, Huh, Li, and Wu develop a polynomial-time framework for this problem under a broad class of customer choice models and stochastic demand. Their approach combines a fluid relaxation with a new static-allocation method to obtain the first constant-factor approximation guarantees for several general choice models, including the Markov chain choice model and mixtures of multinomial logit models. Under the widely used multinomial logit model, the algorithm guarantees at least 0.25 of the optimal expected revenue, improving the previous best guarantee of about 0.194. The guarantees become stronger when inventory capacity is relatively large or when customer arrivals follow deterministic or Poisson distributions.</content>
-    <link href="https://doi.org/10.1287/opre.2025.1654"/>
-    <category term="Operations Research"/>
-    <published>2026-11-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2025.1741</id>
-    <title>Optimizing Input Data Collection for Ranking and Selection</title>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <author>
-      <name>Taeho Kim, Eunhye Song</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Maximizing Data Efficiency in Decision-Focused Learning with SimulationSimulation optimization is crucial for decision making, but its results often depend on the parameters estimated from finite data. With a fixed budget, how much of various types of data should be collected? In “Optimizing Input Data Collection for Ranking and Selection,” Taeho Kim and Eunhye Song propose a learning framework for sequentially making these decisions. They characterize how budget allocations across input data sources and simulation experiments affect the Bayesian learning rate for selecting the optimum. This analysis guides the optimal sampling algorithm for ranking and selection (OSAR) that iteratively updates the Bayesian model for the parameters with new data, and this then informs the parameter–solution pair most important to simulate. Numerical experiments, including a food supply chain example, show that OSAR outperforms a state-of-the-art Bayesian optimization method. OSAR offers a principled guideline for spending a limited data budget on learning the problem structure that matters most for identifying the optimum.</content>
-    <link href="https://doi.org/10.1287/opre.2025.1741"/>
-    <category term="Operations Research"/>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We analyze a game-theoretic model of crime and crime reporting to study the quality of crime statistics. An offender potentially engages in illicit behavior; an enforcer chooses effort and how to report outcomes. Because of signaling concerns, the enforcer may misreport. We show that multiple equilibria can exist and characterize when crime is under- or overreported. Increasing the enforcer’s costs of data manipulation can backfire, increasing misreporting in crime statistics. When calculating treatment effects of parameter changes, the effect on reported statistics will not equal the effect on true statistics, and the true effect can be under- or overestimated.</content>
+    <link href="https://doi.org/10.1093/restud/rdag130"/>
+    <category term="Review of Economic Studies"/>
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -285,15 +225,39 @@
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1002/hrm.70109</id>
-    <title>Growing Together or Growing Apart? The Role of Person‐Company Fit, Professional Links, and Stock‐Options Sacrifice for Employee Retention in Scale‐Ups</title>
+    <id>https://doi.org/10.1287/opre.2023.0008</id>
+    <title>Throttling Equilibria in Auction Markets</title>
     <updated>2026-11-26T00:00:00+00:00</updated>
     <author>
-      <name>Petrit Ademi, Silvia Stroe</name>
+      <name>Xi Chen, Christian Kroer, Rachitesh Kumar</name>
     </author>
-    <content>&lt;b&gt;Human Resource Management&lt;/b&gt; &lt;br&gt;The scale‐up phase redefines the organizational structures, activities, and role expectations that characterized the start‐up setting early venture employees originally chose to join, thereby introducing distinctive challenges and opportunities for employee retention. This study builds on job embeddedness theory and conservation of resources theory to study employment‐continuation decisions in scale‐ups. Drawing on a decision‐making experiment and interviews with scale‐up employees, we investigate the effects of person‐company fit, professional links, and stock‐options sacrifice on employees' willingness to stay at a scale‐up. Our results show that scale‐up employees assess the resource utility of these dimensions differently depending on their individual preferences. Our study thereby advances an employee‐centric understanding of retention in scale‐ups, where staying depends on whether employees continue to find value in a venture that no longer resembles the one they joined. From a practical standpoint, this research offers important guidance for developing human resource strategies in scale‐ups, which represent a key challenge after growth‐driven professionalization has occurred.</content>
-    <link href="https://doi.org/10.1002/hrm.70109"/>
-    <category term="Human Resource Management"/>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Throttling is a popular method of budget management for online ad auctions in which the platform modulates the participation probability of an advertiser in order to smoothly spend her budget across many auctions. In this work, we investigate the setting in which all of the advertisers simultaneously employ throttling to manage their budgets, and we do so for both first-price and second-price auctions. We analyze the structural and computational properties of the resulting equilibria. For first-price auctions, we show that a unique equilibrium always exists, is well-behaved and can be computed efficiently via tatonnement-style decentralized dynamics. In contrast, for second-price auctions, we prove that even though an equilibrium always exists, the problem of finding even an approximate equilibrium is PPAD-complete, there can be multiple equilibria, and it is NP-hard to find the revenue maximizing one. We also compare the equilibrium outcomes of throttling to those of multiplicative pacing, which is the other most popular and well-studied method of budget management. Finally, we characterize the Price of Anarchy of these equilibria for liquid welfare by showing that it is at most 2 for both first-price and second-price auctions, and demonstrating that our bound is tight.</content>
+    <link href="https://doi.org/10.1287/opre.2023.0008"/>
+    <category term="Operations Research"/>
+    <published>2026-11-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2025.1654</id>
+    <title>Joint Assortment Planning and Inventory Control Under General Choice Models</title>
+    <updated>2026-11-26T00:00:00+00:00</updated>
+    <author>
+      <name>Qiaochu Fu, Woonghee Tim Huh, Yanzhi Li, Tongwen Wu</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Constant-Factor Algorithms for Dynamic Assortment and Inventory PlanningRetailers must decide which products to stock and how much inventory to carry when customers may substitute to other products after their preferred items sell out. In “Joint Assortment Planning and Inventory Control Under General Choice Models,” Fu, Huh, Li, and Wu develop a polynomial-time framework for this problem under a broad class of customer choice models and stochastic demand. Their approach combines a fluid relaxation with a new static-allocation method to obtain the first constant-factor approximation guarantees for several general choice models, including the Markov chain choice model and mixtures of multinomial logit models. Under the widely used multinomial logit model, the algorithm guarantees at least 0.25 of the optimal expected revenue, improving the previous best guarantee of about 0.194. The guarantees become stronger when inventory capacity is relatively large or when customer arrivals follow deterministic or Poisson distributions.</content>
+    <link href="https://doi.org/10.1287/opre.2025.1654"/>
+    <category term="Operations Research"/>
+    <published>2026-11-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2025.1741</id>
+    <title>Optimizing Input Data Collection for Ranking and Selection</title>
+    <updated>2026-11-26T00:00:00+00:00</updated>
+    <author>
+      <name>Taeho Kim, Eunhye Song</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Maximizing Data Efficiency in Decision-Focused Learning with SimulationSimulation optimization is crucial for decision making, but its results often depend on the parameters estimated from finite data. With a fixed budget, how much of various types of data should be collected? In “Optimizing Input Data Collection for Ranking and Selection,” Taeho Kim and Eunhye Song propose a learning framework for sequentially making these decisions. They characterize how budget allocations across input data sources and simulation experiments affect the Bayesian learning rate for selecting the optimum. This analysis guides the optimal sampling algorithm for ranking and selection (OSAR) that iteratively updates the Bayesian model for the parameters with new data, and this then informs the parameter–solution pair most important to simulate. Numerical experiments, including a food supply chain example, show that OSAR outperforms a state-of-the-art Bayesian optimization method. OSAR offers a principled guideline for spending a limited data budget on learning the problem structure that matters most for identifying the optimum.</content>
+    <link href="https://doi.org/10.1287/opre.2025.1741"/>
+    <category term="Operations Research"/>
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -306,6 +270,18 @@
     <content>&lt;b&gt;Entrepreneurship Theory and Practice&lt;/b&gt; &lt;br&gt;A growing research stream applies the external enablement framework (EEF) to capture how macroenvironmental changes benefit entrepreneurial pursuits. To refine and nuance the EEF’s guidance of future research in this domain, we examine the provisionally suggested structural relationships among its constructs. Combining between-subjects experiments and think-aloud protocols, we show that variance in the characteristics of macroenvironmental changes—specifically, their gradual versus radical onset—influences expectations of enablement and does so similarly across types of change. Our results also uncover relationships between macroenvironmental changes and agents beyond what the EEF explicates. We discuss implications for future research on macroenvironmental impact on business.</content>
     <link href="https://doi.org/10.1177/10422587261496319"/>
     <category term="Entrepreneurship Theory and Practice"/>
+    <published>2026-11-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1002/hrm.70109</id>
+    <title>Growing Together or Growing Apart? The Role of Person‐Company Fit, Professional Links, and Stock‐Options Sacrifice for Employee Retention in Scale‐Ups</title>
+    <updated>2026-11-26T00:00:00+00:00</updated>
+    <author>
+      <name>Petrit Ademi, Silvia Stroe</name>
+    </author>
+    <content>&lt;b&gt;Human Resource Management&lt;/b&gt; &lt;br&gt;The scale‐up phase redefines the organizational structures, activities, and role expectations that characterized the start‐up setting early venture employees originally chose to join, thereby introducing distinctive challenges and opportunities for employee retention. This study builds on job embeddedness theory and conservation of resources theory to study employment‐continuation decisions in scale‐ups. Drawing on a decision‐making experiment and interviews with scale‐up employees, we investigate the effects of person‐company fit, professional links, and stock‐options sacrifice on employees' willingness to stay at a scale‐up. Our results show that scale‐up employees assess the resource utility of these dimensions differently depending on their individual preferences. Our study thereby advances an employee‐centric understanding of retention in scale‐ups, where staying depends on whether employees continue to find value in a venture that no longer resembles the one they joined. From a practical standpoint, this research offers important guidance for developing human resource strategies in scale‐ups, which represent a key challenge after growth‐driven professionalization has occurred.</content>
+    <link href="https://doi.org/10.1002/hrm.70109"/>
+    <category term="Human Resource Management"/>
     <published>2026-11-26T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -383,18 +359,6 @@
     <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1093/qje/qjag062</id>
-    <title>The Polarization Paradox: Why More Connections Can Divide Us</title>
-    <updated>2026-11-30T00:00:00+00:00</updated>
-    <author>
-      <name>Arthur Campbell, C Matthew Leister, Philip Ushchev, Yves Zenou</name>
-    </author>
-    <content>&lt;b&gt;The Quarterly Journal of Economics&lt;/b&gt; &lt;br&gt;On platforms such as Twitter/X, individuals selectively forward the political content that best aligns with their ideological preferences, along networks that have grown increasingly dense. We show that what circulates is shaped by the interaction between this repeated, selective resharing, which we call content filtering, and network density. Individuals and content are of three types (left, middle, right). Centrist content enjoys a pairwise comparison advantage, since extremists prefer it to the opposite extreme. Extreme content enjoys a preference advantage when extremists are numerous. Density determines which force wins. Sparse networks, as in pre-digital word of mouth, produce exclusively centrist content even when extremists dominate the population. Dense networks mirror the population. In between, more connections can abruptly flip the information environment from full moderation to full polarization. Holding views fixed, selective forwarding on denser platforms can thus polarize what people see, a channel complementary to belief- and homophily-based explanations.</content>
-    <link href="https://doi.org/10.1093/qje/qjag062"/>
-    <category term="The Quarterly Journal of Economics"/>
-    <published>2026-11-30T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1177/10591478261513978</id>
     <title>The evolution of empirical scholarship in operations management</title>
     <updated>2026-11-30T00:00:00+00:00</updated>
@@ -404,18 +368,6 @@
     <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Operations management has undergone a substantial empirical turn over the past three decades, yet relatively few reviews have examined the evolution of empirical scholarship across the field’s leading outlets. We address this gap by analyzing 5,560 articles published inProduction and Operations Management(POM), theJournal of Operations Management(JOM), andManufacturing &amp; Service Operations Management(MSOM) over their comparable publication histories through 2025. Using a consistent classification framework supported by large language models and human validation, we classify papers by research design and, for empirical studies, by broad research theme. The analysis reveals three important patterns. First, the journals have developed distinct methodological profiles. JOM is the most empirically intensive outlet, with approximately 76% of its articles classified as empirical, whereas MSOM remains predominantly modeling and analytical. POM exhibits the most diverse research design profile, combining a large analytical portfolio with substantial empirical research. Second, empirical research has expanded sharply across the field. Annual empirical output across the three journals rose from 37 papers in 1999 to a peak of 207 in 2022, and POM has experienced particularly rapid growth since the 2010s. POM now has the largest cumulative empirical output and accounts for approximately one-half of the empirical papers published across the three journals in recent years. Third, the journals exhibit distinct thematic portfolios. Supply chain management remains a central empirical domain, while manufacturing strategy is particularly prominent in JOM and services, healthcare, and platform operations are important empirical streams in MSOM. POM displays the broadest thematic portfolio and has the largest cumulative empirical presence in several emerging areas, including healthcare, platform and marketplace operations, sustainability, and supply chain finance and risk. These findings provide a comparative account of how empirical operations management research has evolved across journals and offer implications for researchers, editors, and practitioners seeking to understand the field’s changing empirical landscape.</content>
     <link href="https://doi.org/10.1177/10591478261513978"/>
     <category term="Production and Operations Management"/>
-    <published>2026-11-30T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2022.0612</id>
-    <title>Online Reusable Resource Allocations with Multiclass Arrivals</title>
-    <updated>2026-11-30T00:00:00+00:00</updated>
-    <author>
-      <name>Tianming Huo, Wang Chi Cheung</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;When the Resource Comes Back: Protecting Capacity for Rentals Under Adversarial DemandHotel rooms, rental cars, and cloud servers share a feature that classic revenue management ignores: once a customer leaves, the unit goes back on the shelf. When demand arrives in unpredictable waves, deciding whom to serve now and whom to turn away becomes delicate because a short-stay customer today frees up capacity sooner than a long-stay one. In “Online Reusable Resource Allocations with Multiclass Arrivals,” Tianming Huo and Wang Chi Cheung study this problem when customer classes differ in both price and usage duration and the arrival sequence is chosen adversarially. They show that the reusable problem is strictly harder than its nonreusable counterpart, and propose a protection level policy whose rejection threshold adapts as units are returned. The policy attains the best possible competitive ratio under mild monotonicity and divisibility conditions and extends to advance booking and assortment planning. The analysis rests on a new auxiliary algorithm that builds a dual certificate only after the online process ends.</content>
-    <link href="https://doi.org/10.1287/opre.2022.0612"/>
-    <category term="Operations Research"/>
     <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -479,6 +431,18 @@
     <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1287/opre.2022.0612</id>
+    <title>Online Reusable Resource Allocations with Multiclass Arrivals</title>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <author>
+      <name>Tianming Huo, Wang Chi Cheung</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;When the Resource Comes Back: Protecting Capacity for Rentals Under Adversarial DemandHotel rooms, rental cars, and cloud servers share a feature that classic revenue management ignores: once a customer leaves, the unit goes back on the shelf. When demand arrives in unpredictable waves, deciding whom to serve now and whom to turn away becomes delicate because a short-stay customer today frees up capacity sooner than a long-stay one. In “Online Reusable Resource Allocations with Multiclass Arrivals,” Tianming Huo and Wang Chi Cheung study this problem when customer classes differ in both price and usage duration and the arrival sequence is chosen adversarially. They show that the reusable problem is strictly harder than its nonreusable counterpart, and propose a protection level policy whose rejection threshold adapts as units are returned. The policy attains the best possible competitive ratio under mild monotonicity and divisibility conditions and extends to advance booking and assortment planning. The analysis rests on a new auxiliary algorithm that builds a dual certificate only after the online process ends.</content>
+    <link href="https://doi.org/10.1287/opre.2022.0612"/>
+    <category term="Operations Research"/>
+    <published>2026-11-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1111/joms.70195</id>
     <title>What Does it Take to Advance Engaged Scholarship? Rigour, Deliberation, or Relationality?</title>
     <updated>2026-11-30T00:00:00+00:00</updated>
@@ -488,18 +452,6 @@
     <content>&lt;b&gt;Journal of Management Studies&lt;/b&gt; &lt;br&gt;Engaged scholarship is a participative form of research that actively involves key stakeholders to understand and solve complex social and organizational problems. While being heralded by many, thisPoint‐Counterpointdebate takes issue with the way engaged scholarship is currently practised and collectively asks: What does it take to advance engaged scholarship? Each of the three contributions to the debate notably advances our understanding of engaged scholarship, yet they disagree about what currently stands in the way. Is it a presumed lack of rigour? Is it a lack of deliberation among involved actors? Or is it a lack of attention to how knowledge is co‐created through relationships between participants and researchers? The debate rests on a productive tension that provides insightful answers to these questions and is thus a must‐read for everyone interested in doing engaged scholarship.</content>
     <link href="https://doi.org/10.1111/joms.70195"/>
     <category term="Journal of Management Studies"/>
-    <published>2026-11-30T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1057/s41267-026-00920-4</id>
-    <title>Internalizing geopolitical risk: discretionary cost adjustment as within-envelope resilience in multinational enterprises</title>
-    <updated>2026-11-30T00:00:00+00:00</updated>
-    <author>
-      <name>Peter J. Buckley, Dimitrios Gounopoulos, Zhe Wang, Peizhi Zhao</name>
-    </author>
-    <content>&lt;b&gt;Journal of International Business Studies&lt;/b&gt; &lt;br&gt;Geopolitical risk can change faster than multinational enterprises (MNEs) can restructure ownership, location, or control arrangements. New internalization theory (NIT) explains how firms redraw the internalization envelope when cross-border hazards change, but says less about how managers govern existing operations before reconfiguration becomes feasible. We examine this pre-reconfiguration stage and argue that managers use discretionary support spending as a short-run resilience tool. When perceived geopolitical risk (PGR) rises, managers preserve liquidity by delaying adjustable selling, general, and administrative (SG&amp;A) commitments until current revenue clarifies near-term exposure. Using a quarterly panel of publicly listed firms headquartered in 35 OECD countries from 2008 to 2023, and measuring PGR from earnings-call transcripts, we find that downside PGR makes SG&amp;A more responsive to contemporaneous revenue. A regression discontinuity in time design around the unexpected 2016 US presidential election result supports this interpretation. We advance NIT by identifying a pre-reconfiguration governance channel: managers preserve liquidity while making discretionary SG&amp;A spending contingent on contemporaneous revenue. The mechanism is strongest when PGR aligns with the firm’s geographic exposure, SG&amp;A spending can manage near-term exposure, and institutional conditions permit within-quarter adjustment.</content>
-    <link href="https://doi.org/10.1057/s41267-026-00920-4"/>
-    <category term="Journal of International Business Studies"/>
     <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1079,6 +1031,42 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.08816</id>
+    <title>Strategic Uncertainty and Probabilistic Sophistication</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Masaki Aoyagi, Takehito Masuda, Naoko Nishimura</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty.This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis.Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka UniversitySupplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.08816"/>
+    <category term="Management Science"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.08402</id>
+    <title>Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI.This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation.Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University.Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.08402"/>
+    <category term="Management Science"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2025.03138</id>
+    <title>Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Christina Patterson, Jonathan B. Petkun, William Skimmyhorn</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection.This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis.Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03138 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2025.03138"/>
+    <category term="Management Science"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.25300/misq/2026/18683</id>
     <title>Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -1259,42 +1247,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.08816</id>
-    <title>Strategic Uncertainty and Probabilistic Sophistication</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Masaki Aoyagi, Takehito Masuda, Naoko Nishimura</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty.This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis.Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka UniversitySupplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.08816"/>
-    <category term="Management Science"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.08402</id>
-    <title>Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI.This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation.Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University.Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.08402"/>
-    <category term="Management Science"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/mnsc.2025.03138</id>
-    <title>Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Christina Patterson, Jonathan B. Petkun, William Skimmyhorn</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection.This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis.Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03138 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2025.03138"/>
-    <category term="Management Science"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1002/joom.70062</id>
     <title>From Disruption to Operational Efficiency: The Impact of Mobile Boarding Pass Adoption on Airline On‐Time Performance</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -1307,148 +1259,16 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1257/aer.20251956</id>
-    <title>Predictably Unpredictable Inspections</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
+    <id>https://doi.org/10.1093/rfs/hhag109</id>
+    <title>U.S. Interest Rate Surprises and Currency Returns</title>
+    <updated>2026-12-10T00:00:00+00:00</updated>
     <author>
-      <name>Ashvin Gandhi, Andrew Olenski, Maggie Shi</name>
+      <name>Juan Antolin-Diaz, Gino Cenedese, Shangqi Han, Lucio Sarno</name>
     </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)</content>
-    <link href="https://doi.org/10.1257/aer.20251956"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20250473</id>
-    <title>The Long-Term Effects of Management and Technology Transfers: Comment</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Davide Cantoni</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)</content>
-    <link href="https://doi.org/10.1257/aer.20250473"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20250446</id>
-    <title>The Inflation Accelerator</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Andres Blanco, Corina Boar, Callum Jones, Virgiliu Midrigan</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;We develop a tractable sticky price model where the fraction of price changes evolves endogenously over time and increases with inflation, consistent with the evidence. Assuming firms sell multiple products and choose how many—but not which—prices to adjust each period, our model admits exact aggregation and reduces to a single-equation extension of the Calvo model. The model features a powerful inflation accelerator—a feedback loop between inflation and the fraction of price changes—which significantly increases the slope of the Phillips curve during periods of high inflation. (JEL E23, E31, E32, E43, E52)</content>
-    <link href="https://doi.org/10.1257/aer.20250446"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20241283</id>
-    <title>Disentangling Exploration from Exploitation</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Alessandro Lizzeri, Eran Shmaya, Leeat Yariv</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features complete learning asymptotically, exhibits lots of persistence, but cannot be identified by an index à la Gittins. (JEL C61, D81, D82, D83)</content>
-    <link href="https://doi.org/10.1257/aer.20241283"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20241072</id>
-    <title>Default and Interest Rate Shocks: Renegotiation Matters</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Victor Almeida, Carlos Esquivel, Timothy J. Kehoe, Juan Pablo Nicolini</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)</content>
-    <link href="https://doi.org/10.1257/aer.20241072"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20240699</id>
-    <title>Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Wanchang Zhang</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)</content>
-    <link href="https://doi.org/10.1257/aer.20240699"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20240338</id>
-    <title>Optimal Monetary Policy during a Cost of Living Crisis</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Alan Olivi, Vincent Sterk, Dajana Xhani</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)</content>
-    <link href="https://doi.org/10.1257/aer.20240338"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20240168</id>
-    <title>Investment, Emissions, and Reliability in Electricity Markets</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Jonathan T. Elliott</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)</content>
-    <link href="https://doi.org/10.1257/aer.20240168"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20240137</id>
-    <title>Difference-in-Differences with a Continuous Treatment</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)</content>
-    <link href="https://doi.org/10.1257/aer.20240137"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20231717</id>
-    <title>Patient Costs and Physicians’ Information</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Michael J. Dickstein, Jihye Jeon, Eduardo Morales</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)</content>
-    <link href="https://doi.org/10.1257/aer.20231717"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20231366</id>
-    <title>Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Amitabh Chandra, Maurice Dalton, Douglas O. Staiger</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)</content>
-    <link href="https://doi.org/10.1257/aer.20231366"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1257/aer.20230586</id>
-    <title>Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Oyebola Okunogbe</name>
-    </author>
-    <content>&lt;b&gt;American Economic Review&lt;/b&gt; &lt;br&gt;Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)</content>
-    <link href="https://doi.org/10.1257/aer.20230586"/>
-    <category term="American Economic Review"/>
-    <published>2026-12-01T00:00:00+00:00</published>
+    <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after controlling for currency and equity risk factors. (JEL F31, G12, G15)</content>
+    <link href="https://doi.org/10.1093/rfs/hhag109"/>
+    <category term="The Review of Financial Studies"/>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.1002/smj.70149</id>
@@ -1486,18 +1306,6 @@
     <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;This paper examines the association between a firm's visual representation of its sustainability achievements (relative to its industry peers) orexcess (sustainability) visualizationand its inclusion in the Dow Jones Sustainability World Index (DJSI). Drawing on impression management research and interviews with sustainability raters, we theorize that the negative association between excess visualization and DJSI inclusion may reflect two potential mechanisms: reactance to suspected greenwashing and greater information‐processing demands. We apply machine‐learning image‐identification methods to 430,697 images from 5441 reports published by 2570 firms between 2018 and 2020. In regression analyses, we compare 684 sustainability‐comparable firm‐year observations slightly below and above the DJSI inclusion threshold. We find evidence that images related to nature, biodiversity, and human diversity are associated with a lower likelihood of DJSI inclusion, although efforts to improve a firm's communication credibility reduce this negative association. This paper contributes to impression management research, methods for analyzing visual content, and the influence of visualization on strategic outcomes.Managerial SummarySustainability rankings can shape corporate reputation and access to sustainability‐oriented capital. We examine whether firms' visual communication influences inclusion in the Dow Jones Sustainability World Index (DJSI). Using machine‐learning methods to analyze 430,697 images from reports issued by 2570 firms, we compare candidates with similar sustainability performance around the index inclusion threshold. Firms that use more imagery related to nature, biodiversity, and human diversity than their industry peers are less likely to be included. Interviews with sustainability raters suggest two possible explanations: such imagery may appear promotional or indicative of greenwashing, and it may make reports more burdensome to evaluate. Importantly, this negative association is weaker when firms support their communication with verifiable commitments and external assurance. Managers should therefore benchmark visual practices against peers, avoid oversized or decorative sustainability imagery, and connect visuals directly to credible, verifiable evidence of performance.</content>
     <link href="https://doi.org/10.1002/smj.70138"/>
     <category term="Strategic Management Journal"/>
-    <published>2026-12-10T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1093/rfs/hhag109</id>
-    <title>U.S. Interest Rate Surprises and Currency Returns</title>
-    <updated>2026-12-10T00:00:00+00:00</updated>
-    <author>
-      <name>Juan Antolin-Diaz, Gino Cenedese, Shangqi Han, Lucio Sarno</name>
-    </author>
-    <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after controlling for currency and equity risk factors. (JEL F31, G12, G15)</content>
-    <link href="https://doi.org/10.1093/rfs/hhag109"/>
-    <category term="The Review of Financial Studies"/>
     <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1597,18 +1405,6 @@
     <published>2026-12-11T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1093/qje/qjag063</id>
-    <title>The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana</title>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-    <author>
-      <name>Esther Duflo, Pascaline Dupas, Michael Kremer</name>
-    </author>
-    <content>&lt;b&gt;The Quarterly Journal of Economics&lt;/b&gt; &lt;br&gt;In 2008, we randomly awarded scholarships to a third of approximately 2,000 Ghanaian youths who qualified for secondary school but could not afford enrollment. Drawing on 15 years of follow-up data, we examine effects on education, skills, and labor market outcomes. Scholarships increased the probability of secondary school graduation from 45% to 73%, added 1.3 years of schooling, improved knowledge and skills, and raised the probability of tertiary enrollment from 18% to 25%. Labor market entry was slow as secondary school graduates repeatedly sought tertiary admission. By 2023, labor market participation was high, scholarship recipients were more likely to work for a wage, more likely to hold a public sector job (12.6% vs. 8.7% in the control group), and earned 11% more overall. The implied return to education is similar to the ordinary least squares estimate for one extra year of schooling in the control group (10%), though the experimental estimate is noisier. Effects on secondary attainment, skills, and self-employment are similar for men and women, but impacts on tertiary education and public-sector employment are significantly larger for women. Impacts on well-being diverge sharply: relative to the control group, life satisfaction is significantly higher among women who won a scholarship but lower among men.</content>
-    <link href="https://doi.org/10.1093/qje/qjag063"/>
-    <category term="The Quarterly Journal of Economics"/>
-    <published>2026-12-11T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/opre.2025.1759</id>
     <title>On the Existence of Envy-Free Allocations Beyond Additive Valuations</title>
     <updated>2026-12-11T00:00:00+00:00</updated>
@@ -1633,42 +1429,6 @@
     <published>2026-12-11T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1017/s0022109026103445</id>
-    <title>Power Tussle: Hedge Fund Activists and Short Sellers</title>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-    <author>
-      <name>Tao Li, Pedro A. C. Saffi, Daheng Yang</name>
-    </author>
-    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;We study interactions between activist hedge funds and large short sellers using European data on activist campaigns and mandatory disclosures of large short positions. Large short sellers are associated with a 21% higher likelihood of activist targeting, higher campaign success, and profitability. Using the EU’s 2012 harmonization of short-position disclosure rules as an exogenous shock, we find causal evidence that the regulatory change affected activist targeting. Our evidence is consistent with an information channel: only hedge fund short sellers predict targeting, and the effects are amplified by information aggregation and disclosure novelty. Evidence on bargaining and cost channels is weaker.</content>
-    <link href="https://doi.org/10.1017/s0022109026103445"/>
-    <category term="Journal of Financial and Quantitative Analysis"/>
-    <published>2026-12-11T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1017/s0022109026103408</id>
-    <title>Machine Forecast Disagreement in the Cryptocurrency Market</title>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-    <author>
-      <name>Gang Chu, Dehua Shen, Zhaobo Zhu</name>
-    </author>
-    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;This article uses machine learning models to construct a crypto-level measure of simulated investor belief disagreement, termed machine forecast disagreement (MFD), for cryptocurrencies. Simulated investors use their individual models and a common data information set to form their individual return forecasts. Consistent with Miller’s argument, we find a significantly negative relation between MFD and future cryptocurrency returns in the cross section. Past return variables are the top drivers of MFD, suggesting that disagreement is strongly associated with information contained in past returns. Moreover, the negative MFD–return relation is stronger for cryptocurrencies with larger limits-to-arbitrage or more severe overpricing, highlighting the role of mispricing and limits-to-arbitrage.</content>
-    <link href="https://doi.org/10.1017/s0022109026103408"/>
-    <category term="Journal of Financial and Quantitative Analysis"/>
-    <published>2026-12-11T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1093/qje/qjag064</id>
-    <title>Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War</title>
-    <updated>2026-12-12T00:00:00+00:00</updated>
-    <author>
-      <name>Luis Bosshart, Matthias Weigand</name>
-    </author>
-    <content>&lt;b&gt;The Quarterly Journal of Economics&lt;/b&gt; &lt;br&gt;We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliamentary decline by reducing contracting frictions in resource mobilization. With parliaments eliminated, militarized absolutist regimes persisted for centuries. Our findings highlight a dynamic trade-off in the concentration of executive power during states of emergency.</content>
-    <link href="https://doi.org/10.1093/qje/qjag064"/>
-    <category term="The Quarterly Journal of Economics"/>
-    <published>2026-12-12T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1111/jofi.70101</id>
     <title>Demand in the Option Market and the Pricing Kernel</title>
     <updated>2026-12-12T00:00:00+00:00</updated>
@@ -1691,6 +1451,18 @@
     <link href="https://doi.org/10.1177/01492063261503493"/>
     <category term="Journal of Management"/>
     <published>2026-12-13T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/orsc.2024.19549</id>
+    <title>The Emergence of Psychological Safety or Its Mirage</title>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <author>
+      <name>Patricia Satterstrom, Michaela Kerrissey</name>
+    </author>
+    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Leaders often strive to foster psychological safety in teams, and yet, it may not emerge. This study builds grounded theory on how psychological safety emerges or not on teams. We draw on longitudinal ethnographic data from a matched-pair case study of two teams over two years, including verbatim meeting transcripts that elicit the microprocesses affecting psychological safety and interviews that elucidate team members’ interpretations. We identify an illusion initially present on both teams in which surface markers of psychological safety existed but team members nonetheless continued to avoid interpersonal risk—what we call a psychological safety mirage. This occurred because external pressures on leaders spurred them to take self-protective actions that inadvertently reinforced interpersonal risk, despite their continued efforts to invite contributions. One team was eventually able to break from this mirage through a three-phase derisking process that facilitated psychological safety emergence: (1) collectively recognizing the underlying risk faced by team members; (2) derisking contributions by offering opportunities to build skills, through which safety was demonstrated and reinforced; and (3) enacting psychological safety, with all team members contributing, reinforcing, and sharing in the benefits of reduced interpersonal risk. This paper advances theory on psychological safety by conceptualizing a team-level derisking process model that facilitates its emergence and by characterizing its mirage.Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19549 .</content>
+    <link href="https://doi.org/10.1287/orsc.2024.19549"/>
+    <category term="Organization Science"/>
+    <published>2026-12-14T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.1093/restud/rdag135</id>
@@ -1750,30 +1522,6 @@
     <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;We study whether the presence of gray marketers affects a focal firm's disclosure decisions. Unlike conventional competitors, gray marketers source products from a focal firm in a lower-priced market and then resell those products in competition with the focal firm in a higher-priced market. We illustrate that gray marketers have an impact on the disclosure strategies of the focal firm and that these strategies differ from settings where the focal firm faces an “official” competitor that sources its own product independent of the focal firm. Specifically, in a Cournot setting, we find that gray markets can induce the focal firm to disclose its private information about demand in the higher-priced market, a result which differs from the prior literature. This disclosure result is robust to the inclusion of multiple gray marketers, allowing the focal firm to choose whether it enters the smaller market, allowing the focal firm to choose how it differentiates its products across markets, the inclusion of transportation costs, and the presence of an additional “official” competitor with an exogenous cost base. Separately, under Bertrand competition, we show that nondisclosure of private demand signals is optimal, a result that again differs from the prior literature. Our results suggest that gray marketers may have a novel impact on a firm's disclosure incentives and should be explicitly considered when assessing a firm's optimal disclosure strategy.</content>
     <link href="https://doi.org/10.1177/10591478261519137"/>
     <category term="Production and Operations Management"/>
-    <published>2026-12-14T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/orsc.2024.19549</id>
-    <title>The Emergence of Psychological Safety or Its Mirage</title>
-    <updated>2026-12-14T00:00:00+00:00</updated>
-    <author>
-      <name>Patricia Satterstrom, Michaela Kerrissey</name>
-    </author>
-    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Leaders often strive to foster psychological safety in teams, and yet, it may not emerge. This study builds grounded theory on how psychological safety emerges or not on teams. We draw on longitudinal ethnographic data from a matched-pair case study of two teams over two years, including verbatim meeting transcripts that elicit the microprocesses affecting psychological safety and interviews that elucidate team members’ interpretations. We identify an illusion initially present on both teams in which surface markers of psychological safety existed but team members nonetheless continued to avoid interpersonal risk—what we call a psychological safety mirage. This occurred because external pressures on leaders spurred them to take self-protective actions that inadvertently reinforced interpersonal risk, despite their continued efforts to invite contributions. One team was eventually able to break from this mirage through a three-phase derisking process that facilitated psychological safety emergence: (1) collectively recognizing the underlying risk faced by team members; (2) derisking contributions by offering opportunities to build skills, through which safety was demonstrated and reinforced; and (3) enacting psychological safety, with all team members contributing, reinforcing, and sharing in the benefits of reduced interpersonal risk. This paper advances theory on psychological safety by conceptualizing a team-level derisking process model that facilitates its emergence and by characterizing its mirage.Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19549 .</content>
-    <link href="https://doi.org/10.1287/orsc.2024.19549"/>
-    <category term="Organization Science"/>
-    <published>2026-12-14T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2025.1758</id>
-    <title>The Sooner, the Better? Optimal Vaccination Policy with Limited Vaccine Supply</title>
-    <updated>2026-12-14T00:00:00+00:00</updated>
-    <author>
-      <name>Miao Bai, Qi (George) Chen, Cuihong Li</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Rethinking the Timing of VaccinationShould a vaccination campaign ever wait? In “The Sooner, the Better? Optimal Vaccination Policy with Limited Vaccine Supply,” the authors show that delaying vaccination can reduce total infections when vaccines provide partial and “leaky” protection and the vaccine supply is scarce. The key insight is that the vaccine protection to an uninfected susceptible individual depends on their remaining exposure to infection at the time of vaccination. If exposure is very high (i.e., early in the outbreak), even vaccinated individuals are likely to get infected eventually anyway, so a dose may have greater impact on someone who remains susceptible later. Lower efficacy, tighter supply, and greater infectiousness favor delay. Using an epidemic clock transformation, the authors simplify the nonlinear optimal control problem and show that the optimal policy is to vaccinate at full capacity after a possible initial delay. The findings challenge the assumption that vaccination should always begin as early as possible.</content>
-    <link href="https://doi.org/10.1287/opre.2025.1758"/>
-    <category term="Operations Research"/>
     <published>2026-12-14T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1861,6 +1609,18 @@
     <published>2026-12-14T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1287/opre.2025.1758</id>
+    <title>The Sooner, the Better? Optimal Vaccination Policy with Limited Vaccine Supply</title>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <author>
+      <name>Miao Bai, Qi (George) Chen, Cuihong Li</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Rethinking the Timing of VaccinationShould a vaccination campaign ever wait? In “The Sooner, the Better? Optimal Vaccination Policy with Limited Vaccine Supply,” the authors show that delaying vaccination can reduce total infections when vaccines provide partial and “leaky” protection and the vaccine supply is scarce. The key insight is that the vaccine protection to an uninfected susceptible individual depends on their remaining exposure to infection at the time of vaccination. If exposure is very high (i.e., early in the outbreak), even vaccinated individuals are likely to get infected eventually anyway, so a dose may have greater impact on someone who remains susceptible later. Lower efficacy, tighter supply, and greater infectiousness favor delay. Using an epidemic clock transformation, the authors simplify the nonlinear optimal control problem and show that the optimal policy is to vaccinate at full capacity after a possible initial delay. The findings challenge the assumption that vaccination should always begin as early as possible.</content>
+    <link href="https://doi.org/10.1287/opre.2025.1758"/>
+    <category term="Operations Research"/>
+    <published>2026-12-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1111/joms.70199</id>
     <title>Beyond the Ballot: Political Elections and Corporate
                     &lt;scp&gt;ESG&lt;/scp&gt;
@@ -1875,15 +1635,51 @@
     <published>2026-12-14T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1017/s0022109026103342</id>
-    <title>Hiding in Plain Sight: The Global Implications of Manager Disclosure</title>
+    <id>https://doi.org/10.1287/orsc.2025.20487</id>
+    <title>Can Voluntary Corporate Transparency Curb Corruption? Community-Level Evidence from Oil and Gas Fields in Africa</title>
     <updated>2026-12-15T00:00:00+00:00</updated>
     <author>
-      <name>Richard B. Evans, Miguel Ferreira, Michael Young</name>
+      <name>Shirley Tang, Daniel W. Elfenbein, Tatenda Pasipanodya</name>
     </author>
-    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;We examine global variation in the disclosure of mutual fund manager identities using a comprehensive sample. Eleven percent of mutual funds do not disclose their management teams. Anonymously managed funds underperform those with named managers and are less likely to deviate from their benchmarks. Exploiting changes in SEC disclosure regulations, performance comparisons of anonymous twin funds, and allocation of anonymous managers within fund families, we find that underperformance reflects both lower effort by skilled managers who remain anonymous and the concealment of less skilled managers. Our findings highlight disclosure as a critical mechanism for aligning incentives and improving fund performance.</content>
-    <link href="https://doi.org/10.1017/s0022109026103342"/>
-    <category term="Journal of Financial and Quantitative Analysis"/>
+    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Voluntary corporate transparency seeks to promote accountability through disclosure, but substantive reporting does not by itself guarantee societal benefits. We examine whether this form of self-regulation can help curb corruption where formal oversight is weak, focusing on corporate support for the Extractive Industries Transparency Initiative (EITI), a multistakeholder initiative that promotes disclosure of company payments to host governments. We link geolocated data on African oil and gas fields and their operators to Afrobarometer surveys and satellite nighttime-light measures and estimate difference-in-differences models that track changes in outcomes around the same fields before and after operators endorse the EITI. We find that corporate EITI support is associated with lower perceived corruption and less reported bribery, greater civic engagement, greater perceived freedom to speak, and higher nighttime-light intensity, a proxy for local economic activity. The association with lower perceived corruption is stronger around fields with nearby nongovernmental organization or aid-project activity, among residents living closer to fields, and among frequent users of traditional news media. Supplementary analyses provide indirect evidence that supporting firms were more transparent before mandatory disclosure laws took effect and show that they had fewer joint venture partners and larger ownership stakes after endorsement. Archival cases from Nigeria and Ghana illustrate how civil society organizations and journalists use extractive-industry information to question firms and public authorities. The findings point to local governance benefits of voluntary transparency commitments and are consistent with an information to accountability account, in which these benefits depend on both substantive reporting and local opportunities to scrutinize and use the information.Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2025.20487 .</content>
+    <link href="https://doi.org/10.1287/orsc.2025.20487"/>
+    <category term="Organization Science"/>
+    <published>2026-12-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/orsc.2022.16547</id>
+    <title>Market Entry by Divisionalized Firms: Where Experience Resides and When It Is Used</title>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <author>
+      <name>Vikas A. Aggarwal, Mo Chen, Brian Wu</name>
+    </author>
+    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Research on market entry shows that firms tend to grow by entering adjacent markets based on their prior experience. Much of this work treats knowledge embedded within the firm as uniformly available for strategic action. We argue instead that, in divisionalized firms, the effects of experience depend on where this experience resides across organizational units; and that this in turn shapes whether experience becomes behaviorally relevant to the firm when evaluating entry opportunities. We posit that divisionalization, defined as a structural configuration in which a firm partitions activities into multiple operating units under a corporate umbrella, is associated with broader exposure to opportunities but weaker use of accumulated experience. Consequently, at the firm-level, divisionalization is associated with higher entry rates but a weaker relationship between firm-wide experience and entry. At the unit level, entry is more strongly associated with experience located in the focal organizational unit than with experience residing in sister units. We further identify organizational conduits associated with the use of distributed experience, including recurring lateral interactions and integrative attention at the corporate center. We test our predictions in the context of U.S. defense procurement following the September 11, 2001, attacks. Our findings show that within-firm organizational boundaries shape whether firms act on what they already know, shifting the study of market entry from experience accumulation to experience use.Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2022.16547 .</content>
+    <link href="https://doi.org/10.1287/orsc.2022.16547"/>
+    <category term="Organization Science"/>
+    <published>2026-12-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.08410</id>
+    <title>Fractional Ownership and Copyright Licensing: Evidence from the Music Industry</title>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <author>
+      <name>El Hadi Caoui, Alberto Galasso</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Creative content is often the product of collaboration, which may lead to fractional ownership of intellectual property. We study the effect of fractional ownership on the licensing of copyrighted material and its reuse. To do so, we compile new data on the copyright ownership structure of songs and their licensing for use in movies. We document that fractional song ownership has increased substantially: the mean number of songwriters and publishers per song has tripled between 1958 and 2021. We show that, conditional on a rich set of controls, greater fractionalization is associated with lower likelihood of licensing. We leverage Sony’s acquisition of EMI Music Publishing in 2012 to obtain within-song variation in ownership and find that consolidating ownership rights increases licensing, with the largest effects for songs experiencing the greatest reduction in ownership fractionalization.This paper was accepted by Jurgen Mihm, entrepreneurship and innovation.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08410 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.08410"/>
+    <category term="Management Science"/>
+    <published>2026-12-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.05067</id>
+    <title>Supporting Seniors: How Low-Income Elderly Individuals Respond to a Retirement Support Program</title>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <author>
+      <name>Sumit Agarwal, Wenlan Qian, Tianyue Ruan, Bernard Yeung</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Longer life expectancy and insufficient savings expose individuals to financial vulnerability in older ages and prompt government support measures. We study the consumption, income, and housing responses to a government subsidy program for the low-income elderly population in Singapore. Using comprehensive, high-frequency transaction data, we estimate a marginal propensity to consume (MPC) out of the permanent income increases of 0.7 driven by precautionary savings and bequest motives. More liquidity-constrained recipients exhibit an MPC of one. We find no evidence of income substitution or other strategic behaviors. We discuss implications for program eligibility, payment frequency, and distribution form in policy design.This paper was accepted by Will Cong, finance.Funding: This research was supported by the Singapore Ministry of Education [Grant MOE2019-SSRTG-024]. S. Agarwal acknowledges financial support from the National Natural Science Foundation of China [Grant 72495154]. T. Ruan acknowledges support from the Singapore Ministry of Education AcRF Tier 1 Research Grant [Grant A-8002713-00-00] and the University of Hong Kong [Faculty of Business and Economics Start-up Grant].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05067 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.05067"/>
+    <category term="Management Science"/>
     <published>2026-12-15T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1935,30 +1731,6 @@
     <published>2026-12-02T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/opre.2024.1192</id>
-    <title>Optimization Under Rare Events: Scaling Laws for Linear Chance-Constrained Programs</title>
-    <updated>2026-12-02T00:00:00+00:00</updated>
-    <author>
-      <name>Jose Blanchet, Joost Jorritsma, Bert Zwart</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;We consider a class of chance-constrained programs in which profit needs to be maximized while enforcing that a given adverse event remains rare. Using large deviations and extreme-value theory, we show how the optimal value scales as the prescribed bound on the violation probability becomes small and how convex programs emerge in the limit. We show that the popular CVaR and sample approximations have optimality properties under light-tailed assumptions on the randomness, while they behave sub-optimal in a heavy-tailed setting.</content>
-    <link href="https://doi.org/10.1287/opre.2024.1192"/>
-    <category term="Operations Research"/>
-    <published>2026-12-02T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2024.1240</id>
-    <title>Controlling Tail Risk In Online Ski-Rental</title>
-    <updated>2026-12-02T00:00:00+00:00</updated>
-    <author>
-      <name>Michael Dinitz, Sungjin Im, Thomas Lavastida, Benjamin Moseley, Sergei Vassilvitskii</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;The classical ski-rental problem admits a textbook 2-competitive deterministic algorithm, and a simple randomized algorithm that ise/(e-1)-competitive in expectation. The randomized algorithm, while optimal in expectation, has a large variance in its performance: it has more than a 37% chance of the competitive ratio exceeding 2, and the chance of the competitive ratio exceeding n is Θ(1/n)!We ask what happens to the optimal solution if we insist that the tail risk, i.e., the chance of the competitive ratio exceeding a specific value, is bounded by some constant δ. We find that this additional modification significantly changes the structure of the optimal solution. The probability of purchasing skis on a given day becomes non-monotone, discontinuous, and arbitrarily large (for sufficiently small tail risk δ and large purchase cost n).</content>
-    <link href="https://doi.org/10.1287/opre.2024.1240"/>
-    <category term="Operations Research"/>
-    <published>2026-12-02T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/mnsc.2023.04262</id>
     <title>Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?</title>
     <updated>2026-12-02T00:00:00+00:00</updated>
@@ -1980,6 +1752,30 @@
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions.This paper was accepted by Dmitri Kuksov, marketing.Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .</content>
     <link href="https://doi.org/10.1287/mnsc.2024.07404"/>
     <category term="Management Science"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2024.1192</id>
+    <title>Optimization Under Rare Events: Scaling Laws for Linear Chance-Constrained Programs</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Jose Blanchet, Joost Jorritsma, Bert Zwart</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;We consider a class of chance-constrained programs in which profit needs to be maximized while enforcing that a given adverse event remains rare. Using large deviations and extreme-value theory, we show how the optimal value scales as the prescribed bound on the violation probability becomes small and how convex programs emerge in the limit. We show that the popular CVaR and sample approximations have optimality properties under light-tailed assumptions on the randomness, while they behave sub-optimal in a heavy-tailed setting.</content>
+    <link href="https://doi.org/10.1287/opre.2024.1192"/>
+    <category term="Operations Research"/>
+    <published>2026-12-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2024.1240</id>
+    <title>Controlling Tail Risk In Online Ski-Rental</title>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <author>
+      <name>Michael Dinitz, Sungjin Im, Thomas Lavastida, Benjamin Moseley, Sergei Vassilvitskii</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;The classical ski-rental problem admits a textbook 2-competitive deterministic algorithm, and a simple randomized algorithm that ise/(e-1)-competitive in expectation. The randomized algorithm, while optimal in expectation, has a large variance in its performance: it has more than a 37% chance of the competitive ratio exceeding 2, and the chance of the competitive ratio exceeding n is Θ(1/n)!We ask what happens to the optimal solution if we insist that the tail risk, i.e., the chance of the competitive ratio exceeding a specific value, is bounded by some constant δ. We find that this additional modification significantly changes the structure of the optimal solution. The probability of purchasing skis on a given day becomes non-monotone, discontinuous, and arbitrarily large (for sufficiently small tail risk δ and large purchase cost n).</content>
+    <link href="https://doi.org/10.1287/opre.2024.1240"/>
+    <category term="Operations Research"/>
     <published>2026-12-02T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2019,18 +1815,6 @@
     <published>2026-12-02T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1002/smj.70145</id>
-    <title>If you build it, they will come: How clinical trial platforms shape African science</title>
-    <updated>2026-12-03T00:00:00+00:00</updated>
-    <author>
-      <name>Caroline Fry, Michael Blomfield</name>
-    </author>
-    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;This paper investigates how collaborative research platforms connect African scientists with the knowledge, skills, and resources needed to address grand challenges in global health and shape their career trajectories. We analyze career histories to examine who participates in these platforms and how engagement shapes research careers. We find that participation accelerates scientists' clinical research, with junior scientists most impacted. We examine several channels through which participation may generate benefits and highlight knowledge and skills accumulation as a key mechanism, alongside increased networks and visibility. Our findings suggest that mission‐oriented global research platforms can build scientific capacity in low‐ and middle‐income countries. Designing participation opportunities that facilitate knowledge, skills, networks, and visibility may accelerate local scientists' capacity to address global health challenges and strengthen research careers.Managerial SummaryMany efforts to solve major global health challenges, such as developing new drugs and vaccines for diseases like HIV/AIDS, tuberculosis, and malaria, seek to connect the globally‐distributed scientists who have the requisite knowledge, skills and resources to make progress. We examine how collaborative platforms that facilitate these connections can accelerate progress in global health by catalyzing changes in individual scientists’ research trajectories. We analyze the career histories of African scientists participating in a platform that sought to accelerate clinical trials of new treatments for high burden diseases. We show how platform participation shifts the direction of scientists’ research towards more clinically relevant studies, especially among more junior scientists. Our findings provide important insights into the design of collaborative platforms in global science.</content>
-    <link href="https://doi.org/10.1002/smj.70145"/>
-    <category term="Strategic Management Journal"/>
-    <published>2026-12-03T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1093/rfs/hhag103</id>
     <title>The Development of Domestic Bond Markets</title>
     <updated>2026-12-03T00:00:00+00:00</updated>
@@ -2040,6 +1824,18 @@
     <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution.</content>
     <link href="https://doi.org/10.1093/rfs/hhag103"/>
     <category term="The Review of Financial Studies"/>
+    <published>2026-12-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1002/smj.70145</id>
+    <title>If you build it, they will come: How clinical trial platforms shape African science</title>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <author>
+      <name>Caroline Fry, Michael Blomfield</name>
+    </author>
+    <content>&lt;b&gt;Strategic Management Journal&lt;/b&gt; &lt;br&gt;This paper investigates how collaborative research platforms connect African scientists with the knowledge, skills, and resources needed to address grand challenges in global health and shape their career trajectories. We analyze career histories to examine who participates in these platforms and how engagement shapes research careers. We find that participation accelerates scientists' clinical research, with junior scientists most impacted. We examine several channels through which participation may generate benefits and highlight knowledge and skills accumulation as a key mechanism, alongside increased networks and visibility. Our findings suggest that mission‐oriented global research platforms can build scientific capacity in low‐ and middle‐income countries. Designing participation opportunities that facilitate knowledge, skills, networks, and visibility may accelerate local scientists' capacity to address global health challenges and strengthen research careers.Managerial SummaryMany efforts to solve major global health challenges, such as developing new drugs and vaccines for diseases like HIV/AIDS, tuberculosis, and malaria, seek to connect the globally‐distributed scientists who have the requisite knowledge, skills and resources to make progress. We examine how collaborative platforms that facilitate these connections can accelerate progress in global health by catalyzing changes in individual scientists’ research trajectories. We analyze the career histories of African scientists participating in a platform that sought to accelerate clinical trials of new treatments for high burden diseases. We show how platform participation shifts the direction of scientists’ research towards more clinically relevant studies, especially among more junior scientists. Our findings provide important insights into the design of collaborative platforms in global science.</content>
+    <link href="https://doi.org/10.1002/smj.70145"/>
+    <category term="Strategic Management Journal"/>
     <published>2026-12-03T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2076,18 +1872,6 @@
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income households. Finally, a relatively high CBDC holding limit can substantially reduce deposit crowding out while only modestly reducing depositor welfare.This paper was accepted by Will Cong, finance.Funding: Y. Zhu acknowledges support from the Natural Science Foundation of China [Grant 72192801].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02581 .</content>
     <link href="https://doi.org/10.1287/mnsc.2025.02581"/>
     <category term="Management Science"/>
-    <published>2026-12-03T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1177/00222437261516482</id>
-    <title>EXPRESS: More than Matchmakers: How Do Influencer Management Systems Affect Content?</title>
-    <updated>2026-12-03T00:00:00+00:00</updated>
-    <author>
-      <name>Qi Yu, Ernst C. Osinga</name>
-    </author>
-    <content>&lt;b&gt;Journal of Marketing Research&lt;/b&gt; &lt;br&gt;Influencer management systems (IMSs) have become essential tools for advertisers to reduce search frictions when identifying and selecting influencers, yet little is known about how these systems shape the content influencers produce. We construct a novel dataset of influencer content from top gaming channels on YouTube and examine a natural experiment created by the introduction of an IMS on a major digital game distribution platform. Our identification strategy exploits influencers’ varying levels of exposure to the IMS. We find that the IMS leads to a significant increase in content volume and a marginally significant increase in production effort. The increase in content volume is assortative: larger influencers expand their coverage of larger games, whereas smaller influencers expand their coverage of smaller games. However, these efficiency gains are accompanied by a reduction in content diversity, both within and across influencers. We further document that aggregate audience engagement, measured by the total number of comments, increases, and that influencers shift their non-IMS-managed content toward niche genres. We discuss the implications for platforms, influencers, and advertisers.</content>
-    <link href="https://doi.org/10.1177/00222437261516482"/>
-    <category term="Journal of Marketing Research"/>
     <published>2026-12-03T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2273,15 +2057,15 @@
     <published>2026-12-06T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1093/restud/rdag134</id>
-    <title>Job Levels and Wages</title>
+    <id>https://doi.org/10.1287/orsc.2024.19802</id>
+    <title>Regulatory Agency Balancing Acts: Lobbying and Medical Device Approval</title>
     <updated>2026-12-07T00:00:00+00:00</updated>
     <author>
-      <name>Christian Bayer, Moritz Kuhn</name>
+      <name>Jake B. Grandy, Joel L. Andrus, Adele Xing, Jieun Lee</name>
     </author>
-    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.</content>
-    <link href="https://doi.org/10.1093/restud/rdag134"/>
-    <category term="Review of Economic Studies"/>
+    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Lobbying is one of the primary nonmarket strategies firms use to shape regulatory outcomes, yet it is often treated as either an informational input that helps regulators make better decisions or a distortionary influence that undermines bureaucratic judgment. We develop a reputation-based theory of how regulators interpret lobbying under uncertainty. Because agencies are evaluated for both acting too quickly and acting too slowly, regulators use discretion over decision time to manage reputational risk. From this perspective, lobbying matters less as persuasion and more as sustained engagement that affects regulators’ confidence that foreseeable risks have been identified and addressed. We argue that the effects of lobbying depend on firm-level reputational cues that influence how regulators interpret lobbying activity, ultimately affecting the speed at which agencies grant regulatory approval. Using a novel data set of U.S. Food and Drug Administration medical device approvals from 2002 to 2021, we find that lobbying is associated with faster approval on average. However, following product recalls this effect can reverse, suggesting that regulators treat interaction as misplaced confidence and increase scrutiny to reduce exposure to decisions that may become reputationally costly. By contrast, innovation reputation signals strengthen the approval-accelerating effect of lobbying by making timely approval more defensible to external audiences. Our theory suggests that the success of lobbying depends on how regulators interpret it in light of firm reputational cues, providing a reputation-based explanation for prior mixed findings on lobbying effectiveness.Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19802 .</content>
+    <link href="https://doi.org/10.1287/orsc.2024.19802"/>
+    <category term="Organization Science"/>
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2297,6 +2081,18 @@
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1093/restud/rdag134</id>
+    <title>Job Levels and Wages</title>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <author>
+      <name>Christian Bayer, Moritz Kuhn</name>
+    </author>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.</content>
+    <link href="https://doi.org/10.1093/restud/rdag134"/>
+    <category term="Review of Economic Studies"/>
+    <published>2026-12-07T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1177/10591478261516686</id>
     <title>EXPRESS: Flexible Pricing of Extended Warranties</title>
     <updated>2026-12-07T00:00:00+00:00</updated>
@@ -2306,30 +2102,6 @@
     <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Extended warranties (EWs) are highly profitable products, yet their pricing remains strikingly rigid across products and consumers. Using transaction-level panel data from 5,100 consumers of a major U.S. retailer, we estimate a demand model that allows EW price sensitivity to vary across underlying electronics, individuals, and purchase occasions. Our results show that consumers are highly price sensitive on average and that price responsiveness varies systematically with multiple factors, including, and especially, behavioral proxies for consumers’ perceived risk of product failure. However, given that consumers’ risk perception is not directly observable, retailers may be constrained to adopt the rigid EW pricing strategies observed in practice. Motivated by these insights, we propose a more flexible EW pricing strategy that leverages consumer purchases beyond EWs as a proxy for risk perception. Counterfactual simulations indicate that such a strategy can generate substantial improvements in EW revenue relative to the retailer’s existing policy. We also propose a simplified, more tractable pricing approach that retains most of the gains while reducing implementation complexity, potentially making it applicable to a broader range of retail settings.</content>
     <link href="https://doi.org/10.1177/10591478261516686"/>
     <category term="Production and Operations Management"/>
-    <published>2026-12-07T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/orsc.2024.19802</id>
-    <title>Regulatory Agency Balancing Acts: Lobbying and Medical Device Approval</title>
-    <updated>2026-12-07T00:00:00+00:00</updated>
-    <author>
-      <name>Jake B. Grandy, Joel L. Andrus, Adele Xing, Jieun Lee</name>
-    </author>
-    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Lobbying is one of the primary nonmarket strategies firms use to shape regulatory outcomes, yet it is often treated as either an informational input that helps regulators make better decisions or a distortionary influence that undermines bureaucratic judgment. We develop a reputation-based theory of how regulators interpret lobbying under uncertainty. Because agencies are evaluated for both acting too quickly and acting too slowly, regulators use discretion over decision time to manage reputational risk. From this perspective, lobbying matters less as persuasion and more as sustained engagement that affects regulators’ confidence that foreseeable risks have been identified and addressed. We argue that the effects of lobbying depend on firm-level reputational cues that influence how regulators interpret lobbying activity, ultimately affecting the speed at which agencies grant regulatory approval. Using a novel data set of U.S. Food and Drug Administration medical device approvals from 2002 to 2021, we find that lobbying is associated with faster approval on average. However, following product recalls this effect can reverse, suggesting that regulators treat interaction as misplaced confidence and increase scrutiny to reduce exposure to decisions that may become reputationally costly. By contrast, innovation reputation signals strengthen the approval-accelerating effect of lobbying by making timely approval more defensible to external audiences. Our theory suggests that the success of lobbying depends on how regulators interpret it in light of firm reputational cues, providing a reputation-based explanation for prior mixed findings on lobbying effectiveness.Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19802 .</content>
-    <link href="https://doi.org/10.1287/orsc.2024.19802"/>
-    <category term="Organization Science"/>
-    <published>2026-12-07T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/opre.2024.1034</id>
-    <title>A General Framework for Importance Sampling with Markov Random Walks</title>
-    <updated>2026-12-07T00:00:00+00:00</updated>
-    <author>
-      <name>Cheng-Der Fuh, Yanwei Jia, Steven Kou</name>
-    </author>
-    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;News StoryEstimating rare events in complex stochastic systems remains a major challenge, particularly when observable outcomes depend on hidden, evolving processes. This paper introduces a general importance-sampling framework that substantially broadens the scope of rare-event simulation. The key innovation, duo-exponential tilting, adjusts latent Markov processes and observable outcomes separately through a flexible link function. Unlike conventional approaches, the method directly minimizes estimation variance, avoiding computationally demanding eigenvalue and eigenfunction problems. The authors also establish theoretical efficiency guarantees and derive an asymptotically optimal link function. Most importantly, the framework extends importance sampling to complex nonlinear stochastic models previously beyond the reach of traditional techniques. Its versatility is demonstrated through applications ranging from stochastic volatility and queueing systems to epidemic dynamics and financial systemic risk. The findings provide a powerful computational tool for assessing rare but consequential risks across diverse fields.</content>
-    <link href="https://doi.org/10.1287/opre.2024.1034"/>
-    <category term="Operations Research"/>
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2369,15 +2141,15 @@
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1177/00222437261516745</id>
-    <title>EXPRESS: Versioning Digital Subscriptions under Endogenous Account Sharing</title>
+    <id>https://doi.org/10.1287/opre.2024.1034</id>
+    <title>A General Framework for Importance Sampling with Markov Random Walks</title>
     <updated>2026-12-07T00:00:00+00:00</updated>
     <author>
-      <name>Terrence August, Byung Cho Kim, Daehoon Noh</name>
+      <name>Cheng-Der Fuh, Yanwei Jia, Steven Kou</name>
     </author>
-    <content>&lt;b&gt;Journal of Marketing Research&lt;/b&gt; &lt;br&gt;Digital content providers often offer high-quality plans designed for household sharing, yet these plans can also facilitate the excessive account sharing providers seek to control. We study this versioning problem in a model where consumers differ in their willingness to share and endogenously choose their sharing group size in equilibrium. The provider sets prices while accounting for both the market’s underlying sharing potential and countervailing pressures against sharing. Our analysis shows that endogenous group formation fundamentally changes the provider’s versioning incentives: even when a standard digital-goods benchmark predicts no versioning, consumers’ ability to share can itself make versioning optimal. We further show that pricing has subtle effects because a lower group-plan price can reduce equilibrium group size enough to raise the effective per-user price faced by sharing consumers. Thus, the provider must use pricing not only to extract surplus, but also to manage the group sizes that emerge endogenously. We characterize when the provider versions, when it instead offers only one plan, and how optimal pricing varies with the extent of sharing risk.</content>
-    <link href="https://doi.org/10.1177/00222437261516745"/>
-    <category term="Journal of Marketing Research"/>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;News StoryEstimating rare events in complex stochastic systems remains a major challenge, particularly when observable outcomes depend on hidden, evolving processes. This paper introduces a general importance-sampling framework that substantially broadens the scope of rare-event simulation. The key innovation, duo-exponential tilting, adjusts latent Markov processes and observable outcomes separately through a flexible link function. Unlike conventional approaches, the method directly minimizes estimation variance, avoiding computationally demanding eigenvalue and eigenfunction problems. The authors also establish theoretical efficiency guarantees and derive an asymptotically optimal link function. Most importantly, the framework extends importance sampling to complex nonlinear stochastic models previously beyond the reach of traditional techniques. Its versatility is demonstrated through applications ranging from stochastic volatility and queueing systems to epidemic dynamics and financial systemic risk. The findings provide a powerful computational tool for assessing rare but consequential risks across diverse fields.</content>
+    <link href="https://doi.org/10.1287/opre.2024.1034"/>
+    <category term="Operations Research"/>
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2417,18 +2189,6 @@
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1002/sej.70073</id>
-    <title>Strategic oscillation in born‐internationals: A configurational orchestration of de‐internationalization pathways</title>
-    <updated>2026-12-08T00:00:00+00:00</updated>
-    <author>
-      <name>Vahid J. Sadeghi, Adah‐Kole Emmanuel Onjewu, Hannan Amoozad Mahdiraji, Roseline Wanjiru</name>
-    </author>
-    <content>&lt;b&gt;Strategic Entrepreneurship Journal&lt;/b&gt; &lt;br&gt;This study examines how born‐international firms orchestrate their capabilities during de‐internationalization through strategic oscillation, itself a dynamic capability that enables deliberate adjustment of international market presence to optimize value creation. Analyzing Iranian manufacturing firms using Intuitionistic Fuzzy DEMATEL and Multi‐Objective Zero–One Linear Programming, we identify four de‐internationalization patterns based on knowledge management and networking capability configurations: “disappointed” (partial‐voluntary withdrawal from international markets, to allow for the rebuilding of capabilities), “disinterested” (full‐voluntary withdrawal, with domestic reorientation), “disregarded” (partial‐forced withdrawal, as a result of external pressures), and “displaced” (full‐forced withdrawal requiring comprehensive repositioning). Findings demonstrate that firms can transition (“oscillate”) between these configurations as capabilities and contexts evolve. We advance entrepreneurship theory by introducing strategic oscillation as a multi‐dimensional dynamic capability that encompasses organizational capacity, strategic process, and observable outcomes, and explain how born‐internationals can maintain competitive advantages while adjusting their level of international engagement.Managerial SummaryWhen should internationally focused companies reduce their foreign operations, and how can they do so strategically? We studied manufacturing firms navigating withdrawal from international markets and found four distinct approaches. “Disappointed” companies temporarily scale back their international activities to a core, to strengthen their capabilities. “Disinterested” companies choose to exit international markets completely, to focus on domestic opportunities. “Disregarded” companies are forced to partially reduce their international presence due to external pressures like sanctions or market disruptions. “Displaced” companies are those that are forced to withdraw from international markets completely and consequently require fundamental restructuring. Our research shows that reducing international operations is not necessarily a failure; rather, it can be a strategic choice to rebuild strengths, adapt to changing conditions, and prepare for future international success. Companies can move (“oscillate”) between these approaches as their capabilities alter and market conditions change.</content>
-    <link href="https://doi.org/10.1002/sej.70073"/>
-    <category term="Strategic Entrepreneurship Journal"/>
-    <published>2026-12-08T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1093/rfs/hhag107</id>
     <title>Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times</title>
     <updated>2026-12-08T00:00:00+00:00</updated>
@@ -2438,30 +2198,6 @@
     <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital controls do not alter credit allocation across differently productive firms.</content>
     <link href="https://doi.org/10.1093/rfs/hhag107"/>
     <category term="The Review of Financial Studies"/>
-    <published>2026-12-08T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1093/restud/rdag133</id>
-    <title>Does Speculation in Financial Markets have Real Effects?</title>
-    <updated>2026-12-08T00:00:00+00:00</updated>
-    <author>
-      <name>Tao Li, MarK Loewenstein</name>
-    </author>
-    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ EIS is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&amp;P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.</content>
-    <link href="https://doi.org/10.1093/restud/rdag133"/>
-    <category term="Review of Economic Studies"/>
-    <published>2026-12-08T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1007/s11142-026-10004-1</id>
-    <title>YouTube influencers as information intermediaries</title>
-    <updated>2026-12-08T00:00:00+00:00</updated>
-    <author>
-      <name>Brett Campbell, Jake Thornock, Michael Drake, Brady Twedt</name>
-    </author>
-    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We examine the role of influencers who provide long-form videos on YouTube as information intermediaries in capital markets. Many investors increasingly rely on influencers to inform their trading, but regulators have expressed concerns about the potential harms of influencer content. We find that the videos of YouTube influencers are associated with increased market activity, particularly from retail investors, and that negative video content relates to net retail investor selling pressure around earnings announcements. Influencer coverage is also associated with increased efficiency in the pricing of earnings news. Finally, we show that a number of influencer and video attributes moderate their market effects. Overall, our findings offer a nuanced understanding of the important and growing role that YouTube influencers play in capital markets.</content>
-    <link href="https://doi.org/10.1007/s11142-026-10004-1"/>
-    <category term="Review of Accounting Studies"/>
     <published>2026-12-08T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2498,6 +2234,42 @@
     <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;We conduct a randomized controlled trial (RCT) at a large kitchen manufacturer to examine how formally implemented across-unit coactive vicarious learning (CVL) affects individual performance. The firm organizes 283 knowledge workers into 29 units to plan customized kitchens, a complex and error-prone task requiring situated judgment. Randomly selected workers participated in recurring practice exchanges with peers from other units, discussing solution practices for addressing planning problems. The intervention reduced worker-attributable customer complaints by 21%, corresponding to estimated annual profit gains of about half a million euros. The effect is positively moderated by interpersonal experiential variety among practice exchange peers. Qualitative evidence suggests one explanation for this moderation: problems that are routine in one unit may constitute edge cases in another, exposing workers to nonredundant problem-practice combinations. Additional analyses consistent with the proposed CVL process indicate that effects are stronger when worker discussion is more extensive and are more pronounced for kitchen components mentioned more often in the practice exchanges. The study provides causal evidence that formally implemented CVL can extend vicarious learning across unit boundaries and that even modest interpersonal experiential variety can strengthen its performance benefits.</content>
     <link href="https://doi.org/10.1287/orsc.2024.19962"/>
     <category term="Organization Science"/>
+    <published>2026-12-08T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1002/sej.70073</id>
+    <title>Strategic oscillation in born‐internationals: A configurational orchestration of de‐internationalization pathways</title>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <author>
+      <name>Vahid J. Sadeghi, Adah‐Kole Emmanuel Onjewu, Hannan Amoozad Mahdiraji, Roseline Wanjiru</name>
+    </author>
+    <content>&lt;b&gt;Strategic Entrepreneurship Journal&lt;/b&gt; &lt;br&gt;This study examines how born‐international firms orchestrate their capabilities during de‐internationalization through strategic oscillation, itself a dynamic capability that enables deliberate adjustment of international market presence to optimize value creation. Analyzing Iranian manufacturing firms using Intuitionistic Fuzzy DEMATEL and Multi‐Objective Zero–One Linear Programming, we identify four de‐internationalization patterns based on knowledge management and networking capability configurations: “disappointed” (partial‐voluntary withdrawal from international markets, to allow for the rebuilding of capabilities), “disinterested” (full‐voluntary withdrawal, with domestic reorientation), “disregarded” (partial‐forced withdrawal, as a result of external pressures), and “displaced” (full‐forced withdrawal requiring comprehensive repositioning). Findings demonstrate that firms can transition (“oscillate”) between these configurations as capabilities and contexts evolve. We advance entrepreneurship theory by introducing strategic oscillation as a multi‐dimensional dynamic capability that encompasses organizational capacity, strategic process, and observable outcomes, and explain how born‐internationals can maintain competitive advantages while adjusting their level of international engagement.Managerial SummaryWhen should internationally focused companies reduce their foreign operations, and how can they do so strategically? We studied manufacturing firms navigating withdrawal from international markets and found four distinct approaches. “Disappointed” companies temporarily scale back their international activities to a core, to strengthen their capabilities. “Disinterested” companies choose to exit international markets completely, to focus on domestic opportunities. “Disregarded” companies are forced to partially reduce their international presence due to external pressures like sanctions or market disruptions. “Displaced” companies are those that are forced to withdraw from international markets completely and consequently require fundamental restructuring. Our research shows that reducing international operations is not necessarily a failure; rather, it can be a strategic choice to rebuild strengths, adapt to changing conditions, and prepare for future international success. Companies can move (“oscillate”) between these approaches as their capabilities alter and market conditions change.</content>
+    <link href="https://doi.org/10.1002/sej.70073"/>
+    <category term="Strategic Entrepreneurship Journal"/>
+    <published>2026-12-08T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1007/s11142-026-10004-1</id>
+    <title>YouTube influencers as information intermediaries</title>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <author>
+      <name>Brett Campbell, Jake Thornock, Michael Drake, Brady Twedt</name>
+    </author>
+    <content>&lt;b&gt;Review of Accounting Studies&lt;/b&gt; &lt;br&gt;We examine the role of influencers who provide long-form videos on YouTube as information intermediaries in capital markets. Many investors increasingly rely on influencers to inform their trading, but regulators have expressed concerns about the potential harms of influencer content. We find that the videos of YouTube influencers are associated with increased market activity, particularly from retail investors, and that negative video content relates to net retail investor selling pressure around earnings announcements. Influencer coverage is also associated with increased efficiency in the pricing of earnings news. Finally, we show that a number of influencer and video attributes moderate their market effects. Overall, our findings offer a nuanced understanding of the important and growing role that YouTube influencers play in capital markets.</content>
+    <link href="https://doi.org/10.1007/s11142-026-10004-1"/>
+    <category term="Review of Accounting Studies"/>
+    <published>2026-12-08T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1093/restud/rdag133</id>
+    <title>Does Speculation in Financial Markets have Real Effects?</title>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <author>
+      <name>Tao Li, MarK Loewenstein</name>
+    </author>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ EIS is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&amp;P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.</content>
+    <link href="https://doi.org/10.1093/restud/rdag133"/>
+    <category term="Review of Economic Studies"/>
     <published>2026-12-08T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2585,18 +2357,6 @@
     <published>2026-12-08T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/isre.2023.0613</id>
-    <title>A Structural Analysis of Bitcoin Cash’s Emergency Difficulty Adjustment Algorithm</title>
-    <updated>2026-12-08T00:00:00+00:00</updated>
-    <author>
-      <name>Vipul Aggarwal, Lijia Ma, Junzhi Xue, Yong Tan</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Forked proof-of-work blockchains face a cold-start problem. Although miners can easily move hash power to the new chain, they have little incentive to do so when the parent chain is more valuable, liquid, and stable. Bitcoin Cash, created through a contentious Bitcoin fork in August 2017, inherited Bitcoin’s mining protocol and difficulty adjustment algorithm (DAA). To attract miners, Bitcoin Cash introduced an Emergency Difficulty Adjustment (EDA) algorithm that temporarily lowered mining difficulty when block production slowed. This paper studies how miners responded to EDA and what their responses imply for the design of difficulty adjustment mechanisms in forked blockchains. We develop and estimate a dynamic game of Bitcoin and Bitcoin Cash mining using public blockchain data from April 2017 to February 2018. In the model, each miner makes mining decisions based on closed-form mining profits and the payoff from competition, where competition refers to competing miners’ mining activities on the same chain. Our estimates show that under the standard DAA environment, competition positively contributes to miners’ payoffs in both Bitcoin and Bitcoin Cash mining. Under Bitcoin Cash’s EDA environment, however, this positive effect disappears. By lowering difficulty after slow block production, EDA encouraged miners to wait for difficulty cuts and then mine Bitcoin Cash in bursts, thereby distorting the payoff role of competition. Counterfactual simulations further show that a smoother EDA would move block generation closer to the protocol target. This study contributes to the literature on the blockchain mining market and the design of EDA for blockchain forks, offering valuable managerial insights for the cold start of blockchain forks.</content>
-    <link href="https://doi.org/10.1287/isre.2023.0613"/>
-    <category term="Information Systems Research"/>
-    <published>2026-12-08T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1093/rfs/hhag104</id>
     <title>Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies</title>
     <updated>2026-12-09T00:00:00+00:00</updated>
@@ -2606,6 +2366,18 @@
     <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher self-assessed literacy are harder to convince of opposing advice. Finally, misaligned advisor incentives reduce the effectiveness of advice. (JEL C91, G41, G53)</content>
     <link href="https://doi.org/10.1093/rfs/hhag104"/>
     <category term="The Review of Financial Studies"/>
+    <published>2026-12-09T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/orsc.2024.19428</id>
+    <title>Machine Predictions and Causal Explanations: Evidence from a Field Experiment</title>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <author>
+      <name>Xi Kang, Hyunjin Kim</name>
+    </author>
+    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;A key role that decision-makers play in organizations is to provide causal explanations for their decisions. We study how AI affects decisions and their explanations, using a field experiment across mutual fund analysts at a leading investment research firm. We randomly assigned analysts to receive predictions from a proprietary machine learning algorithm and observed their decisions and explanations over six months. We find a tradeoff between decisions and explanations: machine predictions can improve one while worsening the other, a pattern most pronounced for inexperienced analysts. We argue this arises from a form of task interdependence: performing one task can build the understanding needed to perform another, which AI assistance can disrupt. These findings suggest that AI may improve decisions without building the understanding behind them.</content>
+    <link href="https://doi.org/10.1287/orsc.2024.19428"/>
+    <category term="Organization Science"/>
     <published>2026-12-09T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2642,18 +2414,6 @@
     <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to maximize total firm value for a given amount of cash? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the setting include core-periphery networks.</content>
     <link href="https://doi.org/10.1093/restud/rdag120"/>
     <category term="Review of Economic Studies"/>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/orsc.2024.19428</id>
-    <title>Machine Predictions and Causal Explanations: Evidence from a Field Experiment</title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <author>
-      <name>Xi Kang, Hyunjin Kim</name>
-    </author>
-    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;A key role that decision-makers play in organizations is to provide causal explanations for their decisions. We study how AI affects decisions and their explanations, using a field experiment across mutual fund analysts at a leading investment research firm. We randomly assigned analysts to receive predictions from a proprietary machine learning algorithm and observed their decisions and explanations over six months. We find a tradeoff between decisions and explanations: machine predictions can improve one while worsening the other, a pattern most pronounced for inexperienced analysts. We argue this arises from a form of task interdependence: performing one task can build the understanding needed to perform another, which AI assistance can disrupt. These findings suggest that AI may improve decisions without building the understanding behind them.</content>
-    <link href="https://doi.org/10.1287/orsc.2024.19428"/>
-    <category term="Organization Science"/>
     <published>2026-12-09T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -2729,18 +2489,6 @@
     <published>2026-12-09T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1017/s0022109026103433</id>
-    <title>Measuring Local Climate Change Attention: Does It Affect Households and Firms?</title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <author>
-      <name>Leonard Kostovetsky, Lin Peng, Christopher Rauh, Muhammed Yönaç</name>
-    </author>
-    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;We develop a novel, high-frequency measure of local climate change attention based on a comprehensive data set covering over 5,000 U.S. newspapers across all major population centers. Heightened attention significantly increases household investment in green ETFs and purchases of flood insurance, prompts local firms to discuss climate risk more frequently, and improves firms’ environmental performance. Our measure captures substantial spatial and temporal variation associated with local demographics, social media, and environmental events, and it reflects variation from newspaper ownership and peer attention. By contrast, a widely used existing climate attention measure shows no significant relationship with these household and firm outcomes.</content>
-    <link href="https://doi.org/10.1017/s0022109026103433"/>
-    <category term="Journal of Financial and Quantitative Analysis"/>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1111/jofi.70103</id>
     <title>Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought</title>
     <updated>2026-12-09T00:00:00+00:00</updated>
@@ -2788,18 +2536,6 @@
     <content>&lt;b&gt;Journal of Consumer Psychology&lt;/b&gt; &lt;br&gt;Stories pervade consumer life, yet narrative persuasion research remains fragmented across models, mechanisms, and domains. We introduce the StoryScape framework, which synthesizes decades of scholarship to provide a comprehensive, consumer‐centered perspective on narrative persuasion, positioning consumer motives as key to the persuasion process. We identify four primary motives for narrative consumption (utilitarian, emotional, meaning‐making, and social) and demonstrate how these motives interact with story features (plot, character, message integration, style) and contextual moderators (internal and external environment) to shape how consumers co‐create the narrative experience, which in turn shapes persuasive outcomes. Through this integrative lens, the StoryScape resolves longstanding inconsistencies in the literature by showing that narrative effectiveness depends on the interplay between consumer motives, story design, and consumption context. The framework offers both theoretical integration and practical guidance, accommodating traditional and emerging narrative forms while providing a flexible platform for future inquiry across consumer psychology, marketing, and beyond.</content>
     <link href="https://doi.org/10.1002/jcpy.70053"/>
     <category term="Journal of Consumer Psychology"/>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1287/isre.2023.0431</id>
-    <title>Facade of Trust: The Impact of Adopting AI-Enhanced Profile Pictures on Trust</title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <author>
-      <name>Sijia Ma, Tao Lu, Chong (Alex) Wang, Xiaoquan (Michael) Zhang</name>
-    </author>
-    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;AI-powered beauty filters and virtual makeup are changing how people present themselves online, yet their influence on trust has received limited attention. A new experimental study finds an asymmetric pattern in how enhanced profile photos affect behavior. Individuals who used an enhanced photo showed lower trust toward others, sending smaller amounts in a trust game. In contrast, those on the receiving end with an enhanced photo displayed greater trustworthiness by returning larger portions. These effects canceled out when both parties used enhanced photos. Further analysis suggests that enhancing one’s own self-presentation increases perceived risk, which helps explain the reduction in trust. The study also documents gender differences, with female senders showing a larger decrease in trust and male receivers showing a larger increase in trustworthiness. As AI-driven image tools become common in social media and online platforms, this research highlights their behavioral consequences for trust, a key element in digital interactions and online marketplaces.AI-powered beauty filters and virtual makeup are changing online self-presentation, yet their influence on trust has received limited attention. A new experimental study finds that individuals using enhanced profile photos showed lower trust toward others, sending smaller amounts in a trust game, whereas receivers with enhanced photos displayed greater trustworthiness by returning larger portions. These effects canceled out when both parties used enhanced photos. Further analysis suggests that enhancing self-presentation increases perceived risk, which explains the reduction in trust. The study also documents gender differences, with female senders showing a larger decline in trust and male receivers a larger increase in trustworthiness. These findings carry implications for social platforms and online marketplaces where profile images serve as credibility signals. Platform operators may consider transparency measures, such as disclosing AI enhancements, to help users calibrate trust. For policymakers, the results highlight the need to examine how AI-driven identity tools reshape digital interactions where trust is central. For users, the findings offer a reminder that digital self-presentation tools can have unintended consequences, influencing not only how others perceive them but also how they perceive and engage with others.</content>
-    <link href="https://doi.org/10.1287/isre.2023.0431"/>
-    <category term="Information Systems Research"/>
     <published>2026-12-09T00:00:00+00:00</published>
   </entry>
 </feed>
