@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-16T13:42:24.973148+00:00</updated>
+  <updated>2026-12-17T03:58:05.552166+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -27,7 +27,7 @@
     <author>
       <name>Michael Gibilisco, Carlo M Horz</name>
     </author>
-    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We analyze a game-theoretic model of crime and crime reporting to study the quality of crime statistics. An offender potentially engages in illicit behavior; an enforcer chooses effort and how to report outcomes. Because of signaling concerns, the enforcer may misreport. We show that multiple equilibria can exist and characterize when crime is under- or overreported. Increasing the enforcer’s costs of data manipulation can backfire, increasing misreporting in crime statistics. When calculating treatment effects of parameter changes, the effect on reported statistics will not equal the effect on true statistics, and the true effect can be under- or overestimated.</content>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We analyse a game-theoretic model of crime and crime reporting to study the quality of crime statistics. An offender potentially engages in illicit behaviour; an enforcer chooses effort and how to report outcomes. Because of signaling concerns, the enforcer may misreport. We show that multiple equilibria can exist and characterize when crime is under- or overreported. Increasing the enforcer’s costs of data manipulation can backfire, increasing misreporting in crime statistics. When calculating treatment effects of parameter changes, the effect on reported statistics will not equal the effect on true statistics, and the true effect can be under- or overestimated.</content>
     <link href="https://doi.org/10.1093/restud/rdag130"/>
     <category term="Review of Economic Studies"/>
     <published>2026-11-26T00:00:00+00:00</published>
@@ -323,18 +323,6 @@
     <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.06457</id>
-    <title>Dynamic Contextual Pricing with Doubly Nonparametric Random Utility Models</title>
-    <updated>2026-11-30T00:00:00+00:00</updated>
-    <author>
-      <name>Elynn Chen, Xi Chen, Lan Gao, Jiayu Li</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets.This paper was accepted by Wolfram Wiesemann, data science.Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen).Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.06457"/>
-    <category term="Management Science"/>
-    <published>2026-11-30T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/mnsc.2025.05255</id>
     <title>Data-Innovation Complementarity and Firm Growth</title>
     <updated>2026-11-30T00:00:00+00:00</updated>
@@ -343,6 +331,18 @@
     </author>
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&amp;D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and largely avoid the postregulatory contraction in assets and market value observed among low-complementarity firms. Mechanism tests show that both groups increase attention to data security, but only high-complementarity firms redeploy security specialists and reuse data-security knowledge in nonsecurity patents. We show why organization matters in the data economy: data governance creates innovation and resilience when data-security expertise becomes reusable innovation capital.This paper has been accepted by Lin William Cong for the Special Issue on AI for Finance and Business Decisions.Funding: R. Mihet acknowledges generous financial support for this project from The Sandoz Family Foundation – Monique de Meuron Programme. Additional support was provided by the Swiss Finance Institute and the University of Lausanne for conference travel to present the research, and the University of Neuchâtel for open access publication costs.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05255 .</content>
     <link href="https://doi.org/10.1287/mnsc.2025.05255"/>
+    <category term="Management Science"/>
+    <published>2026-11-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.06457</id>
+    <title>Dynamic Contextual Pricing with Doubly Nonparametric Random Utility Models</title>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <author>
+      <name>Elynn Chen, Xi Chen, Lan Gao, Jiayu Li</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets.This paper was accepted by Wolfram Wiesemann, data science.Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen).Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.06457"/>
     <category term="Management Science"/>
     <published>2026-11-30T00:00:00+00:00</published>
   </entry>
@@ -563,18 +563,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/mnsc.2023.00163</id>
-    <title>The Value of Logistic Flexibility in E-commerce</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Bing Bai, Tat Y. Chan, Dennis J. Zhang, Fuqiang Zhang, Yujie Chen, Haoyuan Hu</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Shipping experience improvement has been an essential business strategy in e-commerce. Beyond investing directly in improving shipping speed, online retailers have recently expanded their focus on other shipping strategies, such as offering consumers the option to pick up orders at a local station. This paper uses the opening of hundreds of such pickup stations as a natural experiment to study the impact of these stations on consumers. We find that the introduction of pickup stations increased total sales by [Formula: see text]. In contrast with past literature, we show that shipping time reduction is not the driving factor in the impact of pickup stations. Yet, the logistic flexibility introduced by pickup stations explains the sales impact. To explicitly examine how logistic flexibility affects consumers’ decisions on purchases, we develop and estimate a structural model of consumer choice. In our model, consumers value two types of logistics flexibility—the flexibility to pick up their items at their preferred times, referred to as the value of preferred time flexibility, and the flexibility to delay pickup decisions to the last moment, referred to as the value of last-minute choice flexibility. We show that the value of preferred time flexibility accounts for [Formula: see text] of the impact on sales, whereas the value of last-minute choice flexibility accounts for the remaining [Formula: see text]. Using our estimated model, we develop a counterfactual strategy in building pickup stations that could achieve the sales lift with [Formula: see text]–[Formula: see text] fewer stations. Last but not least, using our estimated time flexibility, we also develop a novel shipping strategy without pickup stations that could improve sales by [Formula: see text]. Our estimates suggest that our counterfactual logistic strategies could increase consumer welfare by [Formula: see text]–[Formula: see text].This paper was accepted by Elena Katok, operations management.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00163 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2023.00163"/>
-    <category term="Management Science"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/mnsc.2024.04324</id>
     <title>Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -583,6 +571,18 @@
     </author>
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;As ride-sharing becomes an integral part of ride-hailing platforms, understanding its operational and economic implications is crucial. Although shared rides can improve system efficiency and reduce congestion, they also introduce trade-offs, such as longer wait times and rider discomfort. In this paper, we develop a game-theoretic queueing model to examine how a platform operating with one of three objectives, i.e., volume, revenue, or social welfare maximization, sets prices for solo and shared rides, while self-interested riders decide whether to request a ride and, if so, whether to share. Our analysis uncovers a counterintuitive pricing pattern in stark contrast to the standard pricing theory: a platform that aims to maximize volume or social welfare may charge higher prices for both solo and shared rides than when it pursues revenue maximization. Because ride-sharing expands service capacity and improves society-wide service access (particularly for riders not so sensitive to the discomfort of sharing), a volume-maximizing platform and a social planner tend to induce more ride-sharing than a revenue-centric platform. Increased ride-sharing, in turn, further relieves platform congestion, decreases riders’ average wait times, and boosts their willingness to pay for both shared and solo services. That said, a platform may shut down shared services in small markets with low arrival rates of riders, as the extended rider-pairing process can make the entire system less efficient than one with only solo services. Finally, although ride-sharing always (weakly) enhances a specific targeted performance metric desired by the platform, its effect on rider welfare is more nuanced. Under volume or revenue maximization, ride-sharing expands service access and benefits riders overall. However, under social welfare maximization, it may reduce total rider surplus, as the platform restricts service access to prevent excessive discomfort borne by sharing riders from outweighing the overall gains in the platform’s operational efficiency. We calibrate the model and illustrate our insights using the Chicago ride-hailing data.This paper was accepted by Karan Girotra, operations management.Funding: This research was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04324 .</content>
     <link href="https://doi.org/10.1287/mnsc.2024.04324"/>
+    <category term="Management Science"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2023.00163</id>
+    <title>The Value of Logistic Flexibility in E-commerce</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Bing Bai, Tat Y. Chan, Dennis J. Zhang, Fuqiang Zhang, Yujie Chen, Haoyuan Hu</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Shipping experience improvement has been an essential business strategy in e-commerce. Beyond investing directly in improving shipping speed, online retailers have recently expanded their focus on other shipping strategies, such as offering consumers the option to pick up orders at a local station. This paper uses the opening of hundreds of such pickup stations as a natural experiment to study the impact of these stations on consumers. We find that the introduction of pickup stations increased total sales by [Formula: see text]. In contrast with past literature, we show that shipping time reduction is not the driving factor in the impact of pickup stations. Yet, the logistic flexibility introduced by pickup stations explains the sales impact. To explicitly examine how logistic flexibility affects consumers’ decisions on purchases, we develop and estimate a structural model of consumer choice. In our model, consumers value two types of logistics flexibility—the flexibility to pick up their items at their preferred times, referred to as the value of preferred time flexibility, and the flexibility to delay pickup decisions to the last moment, referred to as the value of last-minute choice flexibility. We show that the value of preferred time flexibility accounts for [Formula: see text] of the impact on sales, whereas the value of last-minute choice flexibility accounts for the remaining [Formula: see text]. Using our estimated model, we develop a counterfactual strategy in building pickup stations that could achieve the sales lift with [Formula: see text]–[Formula: see text] fewer stations. Last but not least, using our estimated time flexibility, we also develop a novel shipping strategy without pickup stations that could improve sales by [Formula: see text]. Our estimates suggest that our counterfactual logistic strategies could increase consumer welfare by [Formula: see text]–[Formula: see text].This paper was accepted by Elena Katok, operations management.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00163 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2023.00163"/>
     <category term="Management Science"/>
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
@@ -695,18 +695,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.05665</id>
-    <title>Revenue Management Under a Price Alert Mechanism</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Bo Jiang, Zizhuo Wang, Nanxi Zhang</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Many online platforms adopt a price alert mechanism to facilitate customers tracking price changes. This mechanism allows customers to register their valuation with the system if they find the price higher than their valuation. Once the price drops below the customers’ registered price, a message is sent to notify customers. This paper formulates the interaction between the seller and customers as a Markov decision process. We assume customers are patient and are willing to wait for K additional periods for the price to drop if the current price is high. We first analyze the model in which [Formula: see text] and find that the seller’s optimal policy has three properties: (i) the threshold property by which the seller uses a threshold to decide whether to accept or reject a registered price, (ii) the price-at-register property by which the seller sets the price at the customer’s registered level if the registered price exceeds the threshold, and (iii) the cyclic decreasing property by which the price trajectory under the optimal policy has a stochastic cyclic decreasing structure. Modified versions of these properties still hold for the general model in which K is large or when the waiting time is heterogeneous among customers. On the policy computation side, we propose a heuristic pricing policy based on the price-at-register property. Numerical results show that the policy achieves near-optimal performance on all cases tested. We also observe that the impact of the value of K on the optimal revenue is almost negligible in many cases, and this ensures that the policies derived under our model are robust to the misspecification of K. This policy can also be adapted to the model in which customer patience is different and achieves near-optimal performance. Lastly, we show the impact of the price alert mechanism on seller’s revenue, customer surplus, and social welfare.This paper was accepted by Omar Besbes, revenue management and market analytics.Funding: B. Jiang’s research is partially supported by the National Natural Science Foundation of China (NSFC) [Grants 72394364, 72171141, 72394363, and 72442013]. Z. Wang’s research is partially supported by the National Natural Science Foundation of China (NSFC) [Grants 72394361 and 72425013], the Guangdong Provincial Key Laboratory of Mathematical Foundations for Artificial Intelligence [2023B1212010001], and the 1+1+1 CUHK-CUHK(SZ)-GDSTC Joint Collaboration Fund [2025A0505000079].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05665 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.05665"/>
-    <category term="Management Science"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/mnsc.2024.06956</id>
     <title>Strategic Disinformation Generation and Detection</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -715,6 +703,18 @@
     </author>
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Disinformation detection is becoming increasingly important and relevant because it is easier than ever to create and disseminate disinformation. How does detection ability affect the incentive to generate disinformation? Given the practical constraints of classification technology, how should a detector be designed? To answer these questions, this paper studies the problem where a sender strategically communicates his type to a receiver, and a lie detector generates a noisy signal on the truthfulness of the sender’s message. The receiver then infers the sender’s type both through the message from the sender and through the signal from the detector. We find a nonmonotonic relationship between the probability that the low-type sender is lying and the accuracy of detection. More accurate detection increases the probability of lying when the true-positive rate is low, because of a persuasive effect. By contrast, more accurate detection decreases the probability of lying when the true-positive rate is high, because of a dissuasive effect. We also characterize the optimal detector design. The designer always chooses the lowest feasible false-positive rate for any true-positive rate. The possibility of false-positive alarms implies that the designer chooses an intermediate true-positive rate rather than the highest true-positive rate.This paper was accepted by Dmitri Kuksov, marketing.Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.06956 .</content>
     <link href="https://doi.org/10.1287/mnsc.2024.06956"/>
+    <category term="Management Science"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.05665</id>
+    <title>Revenue Management Under a Price Alert Mechanism</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Bo Jiang, Zizhuo Wang, Nanxi Zhang</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Many online platforms adopt a price alert mechanism to facilitate customers tracking price changes. This mechanism allows customers to register their valuation with the system if they find the price higher than their valuation. Once the price drops below the customers’ registered price, a message is sent to notify customers. This paper formulates the interaction between the seller and customers as a Markov decision process. We assume customers are patient and are willing to wait for K additional periods for the price to drop if the current price is high. We first analyze the model in which [Formula: see text] and find that the seller’s optimal policy has three properties: (i) the threshold property by which the seller uses a threshold to decide whether to accept or reject a registered price, (ii) the price-at-register property by which the seller sets the price at the customer’s registered level if the registered price exceeds the threshold, and (iii) the cyclic decreasing property by which the price trajectory under the optimal policy has a stochastic cyclic decreasing structure. Modified versions of these properties still hold for the general model in which K is large or when the waiting time is heterogeneous among customers. On the policy computation side, we propose a heuristic pricing policy based on the price-at-register property. Numerical results show that the policy achieves near-optimal performance on all cases tested. We also observe that the impact of the value of K on the optimal revenue is almost negligible in many cases, and this ensures that the policies derived under our model are robust to the misspecification of K. This policy can also be adapted to the model in which customer patience is different and achieves near-optimal performance. Lastly, we show the impact of the price alert mechanism on seller’s revenue, customer surplus, and social welfare.This paper was accepted by Omar Besbes, revenue management and market analytics.Funding: B. Jiang’s research is partially supported by the National Natural Science Foundation of China (NSFC) [Grants 72394364, 72171141, 72394363, and 72442013]. Z. Wang’s research is partially supported by the National Natural Science Foundation of China (NSFC) [Grants 72394361 and 72425013], the Guangdong Provincial Key Laboratory of Mathematical Foundations for Artificial Intelligence [2023B1212010001], and the 1+1+1 CUHK-CUHK(SZ)-GDSTC Joint Collaboration Fund [2025A0505000079].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05665 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.05665"/>
     <category term="Management Science"/>
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
@@ -1055,18 +1055,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.25300/misq/2026/18998</id>
-    <title>Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Carolina Alves de Lima Salge, Weifeng Li, Aaron Schecter, Elena Karahanna</name>
-    </author>
-    <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.</content>
-    <link href="https://doi.org/10.25300/misq/2026/18998"/>
-    <category term="MIS Quarterly"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.25300/misq/2025/18900</id>
     <title>Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -1075,6 +1063,18 @@
     </author>
     <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.</content>
     <link href="https://doi.org/10.25300/misq/2025/18900"/>
+    <category term="MIS Quarterly"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.25300/misq/2026/18998</id>
+    <title>Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Carolina Alves de Lima Salge, Weifeng Li, Aaron Schecter, Elena Karahanna</name>
+    </author>
+    <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.</content>
+    <link href="https://doi.org/10.25300/misq/2026/18998"/>
     <category term="MIS Quarterly"/>
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
@@ -1851,6 +1851,30 @@
     <published>2026-12-16T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1093/restud/rdag141</id>
+    <title>Learning from Viral Information</title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>Krishna Dasaratha, Kevin He</name>
+    </author>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;Motivated by social media, we study an equilibrium model of agents interacting with and learning from each other’s signals. Rational agents arrive sequentially, observe a signal (corresponding to a news story) and a sample of predecessors’ signals (corresponding to a news feed), and decide which of these signals to endorse. The observed sample is jointly determined by predecessors’ endorsement behavior and a sampling rule (capturing a platform algorithm). We focus on how often the sampling rule selects more viral (i.e., widely endorsed) signals. Showing agents viral signals can increase information aggregation, but it can also generate steady states where most endorsed signals are wrong. These misleading steady states self-perpetuate, as agents who observe wrong signals develop wrong beliefs, and thus rationally continue to endorse them. We highlight several consequences of our results for social-media platforms.</content>
+    <link href="https://doi.org/10.1093/restud/rdag141"/>
+    <category term="Review of Economic Studies"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/orsc.2023.18274</id>
+    <title>Influence Without Authority: Bottom-Up Normalization of Organizational Corruption</title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>Patricia Hein, Shaz Ansari</name>
+    </author>
+    <content>&lt;b&gt;Organization Science&lt;/b&gt; &lt;br&gt;Research on organizational corruption has largely portrayed normalization as a top-down, management-driven process. We know less about how employees with limited formal authority can escalate wrongdoing beyond isolated acts and drive its normalization. Drawing on a qualitative study of a German recruitment firm’s practices during the COVID-19 pandemic, we develop a three-phase model of bottom-up normalization of organizational wrongdoing. Less powerful actors first engage in tolerated rule-bending to demonstrate competence and indispensability and build influence through informal networks. When disruption threatens this influence and legitimate alternatives are unavailable, they may escalate to more serious wrongdoing to safeguard their standing by framing new opportunities as extensions of familiar rule-bending. Normalization then depends on their ability to sustain a cohesive coalition, secure support from actors with formal authority, and contain resistance. We make three contributions. First, we advance a relational view of corruption by showing how central positions in informal networks enable actors lacking formal authority to mobilize support across hierarchical levels and normalize wrongdoing. Second, we show how organizational corruption can become a means of building and preserving social influence, fostering a sense of accomplishment rather than guilt or shame. Third, we identify a disruption-driven pathway to normalization in which threats to less powerful actors’ social influence precipitate abrupt escalation from tolerated rule-bending to more serious wrongdoing.</content>
+    <link href="https://doi.org/10.1287/orsc.2023.18274"/>
+    <category term="Organization Science"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1287/opre.2023.0341</id>
     <title>Optimal Control of Multiclass Fluid Queueing Networks: A Machine Learning Approach</title>
     <updated>2026-12-16T00:00:00+00:00</updated>
@@ -1884,6 +1908,54 @@
     <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;When customers have heterogeneous private valuations, the price a firm charges divides the resulting social welfare between the firm’s profit and consumer surplus. We study a pricing scheme incorporating corporate social responsibility (CSR) that extends the \(\alpha\)-fairness framework through two parameters: inequality aversion, \(\alpha\), which captures how strongly the firm prefers an even split of social welfare between itself and consumers, and the weight on consumer surplus, \(\theta\), which reflects how much profit it is willing to give up for consumers. We characterize optimal CSR pricing and show that, for a given \(\theta\), a greater \(\alpha\) moves the price to narrow the gap between profit and consumer surplus, weakly raising the price when \(\theta\) is high enough that profit is below consumer surplus and weakly lowering it otherwise. Moreover, a little CSR goes a long way: each unit of profit the firm sacrifices generates at least one unit of additional consumer surplus. We derive tight distribution-free lower and upper bounds on profit, consumer-surplus, and social-welfare ratios over admissible valuation distributions with increasing failure rates, which let a firm assess a CSR scheme’s profit loss and welfare gains when the distribution is unknown. Although the performance ratios vary monotonically with inequality aversion for a given valuation distribution, their worst-case guarantees can peak at intermediate values, so moderate inequality aversion may be the most robust choice for some consumer-surplus weights and performance metrics. We extend the analysis to oligopoly pricing under multinomial logit and linear demand. Competition reinforces the consumer benefit of CSR: increasing one firm’s weight on consumer surplus weakly drives down all equilibrium prices, and whenever the marginal loss-for-surplus ratio is well defined, the resulting consumer-surplus gain strictly exceeds the adopting firm’s profit loss at the margin. Thus, a single firm can lower prices across the market without waiting for others to adopt CSR, gaining demand and reducing its rivals’ profits while benefiting their customers.</content>
     <link href="https://doi.org/10.1287/opre.2024.1103"/>
     <category term="Operations Research"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2025.00523</id>
+    <title>How Do Group Size and Group Relative Performance Information Affect Honesty in Managerial Reporting?</title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>Lori Shefchik Bhaskar, Timothy R. Mallon, Geoffrey B. Sprinkle, Dan Way</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;The revelation of private information is an important agency friction in firms, and prior research finds that managers’ honesty is greater when they are grouped for reporting and profit-sharing purposes. Using a laboratory experiment, we examine how two important group-level control choices, group size and group relative performance information (RPI), influence managerial honesty. We find that honesty is significantly lower in larger groups than in smaller groups and that the effect of RPI on honesty depends on group size. Whereas RPI mitigates decreases in honesty over time in smaller groups, RPI exacerbates decreases in honesty over time in larger groups. Process-level analyses provide evidence consistent with our theory that social norms for honesty weaken and self-interested norms strengthen as group size increases and as RPI signals the relatively dishonest reporting of others. Our study contributes to the managerial accounting literature by highlighting the joint effects on honesty of group size and group RPI, demonstrating how the relative costs and benefits of forming smaller or larger groups for reporting purposes are influenced in important ways by the presence of group RPI.This paper was accepted by Ranjani Krishnan, accounting.Funding: G. Sprinkle and L. Shefchik Bhaskar appreciate the generous financial support of the Indiana University Kelley School of Business Stan Pressler Faculty Fellowship and Weimer Faculty Fellowship.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00523 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2025.00523"/>
+    <category term="Management Science"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.07861</id>
+    <title>Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance</title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>Hossein Nikpayam, Mirko Kremer, Francis de Véricourt</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirical support for its key behavioral mechanisms and predictions. We find that DMs are able to reap (some) benefits from their private knowledge in the absence of organizational context, but when decisions are judged by a manager, they often fail to override an algorithm when they have more precise evidence to the contrary (i.e., they lower performance in the very informational state that in many settings, provides the most compelling reason for keeping the human in the loop in the first place).This paper was accepted by Elena Katok, operations management.Funding: This work was supported by the Deutsche Forschungsgemeinschaft [Grant 494799258].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07861 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.07861"/>
+    <category term="Management Science"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2025.00285</id>
+    <title>FX Hedging, Currency Choice, and Dollar Dominance</title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>Martina Fraschini, Thibaut Piquard, Tammaro Terracciano</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Exporters pricing their goods in a foreign currency are exposed to foreign exchange (FX) risk, but they can hedge it by underwriting FX derivative contracts. This paper provides firm-level evidence on how the cost of FX hedging affects exporters’ currency choice. We formalize this channel in a model in which a firm jointly chooses its invoicing currency and its optimal hedging ratio, predicting that cheaper hedging makes foreign currency pricing more attractive. Consistent with our model, we empirically find that hedging firms price their exports more in foreign currency (especially in U.S. dollars) when hedging costs are lower. We exploit an unexpected increase in the cost of hedging and find that it leads hedging firms to reduce both dollar and foreign local currency pricing with larger effects for smaller firms. Finally, we show that hedging is associated with stickier export prices. Our findings indicate that cheaper FX derivatives markets nurture dollar dominance and weaken the link between prices and exchange rate movements.This paper was accepted by Lukas Schmid, finance.Funding: This work was supported by the Swiss National Science Foundation [Grant 197775].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00285 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2025.00285"/>
+    <category term="Management Science"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/isre.2022.0466</id>
+    <title>Decision Considerations Influencing Information Systems Modularity: A Multimethod Study of LEGO</title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>Stefan Henningsson, Ben Eaton, Lorenz Törmer, Suprateek Sarker</name>
+    </author>
+    <content>&lt;b&gt;Information Systems Research&lt;/b&gt; &lt;br&gt;Microservices and open application programming interfaces make it practical to build information technology application landscapes that are highly decomposable into small modular units, enabling flexible and evolvable applications. Flexible architecture that was once expensive is now as cost effective and sometimes more so than less flexible alternatives. Nevertheless, many firms still hesitate to adopt microservice-based architecture. To understand why, we studied the LEGO Group, a company taking a deliberately measured approach to decomposing its application landscape. We found that making choices among competing concerns influenced LEGO’s approach to decomposition. Architectural choices were made on an application-by-application basis, balancing business needs against what LEGO could deliver internally and what could be sourced from the market. Sacrificing full flexibility was often preferable because encapsulating applications in larger chunks allowed LEGO to create fully autonomous teams as well as to outsource responsibility for future innovation when appropriate. Architecting has thus shifted from an ongoing pursuit of ever more decomposition to judgements about appropriate degrees of decomposition for different parts of the landscape. For managers, the question is about determining control and responsibility through architecture.</content>
+    <link href="https://doi.org/10.1287/isre.2022.0466"/>
+    <category term="Information Systems Research"/>
     <published>2026-12-16T00:00:00+00:00</published>
   </entry>
   <entry>
