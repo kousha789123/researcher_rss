@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-19T13:42:00.834479+00:00</updated>
+  <updated>2026-12-19T16:22:44.020874+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -345,18 +345,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/mnsc.2024.04324</id>
-    <title>Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Ming Hu, Jianfu Wang, Hengda Wen, Zhoupeng (Jack) Zhang</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;As ride-sharing becomes an integral part of ride-hailing platforms, understanding its operational and economic implications is crucial. Although shared rides can improve system efficiency and reduce congestion, they also introduce trade-offs, such as longer wait times and rider discomfort. In this paper, we develop a game-theoretic queueing model to examine how a platform operating with one of three objectives, i.e., volume, revenue, or social welfare maximization, sets prices for solo and shared rides, while self-interested riders decide whether to request a ride and, if so, whether to share. Our analysis uncovers a counterintuitive pricing pattern in stark contrast to the standard pricing theory: a platform that aims to maximize volume or social welfare may charge higher prices for both solo and shared rides than when it pursues revenue maximization. Because ride-sharing expands service capacity and improves society-wide service access (particularly for riders not so sensitive to the discomfort of sharing), a volume-maximizing platform and a social planner tend to induce more ride-sharing than a revenue-centric platform. Increased ride-sharing, in turn, further relieves platform congestion, decreases riders’ average wait times, and boosts their willingness to pay for both shared and solo services. That said, a platform may shut down shared services in small markets with low arrival rates of riders, as the extended rider-pairing process can make the entire system less efficient than one with only solo services. Finally, although ride-sharing always (weakly) enhances a specific targeted performance metric desired by the platform, its effect on rider welfare is more nuanced. Under volume or revenue maximization, ride-sharing expands service access and benefits riders overall. However, under social welfare maximization, it may reduce total rider surplus, as the platform restricts service access to prevent excessive discomfort borne by sharing riders from outweighing the overall gains in the platform’s operational efficiency. We calibrate the model and illustrate our insights using the Chicago ride-hailing data.This paper was accepted by Karan Girotra, operations management.Funding: This research was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04324 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2024.04324"/>
-    <category term="Management Science"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/mnsc.2023.00163</id>
     <title>The Value of Logistic Flexibility in E-commerce</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -365,6 +353,18 @@
     </author>
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Shipping experience improvement has been an essential business strategy in e-commerce. Beyond investing directly in improving shipping speed, online retailers have recently expanded their focus on other shipping strategies, such as offering consumers the option to pick up orders at a local station. This paper uses the opening of hundreds of such pickup stations as a natural experiment to study the impact of these stations on consumers. We find that the introduction of pickup stations increased total sales by [Formula: see text]. In contrast with past literature, we show that shipping time reduction is not the driving factor in the impact of pickup stations. Yet, the logistic flexibility introduced by pickup stations explains the sales impact. To explicitly examine how logistic flexibility affects consumers’ decisions on purchases, we develop and estimate a structural model of consumer choice. In our model, consumers value two types of logistics flexibility—the flexibility to pick up their items at their preferred times, referred to as the value of preferred time flexibility, and the flexibility to delay pickup decisions to the last moment, referred to as the value of last-minute choice flexibility. We show that the value of preferred time flexibility accounts for [Formula: see text] of the impact on sales, whereas the value of last-minute choice flexibility accounts for the remaining [Formula: see text]. Using our estimated model, we develop a counterfactual strategy in building pickup stations that could achieve the sales lift with [Formula: see text]–[Formula: see text] fewer stations. Last but not least, using our estimated time flexibility, we also develop a novel shipping strategy without pickup stations that could improve sales by [Formula: see text]. Our estimates suggest that our counterfactual logistic strategies could increase consumer welfare by [Formula: see text]–[Formula: see text].This paper was accepted by Elena Katok, operations management.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00163 .</content>
     <link href="https://doi.org/10.1287/mnsc.2023.00163"/>
+    <category term="Management Science"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.04324</id>
+    <title>Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Ming Hu, Jianfu Wang, Hengda Wen, Zhoupeng (Jack) Zhang</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;As ride-sharing becomes an integral part of ride-hailing platforms, understanding its operational and economic implications is crucial. Although shared rides can improve system efficiency and reduce congestion, they also introduce trade-offs, such as longer wait times and rider discomfort. In this paper, we develop a game-theoretic queueing model to examine how a platform operating with one of three objectives, i.e., volume, revenue, or social welfare maximization, sets prices for solo and shared rides, while self-interested riders decide whether to request a ride and, if so, whether to share. Our analysis uncovers a counterintuitive pricing pattern in stark contrast to the standard pricing theory: a platform that aims to maximize volume or social welfare may charge higher prices for both solo and shared rides than when it pursues revenue maximization. Because ride-sharing expands service capacity and improves society-wide service access (particularly for riders not so sensitive to the discomfort of sharing), a volume-maximizing platform and a social planner tend to induce more ride-sharing than a revenue-centric platform. Increased ride-sharing, in turn, further relieves platform congestion, decreases riders’ average wait times, and boosts their willingness to pay for both shared and solo services. That said, a platform may shut down shared services in small markets with low arrival rates of riders, as the extended rider-pairing process can make the entire system less efficient than one with only solo services. Finally, although ride-sharing always (weakly) enhances a specific targeted performance metric desired by the platform, its effect on rider welfare is more nuanced. Under volume or revenue maximization, ride-sharing expands service access and benefits riders overall. However, under social welfare maximization, it may reduce total rider surplus, as the platform restricts service access to prevent excessive discomfort borne by sharing riders from outweighing the overall gains in the platform’s operational efficiency. We calibrate the model and illustrate our insights using the Chicago ride-hailing data.This paper was accepted by Karan Girotra, operations management.Funding: This research was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04324 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.04324"/>
     <category term="Management Science"/>
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
@@ -837,18 +837,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.25300/misq/2025/18900</id>
-    <title>Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Heng Xu, Nan Zhang, Mo Wang</name>
-    </author>
-    <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.</content>
-    <link href="https://doi.org/10.25300/misq/2025/18900"/>
-    <category term="MIS Quarterly"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.25300/misq/2026/18998</id>
     <title>Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -857,6 +845,18 @@
     </author>
     <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.</content>
     <link href="https://doi.org/10.25300/misq/2026/18998"/>
+    <category term="MIS Quarterly"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.25300/misq/2025/18900</id>
+    <title>Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Heng Xu, Nan Zhang, Mo Wang</name>
+    </author>
+    <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.</content>
+    <link href="https://doi.org/10.25300/misq/2025/18900"/>
     <category term="MIS Quarterly"/>
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
