@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-21T13:43:19.505082+00:00</updated>
+  <updated>2026-12-21T16:34:24.638046+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -643,18 +643,6 @@
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.25300/misq/2026/18998</id>
-    <title>Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots</title>
-    <updated>2026-12-01T00:00:00+00:00</updated>
-    <author>
-      <name>Carolina Alves de Lima Salge, Weifeng Li, Aaron Schecter, Elena Karahanna</name>
-    </author>
-    <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.</content>
-    <link href="https://doi.org/10.25300/misq/2026/18998"/>
-    <category term="MIS Quarterly"/>
-    <published>2026-12-01T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.25300/misq/2025/18900</id>
     <title>Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building</title>
     <updated>2026-12-01T00:00:00+00:00</updated>
@@ -663,6 +651,18 @@
     </author>
     <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.</content>
     <link href="https://doi.org/10.25300/misq/2025/18900"/>
+    <category term="MIS Quarterly"/>
+    <published>2026-12-01T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.25300/misq/2026/18998</id>
+    <title>Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots</title>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <author>
+      <name>Carolina Alves de Lima Salge, Weifeng Li, Aaron Schecter, Elena Karahanna</name>
+    </author>
+    <content>&lt;b&gt;MIS Quarterly&lt;/b&gt; &lt;br&gt;Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.</content>
+    <link href="https://doi.org/10.25300/misq/2026/18998"/>
     <category term="MIS Quarterly"/>
     <published>2026-12-01T00:00:00+00:00</published>
   </entry>
@@ -1921,6 +1921,18 @@
     <link href="https://doi.org/10.1111/joms.70200"/>
     <category term="Journal of Management Studies"/>
     <published>2026-12-20T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1093/rfs/hhag111</id>
+    <title>Lending by Servicing: Monetary Policy Transmission through Shadow Banks</title>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <author>
+      <name>Isha Agarwal, Malin Hu, Raluca A Roman, Keling Zheng</name>
+    </author>
+    <content>&lt;b&gt;The Review of Financial Studies&lt;/b&gt; &lt;br&gt;We propose a new conceptual framework for monetary policy transmission through shadow banks that highlights the role of mortgage servicing. Mortgage servicing acts as a natural hedge against interest rate shocks: higher rates reduce prepayments, increasing the collateral value of servicing assets and servicing cash flow. Shadow banks with greater servicing exposure can therefore obtain more funding and sustain lending following monetary tightening. This channel is weaker for traditional banks due to their reliance on deposit funding and the capital charge on servicing assets. Our estimates suggest that the servicing channel has dampened monetary policy transmission to aggregate mortgage lending. (JEL E52, G21, G23)</content>
+    <link href="https://doi.org/10.1093/rfs/hhag111"/>
+    <category term="The Review of Financial Studies"/>
+    <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.1002/smj.70145</id>
