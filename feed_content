@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-22T13:46:43.941773+00:00</updated>
+  <updated>2026-12-23T01:03:52.637084+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -186,6 +186,18 @@
     <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;We study the problem of fairly allocating $m$ indivisible items among $n$ agents. Envy-free allocations, wherein each agent prefers her bundle to the bundle of every other agent, need not exist in the worst case. However, when agents have additive preferences and each agent’s value for each item is drawn independently from a distribution, envy-free allocations exist with high probability when $m \in \Omega( n \log n / \log \log n )$. In this paper, we study the existence of envy-free allocations under stochastic valuations far beyond the additive setting. We introduce a new stochastic model where each agent’s valuation is sampled by first fixing a worst-case function, and then drawing a uniformly random renaming of the items, independently for each agent; this generalizes various known models. We prove that this random renaming is sufficient to ensure that envy-free allocations exist with high probability in very general settings. For entirely arbitrary valuations and two agents, we prove that envy-free allocations exist with high probability. When valuations are non-negative and “order-consistent,” a class that generalizes additive, budget-additive, unit-demand, and single-minded agents, we show SD-envy-free allocations exist for $m \in \omega(n^2)$ when $n$ divides $m$, and SD-EFX allocations exist for all $m \in \omega(n^2)$.</content>
     <link href="https://doi.org/10.1287/opre.2025.1759"/>
     <category term="Operations Research"/>
+    <published>2026-12-11T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1017/s0022109026103445</id>
+    <title>Power Tussle: Hedge Fund Activists and Short Sellers</title>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <author>
+      <name>Tao Li, Pedro A. C. Saffi, Daheng Yang</name>
+    </author>
+    <content>&lt;b&gt;Journal of Financial and Quantitative Analysis&lt;/b&gt; &lt;br&gt;We study interactions between activist hedge funds and large short sellers using European data on activist campaigns and mandatory disclosures of large short positions. Large short sellers are associated with a 21% higher likelihood of activist targeting, higher campaign success, and profitability. Using the EU’s 2012 harmonization of short-position disclosure rules as an exogenous shock, we find causal evidence that the regulatory change affected activist targeting. Our evidence is consistent with an information channel: only hedge fund short sellers predict targeting, and the effects are amplified by information aggregation and disclosure novelty. Evidence on bargaining and cost channels is weaker.</content>
+    <link href="https://doi.org/10.1017/s0022109026103445"/>
+    <category term="Journal of Financial and Quantitative Analysis"/>
     <published>2026-12-11T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1095,6 +1107,18 @@
     <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1093/restud/rdag143</id>
+    <title>Precautionary Mismatch</title>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <author>
+      <name>Jincheng (Eric) Huang, Xincheng Qiu</name>
+    </author>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We document that poorer workers are more mismatched with their jobs. We develop a model with two-sided heterogeneity, search frictions, and incomplete markets, in which precautionary motives lead poor workers to exit unemployment faster by accepting a wider range of jobs—precautionary mismatch. Calibrating the model to the US economy, we find that mismatch lowers aggregate labor productivity by about 3%, of which precautionary mismatch accounts for roughly one-fifth.</content>
+    <link href="https://doi.org/10.1093/restud/rdag143"/>
+    <category term="Review of Economic Studies"/>
+    <published>2026-12-22T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1177/10422587261513043</id>
     <title>The Legacy of Informality in Firm Growth</title>
     <updated>2026-12-22T00:00:00+00:00</updated>
@@ -1144,12 +1168,12 @@
   </entry>
   <entry>
     <id>https://doi.org/10.1177/10591478261516195</id>
-    <title>EXPRESS: How Operational Updates Shape Emotional and Behavioral Responses during Disasters</title>
+    <title>How operational updates shape emotional and behavioral responses during disasters</title>
     <updated>2026-12-03T00:00:00+00:00</updated>
     <author>
-      <name>Sebastián Villa, Patricia L. Moravec, Eunae Yoo, Lu (Lucy) Yan, Alfonso J. Pedraza-Martinez</name>
+      <name>Sebastián Villa, Patricia L Moravec, Eunae Yoo, Lu (Lucy) Yan, Alfonso J Pedraza-Martinez</name>
     </author>
-    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Effective communication during disaster response is critical to saving lives. To keep the public informed during disasters, relief organizations are required to release frequent operational updates that communicate the magnitude of the events they are responding to and the scale of the resources they are deploying, such as crew size. Despite widespread use of social media by relief organizations to share operational updates, little is known about how these updates affect public emotions and compliance with official directives, such as those related to evacuations. Using a multi-method approach that combines an empirical analysis of wildfire response data and online experiments, we investigate how operational updates affect fear, an emotion typically experienced during disasters, and how fear influences behavioral intentions. Our findings reveal that releasing operational updates on social media and being transparent about human resources deployed are positively associated with public expressions of fear. This increase in fear then drives people's intention to heed official directives both in lower-urgency instances (e.g., an evacuation warning) and in higher-urgency instances (e.g., an evacuation order). Finally, we show that including information about crew experience, which speaks to responders' capacity to manage the disaster effectively, significantly reduces fear with no detectable change in behavioral compliance. These results provide an actionable, almost zero-cost strategy for relief organizations to enhance public trust and engagement during disaster responses. We advance the disaster management literature by highlighting the behavioral impacts of public emotions and contribute to operational transparency literature by identifying effective communication strategies during emergencies.</content>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;Effective communication during disaster response is critical to saving lives. To keep the public informed during disasters, relief organizations are required to release frequent operational updates that communicate the magnitude of the events they are responding to and the scale of the resources they are deploying, such as crew size. Despite widespread use of social media by relief organizations to share operational updates, little is known about how these updates affect public emotions and compliance with official directives, such as those related to evacuations. Using a multi-method approach that combines an empirical analysis of wildfire response data and online experiments, we investigate how operational updates affect fear, an emotion typically experienced during disasters, and how fear influences behavioral intentions. Our findings reveal that releasing operational updates on social media and being transparent about human resources deployed are positively associated with public expressions of fear. This increase in fear then drives people’s intention to heed official directives both in lower-urgency instances (e.g., an evacuation warning) and in higher-urgency instances (e.g., an evacuation order). Finally, we show that including information about crew experience, which speaks to responders’ capacity to manage the disaster effectively, significantly reduces fear with no detectable change in behavioral compliance. These results provide an actionable, almost zero-cost strategy for relief organizations to enhance public trust and engagement during disaster responses. We advance the disaster management literature by highlighting the behavioral impacts of public emotions and contribute to operational transparency literature by identifying effective communication strategies during emergencies.</content>
     <link href="https://doi.org/10.1177/10591478261516195"/>
     <category term="Production and Operations Management"/>
     <published>2026-12-03T00:00:00+00:00</published>
@@ -1367,7 +1391,7 @@
     <author>
       <name>Christian Bayer, Moritz Kuhn</name>
     </author>
-    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.</content>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer–employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.</content>
     <link href="https://doi.org/10.1093/restud/rdag134"/>
     <category term="Review of Economic Studies"/>
     <published>2026-12-07T00:00:00+00:00</published>
