@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-26T04:22:33.775200+00:00</updated>
+  <updated>2026-12-26T19:08:18.828083+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -1241,6 +1241,42 @@
     <published>2026-12-24T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://doi.org/10.1177/10591478261522672</id>
+    <title>EXPRESS: The Price of Time: Booking Decisions and Customer Perceptions under Dynamic Pricing in On-Demand Services</title>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <author>
+      <name>Nil Karacaoglu</name>
+    </author>
+    <content>&lt;b&gt;Production and Operations Management&lt;/b&gt; &lt;br&gt;On-demand platforms use dynamic pricing to balance supply and demand. When demand exceeds supply, customers may face higher prices, longer waits, or no available service. Booking decisions capture the immediate revenue impact of these policies, but they do not always reflect their effect on customer satisfaction, which influences repeat use. In experiments that simulate ride requests, I randomly vary the dynamic price multiplier, waiting time, and service availability and examine booking choices, fairness perceptions, and satisfaction. Higher prices, longer waits, and service unavailability reduce both booking probability and satisfaction, and some participants prefer no ride to one at an extreme price. Fairness perceptions mediate 71% of the price multiplier's effect on satisfaction, compared with about half of the effects of waiting time and service unavailability. Customers also differ in how much they are willing to pay for a shorter wait. Platforms can respond to this heterogeneity by offering different price and waiting time combinations. In follow-up experiments, I find that the relationship among menu size, trade-offs between price and waiting time, and customer satisfaction is nuanced. These results suggest that platforms should track customer perceptions alongside bookings when implementing dynamic pricing policies or deciding whether to add a service tier.</content>
+    <link href="https://doi.org/10.1177/10591478261522672"/>
+    <category term="Production and Operations Management"/>
+    <published>2026-12-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00222437261522405</id>
+    <title>EXPRESS: Bayesian Machine Learning Approach for Modeling Dynamic Consumer Preferences</title>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <author>
+      <name>Hengxu Lin, Kohei Onzo, Asim Ansari</name>
+    </author>
+    <content>&lt;b&gt;Journal of Marketing Research&lt;/b&gt; &lt;br&gt;Predicting consumer preferences in dynamic markets is crucial in marketing. Existing methods for modeling dynamic heterogeneity either use restrictive individual-level preference trajectories or, as in recent Gaussian process-based approaches, induce unimodal population heterogeneity distributions. This can prevent them from capturing the growth, decline, or divergence of consumer segments over time. We introduce a novel Bayesian nonparametric machine learning framework that leverages a dependent Dirichlet process to overcome these constraints. Our approach combines Dirichlet processes and Gaussian processes to flexibly model a collection of temporally correlated population distributions, capturing preference trajectories and possible multimodal population heterogeneity. In simulations with multimodal population distributions, our model recovers parameters more accurately than a state-of-the-art GP benchmark. It also improves holdout choice prediction accuracy significantly. In addition, our model's performance is comparable to that of the benchmark when data originate from the benchmark. An application to IRI scanner data spanning the Great Recession shows that our model improves future purchase prediction accuracy compared to the benchmark and provides own-price elasticity estimates that are smaller in magnitude. Finally, we show that coupon targeting strategies based on our model can generate higher profits across categories.</content>
+    <link href="https://doi.org/10.1177/00222437261522405"/>
+    <category term="Journal of Marketing Research"/>
+    <published>2026-12-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1177/00018392261511901</id>
+    <title>The Company They Keep: When Physicians Resist Delegitimation of Their Professional Logic and Embrace Entrepreneurship</title>
+    <updated>2026-12-26T00:00:00+00:00</updated>
+    <author>
+      <name>Jiang Bian, Riitta Katila</name>
+    </author>
+    <content>&lt;b&gt;Administrative Science Quarterly&lt;/b&gt; &lt;br&gt;How do professionals respond when they face external delegitimation of a long-standing institutional logic? Prior studies have offered mixed and contradictory answers. We suggest a possible breakthrough by theorizing that such delegitimation does not simply weaken a contested logic uniformly. Instead, we propose that autonomous professionals’ reactions to external delegitimation reflect a heterogeneous pattern: Those whose professional identities are more deeply embedded in the contested logic likely resist its decline, while those with weaker ties likely accept it. Leveraging a quasi-natural experiment enabled by the staggered enactment of regulatory “sunshine laws” in some U.S. states from 2002 to 2013, we examine how regulators challenged physicians’ involvement as experts in medical device ventures, and trace the subsequent changes in physician–venture relationships. We observe that following the laws’ enactment, significant declines occurred in venture involvement by some types of physicians more than others. We highlight, as a possible mechanism, variations in identity threat according to physicians’ prior exposure to the contested logic. We find that ultimately, unintended regulatory consequences followed, including the de-emphasis of junior and academic physicians, the consolidation of physicians into physician-founded firms, and unexpected declines in ventures’ research and development (R&amp;D) and innovation. With these findings, we demonstrate how entrepreneurship and innovation are a social product, not just an economic one.</content>
+    <link href="https://doi.org/10.1177/00018392261511901"/>
+    <category term="Administrative Science Quarterly"/>
+    <published>2026-12-26T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://doi.org/10.1111/joms.70197</id>
     <title>Relative Speed of Multidimensional Pro‐Market Reforms and Firm Performance in Emerging Economies</title>
     <updated>2026-12-06T00:00:00+00:00</updated>
@@ -1422,12 +1458,12 @@
   </entry>
   <entry>
     <id>https://doi.org/10.1093/restud/rdag133</id>
-    <title>Does Speculation in Financial Markets have Real Effects?</title>
+    <title>Does Speculation in Financial Markets Have Real Effects?</title>
     <updated>2026-12-08T00:00:00+00:00</updated>
     <author>
-      <name>Tao Li, MarK Loewenstein</name>
+      <name>Tao Li, Mark Loewenstein</name>
     </author>
-    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ EIS is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&amp;P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.</content>
+    <content>&lt;b&gt;Review of Economic Studies&lt;/b&gt; &lt;br&gt;We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ elasticity of intertemporal substitution is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&amp;P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.</content>
     <link href="https://doi.org/10.1093/restud/rdag133"/>
     <category term="Review of Economic Studies"/>
     <published>2026-12-08T00:00:00+00:00</published>
