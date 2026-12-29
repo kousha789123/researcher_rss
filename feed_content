@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2026-12-29T13:53:36.779213+00:00</updated>
+  <updated>2026-12-29T22:30:14.141850+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -1467,6 +1467,127 @@
     <link href="https://doi.org/10.1177/00018392261509131"/>
     <category term="Administrative Science Quarterly"/>
     <published>2026-12-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1002/sej.70077</id>
+    <title>Modeling in entrepreneurship: The good, the bad, and the
+                    &lt;scp&gt;AI&lt;/scp&gt;</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>John S. Chen, Chengwei Liu, Brian Wu</name>
+    </author>
+    <content>&lt;b&gt;Strategic Entrepreneurship Journal&lt;/b&gt; &lt;br&gt;Formal and computational models remain underutilized in entrepreneurship research despite their power to sharpen theory and surface predictions that verbal reasoning cannot deliver. Here we make the case for modeling as both a thinking tool and a common language for entrepreneurship research. We distinguish two roles that models play, exploratory and demonstrative, and the different evidentiary standard each warrants. We illustrate with three examples: a model showing that overconfidence can be harnessed through organizational design; a model revealing that entrepreneurs who succeed after failure may signal higher quality than those with spotless records; and a model explaining why digital startups must hyperspecialize to hyperscale. We then address the limits of modeling before distilling practical lessons on common rejection traps, the mixed‐methods paradox, the capability and judgment debts of outsourcing modeling to AI, building modeling skills via the Shu‐Ha‐Ri framework, and using AI as a pre‐submission replicability test.Managerial SummaryEntrepreneurship research has predominantly utilized verbal reasoning, typically accompanied by qualitative or quantitative data analyses. In light of this, simple mathematical models offer an underutilized path forward. By abstracting entrepreneurial phenomena into such models, researchers can develop sharp and precise theory that may be impossible through verbal reasoning alone, thereby better informing practice. We support this argument by showcasing examples of model‐based research from within and beyond the entrepreneurship literature, and by sharing practical guidance drawn from our own experience writing, reviewing, and editing such work. The broader goal is to expand the methodological toolkit available to entrepreneurship scholars, encouraging greater rigor in how theories are built and tested. Ultimately, the paper makes the case that mathematical modeling is a means of generating more reliable, actionable insights for entrepreneurs and the organizations they lead.</content>
+    <link href="https://doi.org/10.1002/sej.70077"/>
+    <category term="Strategic Entrepreneurship Journal"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1002/sej.70075</id>
+    <title>On the cusp of tomorrow: How artificial intelligence is transforming entrepreneurship</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Shaker A. Zahra, Yong Li</name>
+    </author>
+    <content>&lt;b&gt;Strategic Entrepreneurship Journal&lt;/b&gt; &lt;br&gt;Generative and agentic artificial intelligence (AI) now generates and evaluates ideas, learns from experience, executes work, and coordinates activities. We ask when established entrepreneurship theories continue to hold as AI takes on entrepreneurial work and when they require revision. The articles in the Special Issue answer differently: some explain AI's effects with established theory, while others argue that AI changes how entrepreneurs learn, organize, or create value. We propose that the answer depends on whether a theory assumes that a capability is embodied: exercised only through the people who possess it, who also understand the work, learn from it, and answer for the result. Where AI disembodies such a capability, it alters the mechanism that the theory explains, and the theory requires revision. As similar AI becomes widely available, performance may depend more on evaluation and judgment, control of scarce complements, coordination and governance, and accountability. We propose entrepreneurial intelligence systems (configurations of people, AI, organizational arrangements, and external relationships) as a unit of analysis for entrepreneurship research.Managerial SummaryArtificial intelligence (AI) can change how entrepreneurs choose ideas, organize work, and learn from experience. Even when AI reduces the time and cost of starting and running a business, entrepreneurs still need the skills to judge when it has done the work well. A business may generate more ideas without becoming better at choosing among them, or complete more work without understanding and checking the results. Entrepreneurs and managers therefore need to consider who chooses the ideas worth pursuing, who checks AI's work, and which outside partners supply what AI cannot. When similar AI tools are widely available, a business may gain an advantage by combining them with knowledge, relationships, and resources that rivals cannot readily reproduce. Entrepreneurs remain responsible for setting direction, committing resources, and answering for outcomes, even when AI does much of the underlying work.</content>
+    <link href="https://doi.org/10.1002/sej.70075"/>
+    <category term="Strategic Entrepreneurship Journal"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2025.2498</id>
+    <title>Bellman Optimality of Average-Reward Robust Markov Decision Processes with a Constant Gain</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Shengbo Wang, Nian Si</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Robust Dynamic Programming for Long Run Average RewardOptimizing long-run average performance is central to operational decision making. Robust Markov decision processes (RMDPs) seek to improve policy reliability by optimizing sequential decisions against an adversary that selects the system’s transition probabilities within prescribed ambiguity sets. Yet most existing RMDP theory addresses finite horizons or discounted rewards. In “Bellman Optimality of Average-Reward Robust Markov Decision Processes with a Constant Gain,” the authors develop dynamic programming foundations for the robust control of long-run average-rewards. The paper identifies and studies weak communication structures in RMDPs. They ensure the validity of dynamic programming and guarantee that the optimal long-run average reward is independent of the initial system state. The framework accommodates information asymmetries between the controller and an S-rectangular adversary, features that arise naturally in operational settings. These results clarify when Bellman equations support robust long-run control and provide a foundation for developing learning algorithms under average-reward criteria.</content>
+    <link href="https://doi.org/10.1287/opre.2025.2498"/>
+    <category term="Operations Research"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2024.0711</id>
+    <title>Learning Optimal Classification Trees Robust to Distribution Shifts</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Nathan Lawrence Justin, Sina Aghaei, Andrés Gómez, Phebe Vayanos</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;New Optimization Approach Makes Classification Trees More Robust to Distribution ShiftsClassification trees are widely used in high-stakes settings such as public health and social services because their predictions are transparent and interpretable. But, as with other machine learning models, they can lose reliability when postdeployment data differ from the training data, a problem known as distribution shift. This can happen for many reasons: in social services, for instance, models often rely on self-reported survey data, which are sensitive to how questions are framed, when and where surveys occur, and how comfortable respondents feel sharing information. Even well-intentioned changes to data collection can shift the underlying distribution and degrade a model’s performance. In a new Operations Research paper, “Learning Optimal Classification Trees Robust to Distribution Shifts,” Justin et al. introduce an optimization-based method for building classification trees that stay reliable under such shifts. It combines mixed-integer optimization with robust optimization to preserve interpretability, explicitly guarding against distributional changes. Across multiple data sets and shift types, the robust trees substantially outperform standard ones, improving worst case accuracy by up to 12.48 percentage points and average accuracy by up to 4.85 percentage points. The result is a new way to build interpretable models built to hold up as real-world conditions change. The paper is published in Operations Research and is available at https://doi.org/10.1287/opre.2024.0711 .</content>
+    <link href="https://doi.org/10.1287/opre.2024.0711"/>
+    <category term="Operations Research"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/opre.2022.0205</id>
+    <title>Exploration Optimization for Dynamic Assortment Personalization Under Linear Preferences</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Fernando Bernstein, Sajad Modaresi, Denis Sauré</name>
+    </author>
+    <content>&lt;b&gt;Operations Research&lt;/b&gt; &lt;br&gt;Targeted Experimentation Improves Retail PersonalizationOnline retailers must learn what shoppers want while deciding which products to display. Experimenting too broadly can sacrifice revenue. In “Exploration Optimization for Dynamic Assortment Personalization Under Linear Preferences,” Fernando Bernstein, Sajad Modaresi, and Denis Sauré show how to target this learning more efficiently. Their insight is that retailers need not test every product with every customer group. Product prices help identify which items merit exploration, whereas a linear relationship between customer attributes and preferences allows information to carry across groups. The authors turn these insights into optimization methods that select what to offer and to whom, balancing experimentation with revenue. In numerical experiments calibrated to nearly 95,000 click records from a Chilean retailer, their policies achieved lower revenue loss and faster computation than a Thompson sampling benchmark. The findings offer a practical way to focus experimentation and improve personalization while limiting the cost of learning.</content>
+    <link href="https://doi.org/10.1287/opre.2022.0205"/>
+    <category term="Operations Research"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2023.02905</id>
+    <title>Complex Innovation and the “Visible Hand”: The Role of Knowledge Interdependence in Employee Entrepreneurship</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Yuheng Ding</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;How does growing knowledge interdependence in firm innovation activities affect potential entrepreneurs’ decision to start their own business ventures? To answer this question, I adopt an abductive approach and leverage matched employee-employer data from the U.S. Census Bureau between 2000 and 2014. Results show that higher knowledge interdependence is negatively associated with employee entrepreneurship, and the negative effect is stronger among the highest-performing individuals. This indicates that knowledge interdependence does not merely create frictions that raise the bar for entry. Instead, because extreme performers act as central nodes connecting highly interdependent knowledge components, they face exceptionally high opportunity costs and a substantial value creation gap if they leave to form a new venture. Consequently, this structural barrier not only deters mobility but also creates positive selection in the quality and survival of startups founded by extreme performers.This paper was accepted by Alfonso Gambardella, business strategy.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02905 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2023.02905"/>
+    <category term="Management Science"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.07381</id>
+    <title>Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Yingfei Wang, Hamed Mamani, David G. Coffey, Zhijin Zhou</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Multiple myeloma is a rare, incurable cancer of bone marrow plasma cells with a five-year relative survival rate of approximately 62.4%. The introduction of new drugs has enabled more personalized treatment, potentially improving survival outcomes. However, multiple myeloma’s heterogeneous nature, with its significant genetic, molecular, and clinical variability, results in varied treatment responses. As a result, personalizing recommendations for patients becomes particularly challenging, and the optimal sequence of therapy remains unknown. In this paper, we formulate personalized treatment selection as a Bayesian contextual bandit, with the goal of maximizing overall survival outcomes. We develop a multilevel Bayesian linear Thompson sampling policy to learn patients’ heterogeneous responses to treatment decisions, which allows us to account for patient- and line of therapy–level heterogeneity with limited observations. To address the challenge of evaluating adaptive policies from observational data, we develop a clinically grounded patient-trajectory simulator based on a hidden Markov model, which captures latent disease progression and simulates progression-free survival (PFS) under alternative treatment actions. We evaluate the performance of our policy on clinical data collected from 803 patients treated over 17 years at Seattle Cancer Care Alliance. Our model-based analysis suggests that the proposed policy achieves a 16.14% predicted improvement in average PFS per line of therapy per patient relative to observed clinical practice, with larger predicted gains for older or high-risk patients with more complications. The proposed policy also significantly outperforms other benchmark policies. Results remain consistent across multiple off-policy evaluation methods.This paper was accepted by Vivek Farias, data science.Funding: D. Coffey was supported by the National Institutes of Health [Grant 2K12CA076930-16A1]. Clinical data abstraction was funded by financial support from the Seattle Translational Tumor Research group at the Fred Hutchinson Cancer Research Center, Seattle, WA.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07381 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.07381"/>
+    <category term="Management Science"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.06060</id>
+    <title>Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Shirley Tang</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Disclosure of granular, process-level information is increasingly used to govern risky technologies, yet it introduces a strategic tension: the same transparency that allows stakeholders to monitor harm also exposes proprietary know-how to rivals. This paper explores the accountability–appropriability trade-off in U.S. hydraulic fracturing, in which regulators require well operators to disclose well-level chemical use but permit trade secret redactions. Linking ingredient-level disclosures for wells completed between 2011 and 2019 to data on drilling permits, productivity, and chemical toxicity, I exploit state–year variation in public scrutiny to compare wells drilled in the same shale formations and time periods but exposed to different scrutiny environments. Heightened scrutiny is associated with lower use of toxic chemicals, and conservative bounds analyses indicate that this pattern is not explained solely by relabeling toxic ingredients as secrets. The transparency response, however, depends on appropriability conditions. Scrutiny is associated with fewer redactions only when disclosure presents lower imitation risks: in more concentrated local markets or when operators possess localized complementary assets that protect innovation rents without reliance on secrecy. By developing the concept of accountable secrecy, this paper bridges stakeholder governance, innovation strategy, and the resource-based view and identifies a critical boundary of stakeholder governance: whereas external pressure can force the internalization of social costs, transparency over process knowledge remains bounded by the need to protect competitive advantage. For policy, the implication is that effective disclosure regimes must make hazard-relevant conduct auditable and simultaneously maintain incentives to invest in process innovation.This paper was accepted by Anita McGahan, business strategy.Funding: This work is supported by Strategy Research Foundation (SRF) Dissertation Grant.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06060 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.06060"/>
+    <category term="Management Science"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.07354</id>
+    <title>Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Bin Li, Megan Zhang</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;How does policy uncertainty influence resource extraction and its environmental consequences? We examine this question by exploiting the 2020 Supreme Court decision in McGirt v. Oklahoma, which substantially increased policy uncertainty in eastern Oklahoma while leaving the western part of the state unaffected. Using a difference-in-differences design, we find that drilling activity and oil production rose substantially following the ruling, suggesting that firms accelerated extraction under heightened uncertainty. High-resolution spatial emissions data reveal significant environmental costs: both methane and carbon dioxide emissions increased, as did emission intensity, indicating that environmental performance deteriorated even after accounting for higher output. Despite this surge in production, local residents obtained only modest economic benefits in employment and per capita income, whereas public health outcomes worsened. Our findings suggest that policy uncertainty can motivate firms to prioritize short-term economic gains over environmental performance.This paper was accepted by Caroline Flammer, sustainability.Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.07354 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.07354"/>
+    <category term="Management Science"/>
+    <published>2026-12-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2024.08847</id>
+    <title>The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies</title>
+    <updated>2026-12-29T00:00:00+00:00</updated>
+    <author>
+      <name>Chen Wang, Gregory Weitzner</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;An open question in finance and economics is how the beliefs of agents affect the credit cycle and real economic activity. We analyze the impact of beliefs on credit markets in the context of credit rating agencies. We create a measure of rating agencies’ subjective beliefs based on the difference between their forecast of future aggregate credit spreads and the consensus of other financial institutions. When rating agencies become more optimistic, they issue higher credit ratings even though their forecasts do not contain additional information about future aggregate credit spreads beyond the consensus. This optimism leads to lower initial yields and lower subsequent returns for newly issued bonds. Firms respond to this mispricing by increasing their debt, leverage, and investment, where the effects are concentrated among rated firms. Finally, rating agencies become more optimistic as their head economists’ property values increase. Our analysis shows how subjective beliefs drive aggregate financing and investment behavior through mispricing in credit markets.This paper was accepted by Camelia Kuhnen, finance.Funding: C. Wang acknowledges financial support from a Whitebox Advisors research grant from the International Center for Finance at Yale School of Management.Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08847 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2024.08847"/>
+    <category term="Management Science"/>
+    <published>2026-12-29T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://doi.org/10.1111/joms.70170</id>
