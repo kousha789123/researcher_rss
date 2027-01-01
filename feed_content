@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>daily reading</id>
   <title>Academic Publications</title>
-  <updated>2027-01-01T13:41:42.192821+00:00</updated>
+  <updated>2027-01-01T19:58:49.533698+00:00</updated>
   <link href="https://raw.githubusercontent.com/kousha789123/researcher_rss/refs/heads/main/feed_content" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Recent articles from business, accounting, finance, and economics journals.</subtitle>
@@ -1468,18 +1468,6 @@
     <published>2026-12-30T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://doi.org/10.1287/mnsc.2025.00340</id>
-    <title>The Role of Top Managers in the Public Sector: Evidence from the English NHS</title>
-    <updated>2026-12-30T00:00:00+00:00</updated>
-    <author>
-      <name>Katharina Janke, Carol Propper, Raffaella Sadun</name>
-    </author>
-    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Governments have reformed public services by adopting private sector governance models that grant top directors greater autonomy, responsibility for meeting key targets, and performance-based rewards. We examine a central plank of this approach—that directors can impact the organizations they run—in the context of English public hospitals, which are complex organizations with multimillion turnover. Our findings reveal that top directors have, at most, modest effects on hospital production. In contrast, pay varies systematically between directors but is not correlated with their effect on performance. These findings suggest that transplanting private sector governance arrangements to large public hospitals may yield limited performance gains.This paper was accepted by Stefan Scholtes, healthcare management.Funding: Financial support for C. Propper was from HealthcareLabour [ERC Advanced Investigator Grant 788529].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00340 .</content>
-    <link href="https://doi.org/10.1287/mnsc.2025.00340"/>
-    <category term="Management Science"/>
-    <published>2026-12-30T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://doi.org/10.1287/mnsc.2023.00717</id>
     <title>Nonstationary Bandit Learning via Predictive Sampling</title>
     <updated>2026-12-30T00:00:00+00:00</updated>
@@ -1488,6 +1476,18 @@
     </author>
     <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Thompson sampling has proven effective across a wide range of stationary bandit environments. However, as we demonstrate in this paper, it can perform poorly when applied to nonstationary environments. We show that such failures are attributed to the fact that, when exploring, the algorithm does not differentiate actions based on how quickly the information acquired loses its usefulness because of nonstationarity. Building upon this insight, we propose predictive sampling, an algorithm that deprioritizes acquiring information that quickly loses usefulness. Theoretical guarantee on the performance of predictive sampling is established through a Bayesian regret bound. We provide versions of predictive sampling for which computations tractably scale to complex bandit environments of practical interest. Through numerical simulations, we demonstrate that predictive sampling outperforms Thompson sampling in all nonstationary environments examined.This paper was accepted by Wolfram Wiesemann, data science.Funding: This work was supported by Facebook (Statistics for Improving Insights, Models, and Decisions).Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00717 .</content>
     <link href="https://doi.org/10.1287/mnsc.2023.00717"/>
+    <category term="Management Science"/>
+    <published>2026-12-30T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1287/mnsc.2025.00340</id>
+    <title>The Role of Top Managers in the Public Sector: Evidence from the English NHS</title>
+    <updated>2026-12-30T00:00:00+00:00</updated>
+    <author>
+      <name>Katharina Janke, Carol Propper, Raffaella Sadun</name>
+    </author>
+    <content>&lt;b&gt;Management Science&lt;/b&gt; &lt;br&gt;Governments have reformed public services by adopting private sector governance models that grant top directors greater autonomy, responsibility for meeting key targets, and performance-based rewards. We examine a central plank of this approach—that directors can impact the organizations they run—in the context of English public hospitals, which are complex organizations with multimillion turnover. Our findings reveal that top directors have, at most, modest effects on hospital production. In contrast, pay varies systematically between directors but is not correlated with their effect on performance. These findings suggest that transplanting private sector governance arrangements to large public hospitals may yield limited performance gains.This paper was accepted by Stefan Scholtes, healthcare management.Funding: Financial support for C. Propper was from HealthcareLabour [ERC Advanced Investigator Grant 788529].Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00340 .</content>
+    <link href="https://doi.org/10.1287/mnsc.2025.00340"/>
     <category term="Management Science"/>
     <published>2026-12-30T00:00:00+00:00</published>
   </entry>
